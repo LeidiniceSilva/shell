@@ -1,13 +1,14 @@
 #!/bin/bash
 
-#SBATCH -A ICT26_ESP
+#SBATCH --account CMPNS_ictpclim
 #SBATCH -p dcgp_usr_prod
-#SBATCH -N 1
+#SBATCH -N 16
 #SBATCH --ntasks-per-node=112
-#SBATCH -t 1-00:00:00
-#SBATCH -J Postproc
+#SBATCH -t 12:00:00
+#SBATCH -J Proc
 #SBATCH --mail-type=FAIL,END
 #SBATCH --mail-user=mda_silv@ictp.it
+#SBATCH --qos=qos_lowprio
 
 #__author__      = 'Leidinice Silva'
 #__email__       = 'leidinicesilva@gmail.com'
@@ -21,8 +22,8 @@ CDO(){
   cdo -O -L -f nc4 -z zip $@
 }
 
-INST=$1 # ICTP
-DOMAIN=$2 # EURR-3
+INST=$1 # ICTP CNRM 
+DOMAIN=$2 # EUR-12
 DATASET=$3 # ERA5
 EXP=$4 # evaluation
 YR_I=$5 # 2000

@@ -1,6 +1,6 @@
 #!/bin/bash
 
-base=/leonardo/home/userexternal/mdasilva/leonardo_work/CORDEX5/ECEarth/historical/CSAM-3
+base=/leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CSAM-3
 
 {
 set -eo pipefail
@@ -24,7 +24,7 @@ dep=$3
 dpath=$( echo $nl | cut -d. -f1 )
 
 nnod=16
-dmon=3
+dmon=1
 
 driv=$( echo $nl | cut -d- -f1 )
 tdir=$base

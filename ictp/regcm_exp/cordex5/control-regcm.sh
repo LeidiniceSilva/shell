@@ -1,12 +1,13 @@
 #!/bin/bash
 
-#SBATCH -N 1 
-#SBATCH -A ICT26_ESP
+#SBATCH -N 1
+#SBATCH -t 0:01:00
+#SBATCH --account CMPNS_ictpclim
 #SBATCH -p dcgp_usr_prod
-#SBATCH --ntasks-per-node=112
-#SBATCH -t 00:01:00
+#SBATCH --ntasks-per-node=108
 #SBATCH -o logs/control.o
 #SBATCH -e logs/control.e
+#SBATCH --qos=qos_lowprio
 
 {
 set -eo pipefail
@@ -33,7 +34,6 @@ if [ "$endlog" != "RegCM V5 simulation successfully reached end" ]; then
   errdy=`echo $errtime | cut -d '-' -f 3`
   restartdate="${erryr}${errmn}0100"
 
-
   set +e
   notoerrchk=$( cat $celog | grep mod_micro_nogtom.F90 | head -1 )
   qlhserrchk=$( cat $celog | grep QLHS | tail -1 )
@@ -56,7 +56,7 @@ fi
 dompath=$( cat $colog | grep DOMAIN | head -1 )
 simnm=$( echo $cjn | cut -d_ -f1 )
 svdir=$( dirname $( dirname $dompath ) )/$simnm
-lastsave=$( ls /leonardo/home/userexternal/mdasilva/leonardo_work/CORDEX5/ECEarth/ssp370/CSAM-3/*SAV.$( echo $restartdate | cut -c1-6 )*.nc | tail -1 )
+lastsave=$( ls /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CSAM-3/*SAV.$( echo $restartdate | cut -c1-6 )*.nc | tail -1 )
 restartdate=$( basename $lastsave .nc | cut -d. -f2 )
 echo "Last Save is $restartdate"
 

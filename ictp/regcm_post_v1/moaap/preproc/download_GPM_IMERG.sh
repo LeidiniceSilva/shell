@@ -26,7 +26,7 @@ is_leap_year() {
     (( (year % 4 == 0 && year % 100 != 0) || (year % 400 == 0) ))
 }
 
-for year in $(seq 2004 2004); do
+for year in $(seq 2000 2009); do
 
   mkdir -p "$dir/${year}"
 

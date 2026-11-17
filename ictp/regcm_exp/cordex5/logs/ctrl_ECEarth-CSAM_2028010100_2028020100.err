@@ -1,0 +1,6 @@
+sbatch: error: plugin_load_from_file: dlopen(/cinecalocal/slurm/qrmi-spank-plugin/spank_qrmi.so): /cinecalocal/slurm/qrmi-spank-plugin/spank_qrmi.so: cannot open shared object file: Permission denied
+sbatch: error: spank: /cinecalocal/slurm/qrmi-spank-plugin/spank_qrmi.so: Dlopen of plugin file failed
+sbatch: no gres/tmpfs specified, using default: gres/tmpfs:10g
+sbatch: error: plugin_load_from_file: dlopen(/cinecalocal/slurm/qrmi-spank-plugin/spank_qrmi.so): /cinecalocal/slurm/qrmi-spank-plugin/spank_qrmi.so: cannot open shared object file: Permission denied
+sbatch: error: spank: /cinecalocal/slurm/qrmi-spank-plugin/spank_qrmi.so: Dlopen of plugin file failed
+sbatch: no gres/tmpfs specified, using default: gres/tmpfs:10g

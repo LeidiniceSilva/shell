@@ -1,22 +1,23 @@
 #!/bin/bash
 
-#SBATCH --account             ICT26_ESP
-#SBATCH --job-name            Pycordexer
-#SBATCH --mail-type           END,FAIL
-#SBATCH --mail-user           mda_silv@ictp.it
-#SBATCH --nodes               8
-#SBATCH --ntasks-per-node     112
-#SBATCH --partition           dcgp_usr_prod
-#SBATCH --time                1-00:00:00
+#SBATCH --account CMPNS_ictpclim
+#SBATCH -p dcgp_usr_prod
+#SBATCH -N 8
+#SBATCH --ntasks-per-node=112
+#SBATCH -t 12:00:00
+#SBATCH -J Pycordexer
+#SBATCH --mail-type=FAIL,END
+#SBATCH --mail-user=mda_silv@ictp.it
+#SBATCH --qos=qos_lowprio
 
 source $HOME/modules_new
 
-datadir=/leonardo/home/userexternal/mdasilva/leonardo_work/CORDEX5/ECEarth/historical/CSAM-3
+datadir=/leonardo_scratch/large/userexternal/mdasilva/CORDEX5/ECEarth/ssp370/CSAM-3
 idates_list=`ls $datadir/CSAM-3_SRF.${1}* | cut -d "." -f 2`
 
-run_year=2009
-month1=11
-month2=12
+run_year=2015
+month1=01
+month2=01
 
 idates=$(for d in $idates_list; do
     year=${d:0:4}
@@ -30,7 +31,7 @@ pycordex=/leonardo/home/userexternal/ggiulian/RegCM-CORDEX5/Tools/Scripts/pycord
 mail=mda_silv@ictp.it
 domain=CSAM-3
 global=EC-Earth3-Veg
-experiment=historical
+experiment=ssp370
 ensemble=r1i1p1f1
 notes="None"
 output="/leonardo_work/ICT26_ESP"
@@ -60,9 +61,9 @@ do
 
   pids=""
   $pycordex/pycordexer.py $allargs $srffile $srfvars & pids+="$! "
-  $pycordex/pycordexer.py $allargs $radfile $radvars & pids+="$! "
-  $pycordex/pycordexer.py $allargs $stsfile $stsvars & pids+="$! "
-  $pycordex/pycordexer.py $allargs $atmfile $atmvars & pids+="$! "
+  #$pycordex/pycordexer.py $allargs $radfile $radvars & pids+="$! "
+  #$pycordex/pycordexer.py $allargs $stsfile $stsvars & pids+="$! "
+  #$pycordex/pycordexer.py $allargs $atmfile $atmvars & pids+="$! "
 
   for p in $pids; do wait $p || err=$?; done
   [[ $err ]] && exit -1

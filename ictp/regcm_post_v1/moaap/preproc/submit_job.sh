@@ -1,13 +1,14 @@
 #!/bin/bash
 
-#SBATCH -A ICT26_ESP
+#SBATCH --account CMPNS_ictpclim
 #SBATCH -p dcgp_usr_prod
-#SBATCH -N 1
+#SBATCH -N 16
 #SBATCH --ntasks-per-node=112
-#SBATCH -t 1-00:00:00
+#SBATCH -t 12:00:00
 #SBATCH -J Proc
 #SBATCH --mail-type=FAIL,END
 #SBATCH --mail-user=mda_silv@ictp.it
+#SBATCH --qos=qos_lowprio
 
 #__author__      = 'Leidinice Silva'
 #__email__       = 'leidinicesilva@gmail.com'
@@ -17,8 +18,6 @@
 {
 set -eo pipefail
 
-dataset="CPMs"
-
-bash postproc_moaap_${dataset}_p2.sh CNRM ALPX-3 ERA5 evaluation 2002 2009
+python3 comp_Tb_RCMs.py --domain EUR-12 
 
 }

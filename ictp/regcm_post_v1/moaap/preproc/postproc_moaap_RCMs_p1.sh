@@ -1,13 +1,14 @@
 #!/bin/bash
 
-#SBATCH -A ICT26_ESP
+#SBATCH --account CMPNS_ictpclim
 #SBATCH -p dcgp_usr_prod
-#SBATCH -N 1
+#SBATCH -N 16
 #SBATCH --ntasks-per-node=112
-#SBATCH -t 1-00:00:00
-#SBATCH -J Postproc
+#SBATCH -t 12:00:00
+#SBATCH -J Proc
 #SBATCH --mail-type=FAIL,END
 #SBATCH --mail-user=mda_silv@ictp.it
+#SBATCH --qos=qos_lowprio
 
 #__author__      = 'Leidinice Silva'
 #__email__       = 'leidinicesilva@gmail.com'
@@ -21,11 +22,12 @@ CDO(){
   cdo -O -L -f nc4 -z zip $@
 }
 
-DOMAIN=$1 # CSAM-3
-DATASET=$2 # ERA5
-EXP=$3 # evaluation
-YR_I=$4 # 1995
-YR_F=$5 # 2014
+INST=$1 # ICTP CNRM 
+DOMAIN=$2 # EUR-12
+DATASET=$3 # ERA5
+EXP=$4 # evaluation
+YR_I=$5 # 2000 1995
+YR_F=$6 # 2009 2014
 
 echo "INST=${INST}, DOMAIN=${DOMAIN}, DATASET=${DATASET}, EXP=${EXP}, YR_I=${YR_I}, YR_F=${YR_F}"
 
@@ -38,7 +40,8 @@ fi
 if [ ${DOMAIN} = 'SAM-12'  ]; then 
 	DIR_I="/leonardo_work/ICT26_ESP/CORDEX-CMIP6/DD/${DOMAIN}/ICTP/${DATASET}/${EXP}/r1i1p1f1/RegCM5-0/v1-r1/1hr/pr/v20260622"
 elif [ ${DOMAIN} = 'EUR-12'  ]; then
-	DIR_I="/leonardo_work/ICT26_ESP/CORDEX-CMIP6/DD/${DOMAIN}/ICTP/${DATASET}/${EXP}/r1i1p1f1/RegCM5-0/v1-r1/1hr/pr/v20260622"
+	#DIR_I="/leonardo_work/ICT26_ESP/CORDEX-CMIP6/DD/${DOMAIN}/ICTP/${DATASET}/${EXP}/r1i1p1f1/RegCM5-0/v1-r1/1hr/pr/v20260622"
+	DIR_I="/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset/RCMs/CNRM/EUR-12/evaluation/ERA5/EUR-12"
 else
 	echo "Error: Unknown DOMAIN = ${DOMAIN}"
 	exit 1
@@ -48,7 +51,7 @@ echo
 echo "--------------- INIT POSPROCESSING MODEL ----------------"
 
 # Part I
-DIR_II="/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset/RCMs/ICTP/${DOMAIN}/${EXP}/${DATASET}/preproc"
+DIR_II="/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset/RCMs/${INST}/${DOMAIN}/${EXP}/${DATASET}/preproc"
 
 # Loop year by year 
 for FILE in "${DIR_I}"/pr_*.nc; do

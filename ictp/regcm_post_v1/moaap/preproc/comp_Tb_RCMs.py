@@ -16,18 +16,14 @@ from metpy.units import units
 
 # Domain name
 parser = argparse.ArgumentParser()
-parser.add_argument('--domain', required=True, help='Years')
+parser.add_argument('--domain', required=True, help='Domain')
 args = parser.parse_args()
 domain = args.domain
 
-dataset='EC-Earth3-Veg'
-dataset_='ECEarth'
-#exp='evaluation'
-#exp='historical'
-exp='ssp370'
-
-#yinit, yfinal = 1995, 2014
-yinit, yfinal = 2015, 2042
+dataset='ERA5' # EC-Earth3-Veg
+dataset_='ERA5' # ECEarth3 
+exp='evaluation' # evaluation historical ssp370
+yinit, yfinal = 2000, 2009 # 2000-2009 2015-2042
 
 if domain == 'SAM-12':
     path_in = '/leonardo_work/ICT26_ESP/CORDEX-CMIP6/DD/{0}/ICTP/{1}/{2}/r1i1p1f1/RegCM5-0/v1-r1/1hr/rlut/v20260101'.format(domain, dataset, exp)
@@ -37,7 +33,7 @@ else:
     raise ValueError('Unknown domain: {0}'.format(domain))
 
 # Output path
-path_out = '/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset/RCMs/ICTP/{0}/{1}/{2}/preproc'.format(domain, exp, dataset_)
+path_out = '/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset/RCMs/CNRM/{0}/{1}/{2}/preproc'.format(domain, exp, dataset_)
 
 # All files
 all_files = sorted(glob.glob(path_in + '/rlut_*.nc'))

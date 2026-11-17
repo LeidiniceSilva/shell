@@ -1,0 +1,15 @@
+Last Save is 2028090100
+2
+
+    #### SUBMITTING NEW SIMULATION ####
+sim-id    : ECEarth-CSAM
+startTarg : 2015010100
+startDate : 2028090100
+endDate   : 2028100100
+restLogic : .true.
+dependency: 
+
+SUBMIT command:
+sbatch -J ECEarth-CSAM_2028090100_2028100100 -o logs/ECEarth-CSAM_2028090100_2028100100.out -e logs/ECEarth-CSAM_2028090100_2028100100.err  regcm.sh .ECEarth-CSAM/.ECEarth-CSAM_2028090100_2028100100.in
+Submitted simulation with job i.d. 64534696 !!!
+Submitted control with job i.d. 64534697 !!!
