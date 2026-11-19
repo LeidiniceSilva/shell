@@ -33,6 +33,8 @@ echo "INST=${INST}, DOMAIN=${DOMAIN}, DATASET=${DATASET}, EXP=${EXP}, YR_I=${YR_
 
 if [ "${DATASET}" == "ERA5" ]; then
     DATASET_="ERA5"
+elif [ "${DATASET}" == "CNRM-ESM2-1" ]; then
+    DATASET_="CNRM-ESM2-1"
 else
     DATASET_="ECEarth"
 fi
@@ -41,7 +43,8 @@ if [ ${DOMAIN} = 'SAM-12'  ]; then
 	DIR_I="/leonardo_work/ICT26_ESP/CORDEX-CMIP6/DD/${DOMAIN}/ICTP/${DATASET}/${EXP}/r1i1p1f1/RegCM5-0/v1-r1/1hr/pr/v20260622"
 elif [ ${DOMAIN} = 'EUR-12'  ]; then
 	#DIR_I="/leonardo_work/ICT26_ESP/CORDEX-CMIP6/DD/${DOMAIN}/ICTP/${DATASET}/${EXP}/r1i1p1f1/RegCM5-0/v1-r1/1hr/pr/v20260622"
-	DIR_I="/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset/RCMs/CNRM/EUR-12/evaluation/ERA5/EUR-12"
+	#DIR_I="/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset/RCMs/CNRM/EUR-12/evaluation/ERA5/EUR-12"
+        DIR_I="/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset/RCMs/CNRM/EUR-12/historical/CNRM-ESM2-1"
 else
 	echo "Error: Unknown DOMAIN = ${DOMAIN}"
 	exit 1

@@ -7113,3 +7113,71 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  RAD variables written at  2029-01-31 16:00:00 UTC        
  CLM History variables written
  ATM variables written at  2029-01-31 17:00:00 UTC        
+ SRF variables written at  2029-01-31 17:00:00 UTC        
+ RAD variables written at  2029-01-31 17:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2029-01-31 18:00:00 UTC        
+ SRF variables written at  2029-01-31 18:00:00 UTC        
+ RAD variables written at  2029-01-31 18:00:00 UTC        
+ SEARCH BC data for 2029020100 , step =  9877920
+ READY  BC from     2029013118  to 2029020100 
+ $$$  2029-01-31 18:00:00 UTC        
+ $$$ max, min of ps (mb) =  1017.71  497.33
+ CLM History variables written
+ ATM variables written at  2029-01-31 19:00:00 UTC        
+ SRF variables written at  2029-01-31 19:00:00 UTC        
+ RAD variables written at  2029-01-31 19:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2029-01-31 20:00:00 UTC        
+ SRF variables written at  2029-01-31 20:00:00 UTC        
+ RAD variables written at  2029-01-31 20:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2029-01-31 21:00:00 UTC        
+ SRF variables written at  2029-01-31 21:00:00 UTC        
+ RAD variables written at  2029-01-31 21:00:00 UTC        
+ $$$  2029-01-31 21:00:00 UTC        
+ $$$ max, min of ps (mb) =  1019.39  497.27
+ CLM History variables written
+ ATM variables written at  2029-01-31 22:00:00 UTC        
+ SRF variables written at  2029-01-31 22:00:00 UTC        
+ RAD variables written at  2029-01-31 22:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2029-01-31 23:00:00 UTC        
+ SRF variables written at  2029-01-31 23:00:00 UTC        
+ RAD variables written at  2029-01-31 23:00:00 UTC        
+ Write restart file for CLM at  2029-02-01 00:00:00 UTC        
+ Creating history file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3.clm.regcm.h0.202902.nc
+ CLM History variables written
+ CLM History variables written
+ Closing local history file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3.clm.regcm.h0.202902.nc
+ Closing local history file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3.clm.regcm.h1.20290101_03600.nc
+ Writing restart dataset on 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3/CSAM-3.clm.regcm.r.2029020100.nc
+ Writing restart dataset on 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3.clm.regcm.rh0.2029020100.nc
+ Writing restart dataset on 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3.clm.regcm.rh1.2029020100.nc
+ Successfully wrote out restart data for CLM 4.5
+ At  2029-02-01 00:00:00 UTC        
+ JDay     31.00000 solar declination angle = -17.39740158 degrees
+                   solar TSI irradiance    =    1356.0786 W/m^2
+ ATM variables written at  2029-02-01 00:00:00 UTC        
+ SRF variables written at  2029-02-01 00:00:00 UTC        
+ STS variables written at  2029-02-01 00:00:00 UTC        
+ RAD variables written at  2029-02-01 00:00:00 UTC        
+ SAV variables written at  2029-02-01 00:00:00 UTC        
+ Final time  2029-02-01 00:00:00 UTC reached.
+ Elapsed seconds of run for this final timeslice :    826.9492    
+ : this run stops at  : 2026-11-17 09:14:27+0100
+ : Run has been completed using         1792  processors.
+ : Total elapsed seconds of run :    26900.7926599806     
+ RegCM V5 simulation successfully reached end

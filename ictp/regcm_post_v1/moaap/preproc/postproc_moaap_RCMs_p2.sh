@@ -33,6 +33,8 @@ echo "INST=${INST}, DOMAIN=${DOMAIN}, DATASET=${DATASET}, EXP=${EXP}, YR_I=${YR_
 
 if [ "${DATASET}" == "ERA5" ]; then
     DATASET_="ERA5"
+elif [ "${DATASET}" == "CNRM-ESM2-1" ]; then
+    DATASET_="CNRM-ESM2-1"
 else
     DATASET_="ECEarth"
 fi

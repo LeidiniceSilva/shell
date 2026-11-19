@@ -43,7 +43,7 @@ for DOMAIN in "${DOMAIN_LIST[@]}"; do
 	    echo "Processing ${DOMAIN} ${YEAR} ${MON}"
 
             IN_FILE="${DIR_I}/MERGIR/mergir_${YEAR}${MON}_4km-pixel_1hr.nc"
-            OUT_FILE="Tb_${EXP}_MERGIR_${DOMAIN}_1hr_${YEAR}${MON}.nc"
+            OUT_FILE="Tb_${DOMAIN}_${EXP}_MERGIR_1hr_${YEAR}${MON}_0100.nc"
 
             if [ ${DOMAIN} == "CAR-4" ]; then
 		${BIN}/regrid "${IN_FILE}" 9.064618,35.89941,0.1 -119.0219,-58.01409,0.1 bil

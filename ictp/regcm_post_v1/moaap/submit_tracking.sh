@@ -23,7 +23,8 @@ echo "--------------- INIT TRACKING ----------------"
 
 for year in `seq -w 2000 2009`; do
 
-    python3 moaap_tracking_RCMs.py --inst CNRM --domain EUR-12 --dataset ERA5 --exp evaluation --DataName ERA5_evaluation --year "${year}"
+    #python3 moaap_tracking_RCMs.py --inst CNRM --domain EUR-12 --dataset ERA5 --exp evaluation --DataName ERA5_evaluation --year "${year}"
+    python3 moaap_tracking_RCMs.py --inst CNRM --domain EUR-12 --dataset CNRM-ESM2-1 --exp historical --DataName CNRM-ESM2-1_historical --year "${year}"
 
     # python3 moaap_tracking_RCMs.py --inst ICTP --domain EUR-12 --dataset ERA5 --exp evaluation --DataName ERA5_evaluation --year "${year}"
     # python3 moaap_tracking_RCMs.py --inst ICTP --domain EUR-12 --dataset ECEarth --exp ssp370 --DataName EC-Earth3-Veg_ssp370 --year "${year}"

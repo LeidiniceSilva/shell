@@ -20,15 +20,16 @@ parser.add_argument('--domain', required=True, help='Domain')
 args = parser.parse_args()
 domain = args.domain
 
-dataset='ERA5' # EC-Earth3-Veg
-dataset_='ERA5' # ECEarth3 
-exp='evaluation' # evaluation historical ssp370
+dataset='CNRM-ESM2-1' # EC-Earth3-Veg CNRM-ESM2-1
+dataset_='CNRM-ESM2-1' # ECEarth3 CNRM-ESM2-1
+exp='historical' # evaluation historical ssp370
 yinit, yfinal = 2000, 2009 # 2000-2009 2015-2042
 
 if domain == 'SAM-12':
     path_in = '/leonardo_work/ICT26_ESP/CORDEX-CMIP6/DD/{0}/ICTP/{1}/{2}/r1i1p1f1/RegCM5-0/v1-r1/1hr/rlut/v20260101'.format(domain, dataset, exp)
 elif domain == 'EUR-12':
-    path_in = '/leonardo_work/ICT26_ESP/CORDEX-CMIP6/DD/{0}/ICTP/{1}/{2}/r1i1p1f1/RegCM5-0/v1-r1/1hr/rlut/v20250415'.format(domain, dataset, exp)
+    #path_in = '/leonardo_work/ICT26_ESP/CORDEX-CMIP6/DD/{0}/ICTP/{1}/{2}/r1i1p1f1/RegCM5-0/v1-r1/1hr/rlut/v20250415'.format(domain, dataset, exp)
+    path_in = '/leonardo/home/userexternal/mdasilva/leonardo_work/MOAAP/paper/dataset/RCMs/CNRM/{0}/{1}/{2}/preproc'.format(domain, exp, dataset_)
 else:
     raise ValueError('Unknown domain: {0}'.format(domain))
 

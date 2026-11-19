@@ -59,7 +59,7 @@ for DOMAIN in "${DOMAIN_LIST[@]}"; do
 		${BIN}/regrid "${IN_FILE}" 36,58,0.1 -22,36,0.1 bil
             fi
 
-            CDO chname,PR,pr imerg_${YEAR}${MON}_1hr_v07b_lonlat.nc pr_${EXP}_IMERG_${DOMAIN}_1hr_${YEAR}${MON}.nc
+            CDO chname,PR,pr imerg_${YEAR}${MON}_1hr_v07b_lonlat.nc pr_${DOMAIN}_${EXP}_IMERG_1hr_${YEAR}${MON}0100.nc
 	    rm imerg_${YEAR}${MON}_1hr_v07b_lonlat.nc
 
         done

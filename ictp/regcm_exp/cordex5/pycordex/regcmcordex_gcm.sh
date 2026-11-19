@@ -2,7 +2,7 @@
 
 #SBATCH --account CMPNS_ictpclim
 #SBATCH -p dcgp_usr_prod
-#SBATCH -N 8
+#SBATCH -N 16
 #SBATCH --ntasks-per-node=112
 #SBATCH -t 12:00:00
 #SBATCH -J Pycordexer
@@ -61,9 +61,9 @@ do
 
   pids=""
   $pycordex/pycordexer.py $allargs $srffile $srfvars & pids+="$! "
-  #$pycordex/pycordexer.py $allargs $radfile $radvars & pids+="$! "
-  #$pycordex/pycordexer.py $allargs $stsfile $stsvars & pids+="$! "
-  #$pycordex/pycordexer.py $allargs $atmfile $atmvars & pids+="$! "
+  $pycordex/pycordexer.py $allargs $radfile $radvars & pids+="$! "
+  $pycordex/pycordexer.py $allargs $stsfile $stsvars & pids+="$! "
+  $pycordex/pycordexer.py $allargs $atmfile $atmvars & pids+="$! "
 
   for p in $pids; do wait $p || err=$?; done
   [[ $err ]] && exit -1

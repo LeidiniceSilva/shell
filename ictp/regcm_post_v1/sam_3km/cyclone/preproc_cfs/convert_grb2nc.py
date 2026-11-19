@@ -12,8 +12,8 @@ import xarray as xr
 
 BASE_DIR = "/leonardo/home/userexternal/mdasilva/leonardo_work/SAM-3km/postproc/cyclone/CFSv2"
 YEARS = [2018, 2019, 2020, 2021] # 2018, 2019, 2020, 2021
-PATTERN = "flxf*.grb2"      # e.g. flxf2018090118.01.2018090118.grb2
-OVERWRITE = False           # set True to redo files that already have a .nc
+PATTERN = "*_cdas1.t??z.pgrbhanl.grib2" # flxf*.grb2    
+OVERWRITE = False           
 
 def convert_grib2_to_single_netcdf(grib_filename, output_netcdf):
     """

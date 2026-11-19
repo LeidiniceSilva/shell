@@ -41,7 +41,7 @@ for f in files:
     time_datetime = pd.to_datetime(np.array(data_vars['time'].values, dtype='datetime64'))
     dT = 1 
 
-    DataName = 'ERA5_evaluation'
+    DataName = 'ERA5_reanalysis'
     OutputFolder = f'{path}/{domain}/output/'
 
     object_split = moaap(
