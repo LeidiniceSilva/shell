@@ -1,0 +1,2 @@
+srun: error: plugin_load_from_file: dlopen(/cinecalocal/slurm/qrmi-spank-plugin/spank_qrmi.so): /cinecalocal/slurm/qrmi-spank-plugin/spank_qrmi.so: cannot open shared object file: Permission denied
+srun: error: spank: /cinecalocal/slurm/qrmi-spank-plugin/spank_qrmi.so: Dlopen of plugin file failed
