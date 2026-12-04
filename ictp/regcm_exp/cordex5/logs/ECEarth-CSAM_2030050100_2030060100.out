@@ -1794,9 +1794,9 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
   This is RegCM 5
    GIT Revision: 5.0.1 compiled at: data : Oct 10 2025  time: 16:34:17
 
- : this run start at  : 2026-11-23 01:28:02+0100
+ : this run start at  : 2026-11-30 10:51:23+0100
  : it is submitted by : mdasilva
- : it is running on   : lrdn3950.leonardo.local
+ : it is running on   : lrdn3475.leonardo.local
  : it is using        :         1792   processors
  : in directory       : 
  /leonardo/home/userexternal/mdasilva/github_projects/shell/ictp/regcm_exp/corde
@@ -1944,7 +1944,7 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
     run type              = restart
     case title            = RegCM driven CLM4.5
     username              = mdasilva
-    hostname              = lrdn3950.leonardo.local
+    hostname              = lrdn3475.leonardo.local
  input data files:
     PFT physiology = 
  /leonardo_work/ICT26_ESP/RCMDATA//CLM45/pftdata/pft-physiology.c130503.nc
@@ -2060,30 +2060,123 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
     0.554      0.913       1.51       2.48       4.09       6.75       11.1    
      11.1       13.9    
  dzsoi_decomp   1.00000000000000     
+ Set    18 100% special land-units points to zero slope
+ Set    17 100% special land-units points to zero slope
+ Set     8 100% special land-units points to zero slope
+ Set     5 100% special land-units points to zero slope
+ Set     3 100% special land-units points to zero slope
  Set     2 100% special land-units points to zero slope
+ Set     2 100% special land-units points to zero slope
+ Set     6 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
  Set    10 100% special land-units points to zero slope
  Set     1 100% special land-units points to zero slope
  Set     1 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
+ Set    15 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
+ Set    14 100% special land-units points to zero slope
+ Set     2 100% special land-units points to zero slope
  Set    20 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
  Set     2 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
+ Set    23 100% special land-units points to zero slope
+ Set     2 100% special land-units points to zero slope
+ Set    10 100% special land-units points to zero slope
+ Set    11 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
+ Set    10 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
+ Set    30 100% special land-units points to zero slope
+ Set    10 100% special land-units points to zero slope
+ Set     2 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
+ Set     3 100% special land-units points to zero slope
+ Set     2 100% special land-units points to zero slope
+ Set    10 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
+ Set     2 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
+ Set     2 100% special land-units points to zero slope
+ Set     3 100% special land-units points to zero slope
+ Set     5 100% special land-units points to zero slope
+ Set     2 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
+ Set     2 100% special land-units points to zero slope
+ Set     3 100% special land-units points to zero slope
+ Set     3 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
+ Set    10 100% special land-units points to zero slope
+ Set     3 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
  Set     1 100% special land-units points to zero slope
  Set     2 100% special land-units points to zero slope
  Set    10 100% special land-units points to zero slope
- Set     2 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
  Set     2 100% special land-units points to zero slope
  Set     2 100% special land-units points to zero slope
  Set     1 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
+ Set     3 100% special land-units points to zero slope
+ Set    16 100% special land-units points to zero slope
+ Set     3 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
+ Set     2 100% special land-units points to zero slope
+ Set    16 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
+ Set     3 100% special land-units points to zero slope
+ Set    11 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
+ Set    12 100% special land-units points to zero slope
+ Set     7 100% special land-units points to zero slope
+ Set     5 100% special land-units points to zero slope
  Set     1 100% special land-units points to zero slope
  Set     4 100% special land-units points to zero slope
  Set     5 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
+ Set     3 100% special land-units points to zero slope
+ Set     6 100% special land-units points to zero slope
  Set     2 100% special land-units points to zero slope
- Set     5 100% special land-units points to zero slope
+ Set    14 100% special land-units points to zero slope
+ Set     2 100% special land-units points to zero slope
+ Attempting to read snow optical properties .....
+ Set     1 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
+ Set     2 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
+ Set     4 100% special land-units points to zero slope
+ Set     1 100% special land-units points to zero slope
+ Set    10 100% special land-units points to zero slope
+ Set     2 100% special land-units points to zero slope
+ Set     2 100% special land-units points to zero slope
+ Set     2 100% special land-units points to zero slope
+ Set     4 100% special land-units points to zero slope
+ Set    10 100% special land-units points to zero slope
+ Set     2 100% special land-units points to zero slope
+ Set     2 100% special land-units points to zero slope
+ Set    10 100% special land-units points to zero slope
+ Set     2 100% special land-units points to zero slope
+ Set    10 100% special land-units points to zero slope
  Set    10 100% special land-units points to zero slope
  Set     2 100% special land-units points to zero slope
  Set    15 100% special land-units points to zero slope
- Set     2 100% special land-units points to zero slope
- Set    27 100% special land-units points to zero slope
  Set    20 100% special land-units points to zero slope
+ Set     5 100% special land-units points to zero slope
+ Set    27 100% special land-units points to zero slope
+ Set    10 100% special land-units points to zero slope
+ Set     5 100% special land-units points to zero slope
+ Set    20 100% special land-units points to zero slope
+ Set    10 100% special land-units points to zero slope
  Set    40 100% special land-units points to zero slope
  Set    35 100% special land-units points to zero slope
  Set    25 100% special land-units points to zero slope
@@ -2091,99 +2184,6 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  Set     1 100% special land-units points to zero slope
  Set    11 100% special land-units points to zero slope
  Set    20 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set    15 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set     2 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set     3 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set     5 100% special land-units points to zero slope
- Set    10 100% special land-units points to zero slope
- Set    10 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set     6 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set     2 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set     2 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set    10 100% special land-units points to zero slope
- Set    10 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set     2 100% special land-units points to zero slope
- Set     5 100% special land-units points to zero slope
- Set    14 100% special land-units points to zero slope
- Set     3 100% special land-units points to zero slope
- Set    11 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set    18 100% special land-units points to zero slope
- Set    17 100% special land-units points to zero slope
- Set    16 100% special land-units points to zero slope
- Set    16 100% special land-units points to zero slope
- Set    11 100% special land-units points to zero slope
- Set     8 100% special land-units points to zero slope
- Set     7 100% special land-units points to zero slope
- Set     5 100% special land-units points to zero slope
- Set     5 100% special land-units points to zero slope
- Set     2 100% special land-units points to zero slope
- Set     2 100% special land-units points to zero slope
- Set     2 100% special land-units points to zero slope
- Set     3 100% special land-units points to zero slope
- Set     3 100% special land-units points to zero slope
- Set     2 100% special land-units points to zero slope
- Set     2 100% special land-units points to zero slope
- Set     2 100% special land-units points to zero slope
- Set     2 100% special land-units points to zero slope
- Attempting to read snow optical properties .....
- Set     3 100% special land-units points to zero slope
- Set    10 100% special land-units points to zero slope
- Set     6 100% special land-units points to zero slope
- Set    10 100% special land-units points to zero slope
- Set    14 100% special land-units points to zero slope
- Set    10 100% special land-units points to zero slope
- Set    23 100% special land-units points to zero slope
- Set    10 100% special land-units points to zero slope
- Set    30 100% special land-units points to zero slope
- Set    20 100% special land-units points to zero slope
- Set    12 100% special land-units points to zero slope
- Set    10 100% special land-units points to zero slope
- Set    10 100% special land-units points to zero slope
- Set    10 100% special land-units points to zero slope
- Set     4 100% special land-units points to zero slope
- Set     3 100% special land-units points to zero slope
- Set     2 100% special land-units points to zero slope
- Set     3 100% special land-units points to zero slope
- Set     2 100% special land-units points to zero slope
- Set     2 100% special land-units points to zero slope
- Set     3 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set     2 100% special land-units points to zero slope
- Set     2 100% special land-units points to zero slope
- Set     3 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set     3 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set     4 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
- Set     1 100% special land-units points to zero slope
  SnowOptics_init : 
  /leonardo_work/ICT26_ESP/RCMDATA//CLM45/snicardata/snicar_optics_5bnd_c090915.n
  c
@@ -2389,7 +2389,7 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  Opening new output file 
  /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
  AM-3//CSAM-3_RAD.2030050200.nc
- Elapsed seconds of run for this period :    780.5713    
+ Elapsed seconds of run for this period :    862.3906    
  SEARCH BC data for 2030050206 , step = 10752000
  READY  BC from     2030050200  to 2030050206 
  $$$  2030-05-02 00:00:00 UTC        
@@ -2548,7 +2548,7 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  Opening new output file 
  /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
  AM-3//CSAM-3_RAD.2030050300.nc
- Elapsed seconds of run for this period :    690.0024    
+ Elapsed seconds of run for this period :    809.5693    
  SEARCH BC data for 2030050306 , step = 10753920
  READY  BC from     2030050300  to 2030050306 
  $$$  2030-05-03 00:00:00 UTC        
@@ -2707,7 +2707,7 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  Opening new output file 
  /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
  AM-3//CSAM-3_RAD.2030050400.nc
- Elapsed seconds of run for this period :    721.3401    
+ Elapsed seconds of run for this period :    739.5294    
  SEARCH BC data for 2030050406 , step = 10755840
  READY  BC from     2030050400  to 2030050406 
  $$$  2030-05-04 00:00:00 UTC        
@@ -2866,7 +2866,7 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  Opening new output file 
  /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
  AM-3//CSAM-3_RAD.2030050500.nc
- Elapsed seconds of run for this period :    724.7905    
+ Elapsed seconds of run for this period :    734.2200    
  SEARCH BC data for 2030050506 , step = 10757760
  READY  BC from     2030050500  to 2030050506 
  $$$  2030-05-05 00:00:00 UTC        
@@ -3025,7 +3025,7 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  Opening new output file 
  /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
  AM-3//CSAM-3_RAD.2030050600.nc
- Elapsed seconds of run for this period :    685.5398    
+ Elapsed seconds of run for this period :    736.7688    
  SEARCH BC data for 2030050606 , step = 10759680
  READY  BC from     2030050600  to 2030050606 
  $$$  2030-05-06 00:00:00 UTC        
@@ -3184,7 +3184,7 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  Opening new output file 
  /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
  AM-3//CSAM-3_RAD.2030050700.nc
- Elapsed seconds of run for this period :    725.1343    
+ Elapsed seconds of run for this period :    741.5779    
  SEARCH BC data for 2030050706 , step = 10761600
  READY  BC from     2030050700  to 2030050706 
  $$$  2030-05-07 00:00:00 UTC        
@@ -3343,7 +3343,7 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  Opening new output file 
  /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
  AM-3//CSAM-3_RAD.2030050800.nc
- Elapsed seconds of run for this period :    688.2231    
+ Elapsed seconds of run for this period :    742.2915    
  SEARCH BC data for 2030050806 , step = 10763520
  READY  BC from     2030050800  to 2030050806 
  $$$  2030-05-08 00:00:00 UTC        
@@ -3502,7 +3502,7 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  Opening new output file 
  /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
  AM-3//CSAM-3_RAD.2030050900.nc
- Elapsed seconds of run for this period :    688.6973    
+ Elapsed seconds of run for this period :    757.1924    
  SEARCH BC data for 2030050906 , step = 10765440
  READY  BC from     2030050900  to 2030050906 
  $$$  2030-05-09 00:00:00 UTC        
@@ -3661,7 +3661,7 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  Opening new output file 
  /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
  AM-3//CSAM-3_RAD.2030051000.nc
- Elapsed seconds of run for this period :    689.6040    
+ Elapsed seconds of run for this period :    755.8159    
  SEARCH BC data for 2030051006 , step = 10767360
  READY  BC from     2030051000  to 2030051006 
  $$$  2030-05-10 00:00:00 UTC        
@@ -3820,7 +3820,7 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  Opening new output file 
  /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
  AM-3//CSAM-3_RAD.2030051100.nc
- Elapsed seconds of run for this period :    799.1777    
+ Elapsed seconds of run for this period :    757.1011    
  SEARCH BC data for 2030051106 , step = 10769280
  READY  BC from     2030051100  to 2030051106 
  $$$  2030-05-11 00:00:00 UTC        
@@ -3979,7 +3979,7 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  Opening new output file 
  /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
  AM-3//CSAM-3_RAD.2030051200.nc
- Elapsed seconds of run for this period :    770.4590    
+ Elapsed seconds of run for this period :    762.5371    
  SEARCH BC data for 2030051206 , step = 10771200
  READY  BC from     2030051200  to 2030051206 
  $$$  2030-05-12 00:00:00 UTC        
@@ -4138,7 +4138,7 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  Opening new output file 
  /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
  AM-3//CSAM-3_RAD.2030051300.nc
- Elapsed seconds of run for this period :    765.0742    
+ Elapsed seconds of run for this period :    761.0566    
  SEARCH BC data for 2030051306 , step = 10773120
  READY  BC from     2030051300  to 2030051306 
  $$$  2030-05-13 00:00:00 UTC        
@@ -4297,7 +4297,7 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  Opening new output file 
  /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
  AM-3//CSAM-3_RAD.2030051400.nc
- Elapsed seconds of run for this period :    806.4229    
+ Elapsed seconds of run for this period :    752.1934    
  SEARCH BC data for 2030051406 , step = 10775040
  READY  BC from     2030051400  to 2030051406 
  $$$  2030-05-14 00:00:00 UTC        
@@ -4456,7 +4456,7 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  Opening new output file 
  /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
  AM-3//CSAM-3_RAD.2030051500.nc
- Elapsed seconds of run for this period :    730.0586    
+ Elapsed seconds of run for this period :    756.2979    
  SEARCH BC data for 2030051506 , step = 10776960
  READY  BC from     2030051500  to 2030051506 
  $$$  2030-05-15 00:00:00 UTC        
@@ -4615,7 +4615,7 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  Opening new output file 
  /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
  AM-3//CSAM-3_RAD.2030051600.nc
- Elapsed seconds of run for this period :    774.1709    
+ Elapsed seconds of run for this period :    829.7178    
  SEARCH BC data for 2030051606 , step = 10778880
  READY  BC from     2030051600  to 2030051606 
  $$$  2030-05-16 00:00:00 UTC        
@@ -4780,7 +4780,7 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  Opening new output file 
  /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
  AM-3//CSAM-3_RAD.2030051700.nc
- Elapsed seconds of run for this period :    687.9785    
+ Elapsed seconds of run for this period :    842.3359    
  SEARCH BC data for 2030051706 , step = 10780800
  READY  BC from     2030051700  to 2030051706 
  $$$  2030-05-17 00:00:00 UTC        
@@ -4939,7 +4939,7 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  Opening new output file 
  /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
  AM-3//CSAM-3_RAD.2030051800.nc
- Elapsed seconds of run for this period :    685.6709    
+ Elapsed seconds of run for this period :    887.8418    
  SEARCH BC data for 2030051806 , step = 10782720
  READY  BC from     2030051800  to 2030051806 
  $$$  2030-05-18 00:00:00 UTC        
@@ -5098,7 +5098,7 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  Opening new output file 
  /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
  AM-3//CSAM-3_RAD.2030051900.nc
- Elapsed seconds of run for this period :    723.4424    
+ Elapsed seconds of run for this period :    882.6895    
  SEARCH BC data for 2030051906 , step = 10784640
  READY  BC from     2030051900  to 2030051906 
  $$$  2030-05-19 00:00:00 UTC        
@@ -5257,7 +5257,7 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  Opening new output file 
  /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
  AM-3//CSAM-3_RAD.2030052000.nc
- Elapsed seconds of run for this period :    727.3799    
+ Elapsed seconds of run for this period :    880.0781    
  SEARCH BC data for 2030052006 , step = 10786560
  READY  BC from     2030052000  to 2030052006 
  $$$  2030-05-20 00:00:00 UTC        
@@ -5416,7 +5416,7 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  Opening new output file 
  /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
  AM-3//CSAM-3_RAD.2030052100.nc
- Elapsed seconds of run for this period :    715.4541    
+ Elapsed seconds of run for this period :    905.6064    
  SEARCH BC data for 2030052106 , step = 10788480
  READY  BC from     2030052100  to 2030052106 
  $$$  2030-05-21 00:00:00 UTC        
@@ -5575,7 +5575,7 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  Opening new output file 
  /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
  AM-3//CSAM-3_RAD.2030052200.nc
- Elapsed seconds of run for this period :    688.7734    
+ Elapsed seconds of run for this period :    895.5742    
  SEARCH BC data for 2030052206 , step = 10790400
  READY  BC from     2030052200  to 2030052206 
  $$$  2030-05-22 00:00:00 UTC        
@@ -5734,7 +5734,7 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  Opening new output file 
  /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
  AM-3//CSAM-3_RAD.2030052300.nc
- Elapsed seconds of run for this period :    690.2168    
+ Elapsed seconds of run for this period :    893.6035    
  SEARCH BC data for 2030052306 , step = 10792320
  READY  BC from     2030052300  to 2030052306 
  $$$  2030-05-23 00:00:00 UTC        
@@ -5893,7 +5893,7 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  Opening new output file 
  /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
  AM-3//CSAM-3_RAD.2030052400.nc
- Elapsed seconds of run for this period :    687.3945    
+ Elapsed seconds of run for this period :    908.2070    
  SEARCH BC data for 2030052406 , step = 10794240
  READY  BC from     2030052400  to 2030052406 
  $$$  2030-05-24 00:00:00 UTC        
@@ -6052,7 +6052,7 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  Opening new output file 
  /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
  AM-3//CSAM-3_RAD.2030052500.nc
- Elapsed seconds of run for this period :    767.7285    
+ Elapsed seconds of run for this period :    909.1055    
  SEARCH BC data for 2030052506 , step = 10796160
  READY  BC from     2030052500  to 2030052506 
  $$$  2030-05-25 00:00:00 UTC        
@@ -6211,7 +6211,7 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  Opening new output file 
  /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
  AM-3//CSAM-3_RAD.2030052600.nc
- Elapsed seconds of run for this period :    812.2988    
+ Elapsed seconds of run for this period :    912.0996    
  SEARCH BC data for 2030052606 , step = 10798080
  READY  BC from     2030052600  to 2030052606 
  $$$  2030-05-26 00:00:00 UTC        
@@ -6370,7 +6370,7 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  Opening new output file 
  /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
  AM-3//CSAM-3_RAD.2030052700.nc
- Elapsed seconds of run for this period :    729.4375    
+ Elapsed seconds of run for this period :    892.0820    
  SEARCH BC data for 2030052706 , step = 10800000
  READY  BC from     2030052700  to 2030052706 
  $$$  2030-05-27 00:00:00 UTC        
@@ -6529,7 +6529,7 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  Opening new output file 
  /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
  AM-3//CSAM-3_RAD.2030052800.nc
- Elapsed seconds of run for this period :    800.0078    
+ Elapsed seconds of run for this period :    905.5879    
  SEARCH BC data for 2030052806 , step = 10801920
  READY  BC from     2030052800  to 2030052806 
  $$$  2030-05-28 00:00:00 UTC        
@@ -6594,3 +6594,590 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  ATM variables written at  2030-05-28 08:00:00 UTC        
  SRF variables written at  2030-05-28 08:00:00 UTC        
  RAD variables written at  2030-05-28 08:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-28 09:00:00 UTC        
+ SRF variables written at  2030-05-28 09:00:00 UTC        
+ RAD variables written at  2030-05-28 09:00:00 UTC        
+ $$$  2030-05-28 09:00:00 UTC        
+ $$$ max, min of ps (mb) =  1021.26  490.23
+ CLM History variables written
+ ATM variables written at  2030-05-28 10:00:00 UTC        
+ SRF variables written at  2030-05-28 10:00:00 UTC        
+ RAD variables written at  2030-05-28 10:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-28 11:00:00 UTC        
+ SRF variables written at  2030-05-28 11:00:00 UTC        
+ RAD variables written at  2030-05-28 11:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-28 12:00:00 UTC        
+ SRF variables written at  2030-05-28 12:00:00 UTC        
+ RAD variables written at  2030-05-28 12:00:00 UTC        
+ SEARCH BC data for 2030052818 , step = 10802880
+ READY  BC from     2030052812  to 2030052818 
+ $$$  2030-05-28 12:00:00 UTC        
+ $$$ max, min of ps (mb) =  1021.39  490.11
+ CLM History variables written
+ ATM variables written at  2030-05-28 13:00:00 UTC        
+ SRF variables written at  2030-05-28 13:00:00 UTC        
+ RAD variables written at  2030-05-28 13:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-28 14:00:00 UTC        
+ SRF variables written at  2030-05-28 14:00:00 UTC        
+ RAD variables written at  2030-05-28 14:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-28 15:00:00 UTC        
+ SRF variables written at  2030-05-28 15:00:00 UTC        
+ RAD variables written at  2030-05-28 15:00:00 UTC        
+ $$$  2030-05-28 15:00:00 UTC        
+ $$$ max, min of ps (mb) =  1021.15  489.66
+ CLM History variables written
+ ATM variables written at  2030-05-28 16:00:00 UTC        
+ SRF variables written at  2030-05-28 16:00:00 UTC        
+ RAD variables written at  2030-05-28 16:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-28 17:00:00 UTC        
+ SRF variables written at  2030-05-28 17:00:00 UTC        
+ RAD variables written at  2030-05-28 17:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-28 18:00:00 UTC        
+ SRF variables written at  2030-05-28 18:00:00 UTC        
+ RAD variables written at  2030-05-28 18:00:00 UTC        
+ SEARCH BC data for 2030052900 , step = 10803360
+ READY  BC from     2030052818  to 2030052900 
+ $$$  2030-05-28 18:00:00 UTC        
+ $$$ max, min of ps (mb) =  1020.84  489.36
+ CLM History variables written
+ ATM variables written at  2030-05-28 19:00:00 UTC        
+ SRF variables written at  2030-05-28 19:00:00 UTC        
+ RAD variables written at  2030-05-28 19:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-28 20:00:00 UTC        
+ SRF variables written at  2030-05-28 20:00:00 UTC        
+ RAD variables written at  2030-05-28 20:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-28 21:00:00 UTC        
+ SRF variables written at  2030-05-28 21:00:00 UTC        
+ RAD variables written at  2030-05-28 21:00:00 UTC        
+ $$$  2030-05-28 21:00:00 UTC        
+ $$$ max, min of ps (mb) =  1021.10  489.43
+ CLM History variables written
+ ATM variables written at  2030-05-28 22:00:00 UTC        
+ SRF variables written at  2030-05-28 22:00:00 UTC        
+ RAD variables written at  2030-05-28 22:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-28 23:00:00 UTC        
+ SRF variables written at  2030-05-28 23:00:00 UTC        
+ RAD variables written at  2030-05-28 23:00:00 UTC        
+ CLM History variables written
+ At  2030-05-29 00:00:00 UTC        
+ JDay    148.00000 solar declination angle =  21.39590975 degrees
+                   solar TSI irradiance    =    1355.9276 W/m^2
+ ATM variables written at  2030-05-29 00:00:00 UTC        
+ SRF variables written at  2030-05-29 00:00:00 UTC        
+ STS variables written at  2030-05-29 00:00:00 UTC        
+ RAD variables written at  2030-05-29 00:00:00 UTC        
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_ATM.2030052900.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_SRF.2030052900.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_STS.2030052900.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_RAD.2030052900.nc
+ Elapsed seconds of run for this period :    907.3047    
+ SEARCH BC data for 2030052906 , step = 10803840
+ READY  BC from     2030052900  to 2030052906 
+ $$$  2030-05-29 00:00:00 UTC        
+ $$$ max, min of ps (mb) =  1021.44  489.43
+ Updating aerosol optical properties...
+  # Updated VIS ext profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.110E-15
+    0.155E-12  0.372E-11  0.267E-10  0.106E-09  0.297E-09  0.661E-09  0.125E-08
+    0.208E-08  0.316E-08  0.447E-08  0.593E-08  0.750E-08  0.909E-08  0.106E-07
+    0.121E-07  0.134E-07  0.144E-07  0.153E-07  0.159E-07  0.163E-07  0.164E-07
+    0.164E-07  0.161E-07  0.157E-07  0.150E-07  0.143E-07  0.135E-07  0.125E-07
+    0.125E-07  0.115E-07  0.104E-07  0.924E-08  0.796E-08  0.648E-08  0.441E-08
+  # Updated VIS ssa profile #
+     1.00       1.00       1.00       1.00       1.00       1.00      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+  # Updated VIS asy profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+ CLM History variables written
+ ATM variables written at  2030-05-29 01:00:00 UTC        
+ SRF variables written at  2030-05-29 01:00:00 UTC        
+ RAD variables written at  2030-05-29 01:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-29 02:00:00 UTC        
+ SRF variables written at  2030-05-29 02:00:00 UTC        
+ RAD variables written at  2030-05-29 02:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-29 03:00:00 UTC        
+ SRF variables written at  2030-05-29 03:00:00 UTC        
+ RAD variables written at  2030-05-29 03:00:00 UTC        
+ $$$  2030-05-29 03:00:00 UTC        
+ $$$ max, min of ps (mb) =  1021.58  488.54
+ CLM History variables written
+ ATM variables written at  2030-05-29 04:00:00 UTC        
+ SRF variables written at  2030-05-29 04:00:00 UTC        
+ RAD variables written at  2030-05-29 04:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-29 05:00:00 UTC        
+ SRF variables written at  2030-05-29 05:00:00 UTC        
+ RAD variables written at  2030-05-29 05:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-29 06:00:00 UTC        
+ SRF variables written at  2030-05-29 06:00:00 UTC        
+ RAD variables written at  2030-05-29 06:00:00 UTC        
+ SEARCH BC data for 2030052912 , step = 10804320
+ READY  BC from     2030052906  to 2030052912 
+ $$$  2030-05-29 06:00:00 UTC        
+ $$$ max, min of ps (mb) =  1021.68  488.04
+ CLM History variables written
+ ATM variables written at  2030-05-29 07:00:00 UTC        
+ SRF variables written at  2030-05-29 07:00:00 UTC        
+ RAD variables written at  2030-05-29 07:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-29 08:00:00 UTC        
+ SRF variables written at  2030-05-29 08:00:00 UTC        
+ RAD variables written at  2030-05-29 08:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-29 09:00:00 UTC        
+ SRF variables written at  2030-05-29 09:00:00 UTC        
+ RAD variables written at  2030-05-29 09:00:00 UTC        
+ $$$  2030-05-29 09:00:00 UTC        
+ $$$ max, min of ps (mb) =  1022.74  488.22
+ CLM History variables written
+ ATM variables written at  2030-05-29 10:00:00 UTC        
+ SRF variables written at  2030-05-29 10:00:00 UTC        
+ RAD variables written at  2030-05-29 10:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-29 11:00:00 UTC        
+ SRF variables written at  2030-05-29 11:00:00 UTC        
+ RAD variables written at  2030-05-29 11:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-29 12:00:00 UTC        
+ SRF variables written at  2030-05-29 12:00:00 UTC        
+ RAD variables written at  2030-05-29 12:00:00 UTC        
+ SEARCH BC data for 2030052918 , step = 10804800
+ READY  BC from     2030052912  to 2030052918 
+ $$$  2030-05-29 12:00:00 UTC        
+ $$$ max, min of ps (mb) =  1024.54  488.65
+ CLM History variables written
+ ATM variables written at  2030-05-29 13:00:00 UTC        
+ SRF variables written at  2030-05-29 13:00:00 UTC        
+ RAD variables written at  2030-05-29 13:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-29 14:00:00 UTC        
+ SRF variables written at  2030-05-29 14:00:00 UTC        
+ RAD variables written at  2030-05-29 14:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-29 15:00:00 UTC        
+ SRF variables written at  2030-05-29 15:00:00 UTC        
+ RAD variables written at  2030-05-29 15:00:00 UTC        
+ $$$  2030-05-29 15:00:00 UTC        
+ $$$ max, min of ps (mb) =  1023.92  488.38
+ CLM History variables written
+ ATM variables written at  2030-05-29 16:00:00 UTC        
+ SRF variables written at  2030-05-29 16:00:00 UTC        
+ RAD variables written at  2030-05-29 16:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-29 17:00:00 UTC        
+ SRF variables written at  2030-05-29 17:00:00 UTC        
+ RAD variables written at  2030-05-29 17:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-29 18:00:00 UTC        
+ SRF variables written at  2030-05-29 18:00:00 UTC        
+ RAD variables written at  2030-05-29 18:00:00 UTC        
+ SEARCH BC data for 2030053000 , step = 10805280
+ READY  BC from     2030052918  to 2030053000 
+ $$$  2030-05-29 18:00:00 UTC        
+ $$$ max, min of ps (mb) =  1023.98  488.53
+ CLM History variables written
+ ATM variables written at  2030-05-29 19:00:00 UTC        
+ SRF variables written at  2030-05-29 19:00:00 UTC        
+ RAD variables written at  2030-05-29 19:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-29 20:00:00 UTC        
+ SRF variables written at  2030-05-29 20:00:00 UTC        
+ RAD variables written at  2030-05-29 20:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-29 21:00:00 UTC        
+ SRF variables written at  2030-05-29 21:00:00 UTC        
+ RAD variables written at  2030-05-29 21:00:00 UTC        
+ $$$  2030-05-29 21:00:00 UTC        
+ $$$ max, min of ps (mb) =  1024.29  488.94
+ CLM History variables written
+ ATM variables written at  2030-05-29 22:00:00 UTC        
+ SRF variables written at  2030-05-29 22:00:00 UTC        
+ RAD variables written at  2030-05-29 22:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-29 23:00:00 UTC        
+ SRF variables written at  2030-05-29 23:00:00 UTC        
+ RAD variables written at  2030-05-29 23:00:00 UTC        
+ CLM History variables written
+ At  2030-05-30 00:00:00 UTC        
+ JDay    149.00000 solar declination angle =  21.55602844 degrees
+                   solar TSI irradiance    =    1355.9276 W/m^2
+ ATM variables written at  2030-05-30 00:00:00 UTC        
+ SRF variables written at  2030-05-30 00:00:00 UTC        
+ STS variables written at  2030-05-30 00:00:00 UTC        
+ RAD variables written at  2030-05-30 00:00:00 UTC        
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_ATM.2030053000.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_SRF.2030053000.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_STS.2030053000.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_RAD.2030053000.nc
+ Elapsed seconds of run for this period :    921.7383    
+ SEARCH BC data for 2030053006 , step = 10805760
+ READY  BC from     2030053000  to 2030053006 
+ $$$  2030-05-30 00:00:00 UTC        
+ $$$ max, min of ps (mb) =  1025.16  489.42
+ Updating aerosol optical properties...
+  # Updated VIS ext profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.110E-15
+    0.155E-12  0.372E-11  0.267E-10  0.106E-09  0.297E-09  0.661E-09  0.125E-08
+    0.208E-08  0.316E-08  0.447E-08  0.593E-08  0.750E-08  0.909E-08  0.106E-07
+    0.121E-07  0.134E-07  0.144E-07  0.153E-07  0.159E-07  0.163E-07  0.164E-07
+    0.164E-07  0.161E-07  0.157E-07  0.150E-07  0.143E-07  0.135E-07  0.125E-07
+    0.125E-07  0.115E-07  0.104E-07  0.924E-08  0.796E-08  0.648E-08  0.441E-08
+  # Updated VIS ssa profile #
+     1.00       1.00       1.00       1.00       1.00       1.00      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+  # Updated VIS asy profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+ CLM History variables written
+ ATM variables written at  2030-05-30 01:00:00 UTC        
+ SRF variables written at  2030-05-30 01:00:00 UTC        
+ RAD variables written at  2030-05-30 01:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-30 02:00:00 UTC        
+ SRF variables written at  2030-05-30 02:00:00 UTC        
+ RAD variables written at  2030-05-30 02:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-30 03:00:00 UTC        
+ SRF variables written at  2030-05-30 03:00:00 UTC        
+ RAD variables written at  2030-05-30 03:00:00 UTC        
+ $$$  2030-05-30 03:00:00 UTC        
+ $$$ max, min of ps (mb) =  1025.48  489.44
+ CLM History variables written
+ ATM variables written at  2030-05-30 04:00:00 UTC        
+ SRF variables written at  2030-05-30 04:00:00 UTC        
+ RAD variables written at  2030-05-30 04:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-30 05:00:00 UTC        
+ SRF variables written at  2030-05-30 05:00:00 UTC        
+ RAD variables written at  2030-05-30 05:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-30 06:00:00 UTC        
+ SRF variables written at  2030-05-30 06:00:00 UTC        
+ RAD variables written at  2030-05-30 06:00:00 UTC        
+ SEARCH BC data for 2030053012 , step = 10806240
+ READY  BC from     2030053006  to 2030053012 
+ $$$  2030-05-30 06:00:00 UTC        
+ $$$ max, min of ps (mb) =  1026.32  489.74
+ CLM History variables written
+ ATM variables written at  2030-05-30 07:00:00 UTC        
+ SRF variables written at  2030-05-30 07:00:00 UTC        
+ RAD variables written at  2030-05-30 07:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-30 08:00:00 UTC        
+ SRF variables written at  2030-05-30 08:00:00 UTC        
+ RAD variables written at  2030-05-30 08:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-30 09:00:00 UTC        
+ SRF variables written at  2030-05-30 09:00:00 UTC        
+ RAD variables written at  2030-05-30 09:00:00 UTC        
+ $$$  2030-05-30 09:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.90  490.58
+ CLM History variables written
+ ATM variables written at  2030-05-30 10:00:00 UTC        
+ SRF variables written at  2030-05-30 10:00:00 UTC        
+ RAD variables written at  2030-05-30 10:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-30 11:00:00 UTC        
+ SRF variables written at  2030-05-30 11:00:00 UTC        
+ RAD variables written at  2030-05-30 11:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-30 12:00:00 UTC        
+ SRF variables written at  2030-05-30 12:00:00 UTC        
+ RAD variables written at  2030-05-30 12:00:00 UTC        
+ SEARCH BC data for 2030053018 , step = 10806720
+ READY  BC from     2030053012  to 2030053018 
+ $$$  2030-05-30 12:00:00 UTC        
+ $$$ max, min of ps (mb) =  1029.40  491.18
+ CLM History variables written
+ ATM variables written at  2030-05-30 13:00:00 UTC        
+ SRF variables written at  2030-05-30 13:00:00 UTC        
+ RAD variables written at  2030-05-30 13:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-30 14:00:00 UTC        
+ SRF variables written at  2030-05-30 14:00:00 UTC        
+ RAD variables written at  2030-05-30 14:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-30 15:00:00 UTC        
+ SRF variables written at  2030-05-30 15:00:00 UTC        
+ RAD variables written at  2030-05-30 15:00:00 UTC        
+ $$$  2030-05-30 15:00:00 UTC        
+ $$$ max, min of ps (mb) =  1029.00  491.21
+ CLM History variables written
+ ATM variables written at  2030-05-30 16:00:00 UTC        
+ SRF variables written at  2030-05-30 16:00:00 UTC        
+ RAD variables written at  2030-05-30 16:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-30 17:00:00 UTC        
+ SRF variables written at  2030-05-30 17:00:00 UTC        
+ RAD variables written at  2030-05-30 17:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-30 18:00:00 UTC        
+ SRF variables written at  2030-05-30 18:00:00 UTC        
+ RAD variables written at  2030-05-30 18:00:00 UTC        
+ SEARCH BC data for 2030053100 , step = 10807200
+ READY  BC from     2030053018  to 2030053100 
+ $$$  2030-05-30 18:00:00 UTC        
+ $$$ max, min of ps (mb) =  1028.33  491.58
+ CLM History variables written
+ ATM variables written at  2030-05-30 19:00:00 UTC        
+ SRF variables written at  2030-05-30 19:00:00 UTC        
+ RAD variables written at  2030-05-30 19:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-30 20:00:00 UTC        
+ SRF variables written at  2030-05-30 20:00:00 UTC        
+ RAD variables written at  2030-05-30 20:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-30 21:00:00 UTC        
+ SRF variables written at  2030-05-30 21:00:00 UTC        
+ RAD variables written at  2030-05-30 21:00:00 UTC        
+ $$$  2030-05-30 21:00:00 UTC        
+ $$$ max, min of ps (mb) =  1028.61  492.18
+ CLM History variables written
+ ATM variables written at  2030-05-30 22:00:00 UTC        
+ SRF variables written at  2030-05-30 22:00:00 UTC        
+ RAD variables written at  2030-05-30 22:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-30 23:00:00 UTC        
+ SRF variables written at  2030-05-30 23:00:00 UTC        
+ RAD variables written at  2030-05-30 23:00:00 UTC        
+ CLM History variables written
+ At  2030-05-31 00:00:00 UTC        
+ JDay    150.00000 solar declination angle =  21.70992510 degrees
+                   solar TSI irradiance    =    1355.9276 W/m^2
+ ATM variables written at  2030-05-31 00:00:00 UTC        
+ SRF variables written at  2030-05-31 00:00:00 UTC        
+ STS variables written at  2030-05-31 00:00:00 UTC        
+ RAD variables written at  2030-05-31 00:00:00 UTC        
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_ATM.2030053100.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_SRF.2030053100.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_STS.2030053100.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_RAD.2030053100.nc
+ Elapsed seconds of run for this period :    923.3945    
+ SEARCH BC data for 2030053106 , step = 10807680
+ READY  BC from     2030053100  to 2030053106 
+ $$$  2030-05-31 00:00:00 UTC        
+ $$$ max, min of ps (mb) =  1029.44  492.64
+ Updating aerosol optical properties...
+  # Updated VIS ext profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.110E-15
+    0.155E-12  0.372E-11  0.267E-10  0.106E-09  0.297E-09  0.661E-09  0.125E-08
+    0.208E-08  0.316E-08  0.447E-08  0.593E-08  0.750E-08  0.909E-08  0.106E-07
+    0.121E-07  0.134E-07  0.144E-07  0.153E-07  0.159E-07  0.163E-07  0.164E-07
+    0.164E-07  0.161E-07  0.157E-07  0.150E-07  0.143E-07  0.135E-07  0.125E-07
+    0.125E-07  0.115E-07  0.104E-07  0.924E-08  0.796E-08  0.648E-08  0.441E-08
+  # Updated VIS ssa profile #
+     1.00       1.00       1.00       1.00       1.00       1.00      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+  # Updated VIS asy profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+ CLM History variables written
+ ATM variables written at  2030-05-31 01:00:00 UTC        
+ SRF variables written at  2030-05-31 01:00:00 UTC        
+ RAD variables written at  2030-05-31 01:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-31 02:00:00 UTC        
+ SRF variables written at  2030-05-31 02:00:00 UTC        
+ RAD variables written at  2030-05-31 02:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-31 03:00:00 UTC        
+ SRF variables written at  2030-05-31 03:00:00 UTC        
+ RAD variables written at  2030-05-31 03:00:00 UTC        
+ $$$  2030-05-31 03:00:00 UTC        
+ $$$ max, min of ps (mb) =  1029.38  492.50
+ CLM History variables written
+ ATM variables written at  2030-05-31 04:00:00 UTC        
+ SRF variables written at  2030-05-31 04:00:00 UTC        
+ RAD variables written at  2030-05-31 04:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-31 05:00:00 UTC        
+ SRF variables written at  2030-05-31 05:00:00 UTC        
+ RAD variables written at  2030-05-31 05:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-31 06:00:00 UTC        
+ SRF variables written at  2030-05-31 06:00:00 UTC        
+ RAD variables written at  2030-05-31 06:00:00 UTC        
+ SEARCH BC data for 2030053112 , step = 10808160
+ READY  BC from     2030053106  to 2030053112 
+ $$$  2030-05-31 06:00:00 UTC        
+ $$$ max, min of ps (mb) =  1028.95  492.38
+ CLM History variables written
+ ATM variables written at  2030-05-31 07:00:00 UTC        
+ SRF variables written at  2030-05-31 07:00:00 UTC        
+ RAD variables written at  2030-05-31 07:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-31 08:00:00 UTC        
+ SRF variables written at  2030-05-31 08:00:00 UTC        
+ RAD variables written at  2030-05-31 08:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-31 09:00:00 UTC        
+ SRF variables written at  2030-05-31 09:00:00 UTC        
+ RAD variables written at  2030-05-31 09:00:00 UTC        
+ $$$  2030-05-31 09:00:00 UTC        
+ $$$ max, min of ps (mb) =  1029.13  492.75
+ CLM History variables written
+ ATM variables written at  2030-05-31 10:00:00 UTC        
+ SRF variables written at  2030-05-31 10:00:00 UTC        
+ RAD variables written at  2030-05-31 10:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-31 11:00:00 UTC        
+ SRF variables written at  2030-05-31 11:00:00 UTC        
+ RAD variables written at  2030-05-31 11:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-31 12:00:00 UTC        
+ SRF variables written at  2030-05-31 12:00:00 UTC        
+ RAD variables written at  2030-05-31 12:00:00 UTC        
+ SEARCH BC data for 2030053118 , step = 10808640
+ READY  BC from     2030053112  to 2030053118 
+ $$$  2030-05-31 12:00:00 UTC        
+ $$$ max, min of ps (mb) =  1029.19  493.09
+ CLM History variables written
+ ATM variables written at  2030-05-31 13:00:00 UTC        
+ SRF variables written at  2030-05-31 13:00:00 UTC        
+ RAD variables written at  2030-05-31 13:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-31 14:00:00 UTC        
+ SRF variables written at  2030-05-31 14:00:00 UTC        
+ RAD variables written at  2030-05-31 14:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-31 15:00:00 UTC        
+ SRF variables written at  2030-05-31 15:00:00 UTC        
+ RAD variables written at  2030-05-31 15:00:00 UTC        
+ $$$  2030-05-31 15:00:00 UTC        
+ $$$ max, min of ps (mb) =  1028.34  492.96
+ CLM History variables written
+ ATM variables written at  2030-05-31 16:00:00 UTC        
+ SRF variables written at  2030-05-31 16:00:00 UTC        
+ RAD variables written at  2030-05-31 16:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-31 17:00:00 UTC        
+ SRF variables written at  2030-05-31 17:00:00 UTC        
+ RAD variables written at  2030-05-31 17:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-31 18:00:00 UTC        
+ SRF variables written at  2030-05-31 18:00:00 UTC        
+ RAD variables written at  2030-05-31 18:00:00 UTC        
+ SEARCH BC data for 2030060100 , step = 10809120
+ READY  BC from     2030053118  to 2030060100 
+ $$$  2030-05-31 18:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.66  492.92
+ CLM History variables written
+ ATM variables written at  2030-05-31 19:00:00 UTC        
+ SRF variables written at  2030-05-31 19:00:00 UTC        
+ RAD variables written at  2030-05-31 19:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-31 20:00:00 UTC        
+ SRF variables written at  2030-05-31 20:00:00 UTC        
+ RAD variables written at  2030-05-31 20:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-31 21:00:00 UTC        
+ SRF variables written at  2030-05-31 21:00:00 UTC        
+ RAD variables written at  2030-05-31 21:00:00 UTC        
+ $$$  2030-05-31 21:00:00 UTC        
+ $$$ max, min of ps (mb) =  1028.54  493.01
+ CLM History variables written
+ ATM variables written at  2030-05-31 22:00:00 UTC        
+ SRF variables written at  2030-05-31 22:00:00 UTC        
+ RAD variables written at  2030-05-31 22:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2030-05-31 23:00:00 UTC        
+ SRF variables written at  2030-05-31 23:00:00 UTC        
+ RAD variables written at  2030-05-31 23:00:00 UTC        
+ Write restart file for CLM at  2030-06-01 00:00:00 UTC        
+ Creating history file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3.clm.regcm.h0.203006.nc
+ CLM History variables written
+ CLM History variables written
+ Closing local history file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3.clm.regcm.h0.203006.nc
+ Closing local history file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3.clm.regcm.h1.20300501_03600.nc
+ Writing restart dataset on 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3/CSAM-3.clm.regcm.r.2030060100.nc
+ Writing restart dataset on 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3.clm.regcm.rh0.2030060100.nc
+ Writing restart dataset on 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3.clm.regcm.rh1.2030060100.nc
+ Successfully wrote out restart data for CLM 4.5
+ At  2030-06-01 00:00:00 UTC        
+ JDay    151.00000 solar declination angle =  21.85754526 degrees
+                   solar TSI irradiance    =    1355.9381 W/m^2
+ ATM variables written at  2030-06-01 00:00:00 UTC        
+ SRF variables written at  2030-06-01 00:00:00 UTC        
+ STS variables written at  2030-06-01 00:00:00 UTC        
+ RAD variables written at  2030-06-01 00:00:00 UTC        
+ SAV variables written at  2030-06-01 00:00:00 UTC        
+ Final time  2030-06-01 00:00:00 UTC reached.
+ Elapsed seconds of run for this final timeslice :    978.2969    
+ : this run stops at  : 2026-11-30 19:39:58+0100
+ : Run has been completed using         1792  processors.
+ : Total elapsed seconds of run :    25944.3384399768     
+ RegCM V5 simulation successfully reached end

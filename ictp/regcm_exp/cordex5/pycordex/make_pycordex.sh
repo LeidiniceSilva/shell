@@ -25,11 +25,11 @@ base=/leonardo/home/userexternal/mdasilva/leonardo_scratch
 hdir=/leonardo/home/userexternal/mdasilva/github_projects/shell/ictp/regcm_exp/cordex5/pycordex
 
 # start and end year(s)
-yr0=2020
-yr1=2020
+yr0=2021
+yr1=2021
 # start and end month(s)
-mn0=1
-mn1=4
+mn0=9
+mn1=12
 
 ########################
 ##### end of input #####
