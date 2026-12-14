@@ -1,6 +1,6 @@
 #!/bin/csh
 
-set dir	= /leonardo/home/userexternal/mdasilva/leonardo_work/TempestExtremes/
+set dir	= /leonardo/home/userexternal/mdasilva/leonardo_work/TempestExtremes/Test/
 
 # input
 set inFile_slp = ${dir}input/msl_era5_6hr_1-5Jan2020_chname.nc
