@@ -1,10 +1,11 @@
 #!/bin/bash
 
-domain=SAM-12
+domain=AUS-12
+dataset=ERA5
 
 base=/leonardo/home/userexternal/mdasilva/leonardo_work/TempestExtremes/ECyclone
-indir=$base/$domain/input
-outdir=$base/$domain/input
+indir=$base/$domain/$dataset/input
+outdir=$base/$domain/$dataset/input
 orog=$base/orog/orog_${domain}_ERA5_evaluation_r1i1p1f1_ICTP_RegCM5-0_v1-r1_fx.nc
 
 pre=${domain}_ERA5_evaluation_r1i1p1f1_ICTP_RegCM5-0_v1-r1_6hr

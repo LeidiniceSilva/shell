@@ -3655,3 +3655,3529 @@ MPI startup(): Warning: I_MPI_PMI_LIBRARY will be ignored since the hydra proces
  Opening new output file 
  /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
  AM-3//CSAM-3_SRF.2032071000.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_STS.2032071000.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_RAD.2032071000.nc
+ Elapsed seconds of run for this period :    678.9165    
+ SEARCH BC data for 2032071006 , step = 12288000
+ READY  BC from     2032071000  to 2032071006 
+ $$$  2032-07-10 00:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.84  483.55
+ Updating aerosol optical properties...
+  # Updated VIS ext profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.115E-15
+    0.162E-12  0.389E-11  0.279E-10  0.111E-09  0.311E-09  0.690E-09  0.130E-08
+    0.218E-08  0.331E-08  0.467E-08  0.620E-08  0.784E-08  0.951E-08  0.111E-07
+    0.126E-07  0.140E-07  0.151E-07  0.160E-07  0.166E-07  0.170E-07  0.172E-07
+    0.171E-07  0.168E-07  0.164E-07  0.157E-07  0.150E-07  0.141E-07  0.131E-07
+    0.131E-07  0.120E-07  0.109E-07  0.966E-08  0.832E-08  0.678E-08  0.462E-08
+  # Updated VIS ssa profile #
+     1.00       1.00       1.00       1.00       1.00       1.00      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+  # Updated VIS asy profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+ CLM History variables written
+ ATM variables written at  2032-07-10 01:00:00 UTC        
+ SRF variables written at  2032-07-10 01:00:00 UTC        
+ RAD variables written at  2032-07-10 01:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-10 02:00:00 UTC        
+ SRF variables written at  2032-07-10 02:00:00 UTC        
+ RAD variables written at  2032-07-10 02:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-10 03:00:00 UTC        
+ SRF variables written at  2032-07-10 03:00:00 UTC        
+ RAD variables written at  2032-07-10 03:00:00 UTC        
+ $$$  2032-07-10 03:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.67  484.69
+ CLM History variables written
+ ATM variables written at  2032-07-10 04:00:00 UTC        
+ SRF variables written at  2032-07-10 04:00:00 UTC        
+ RAD variables written at  2032-07-10 04:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-10 05:00:00 UTC        
+ SRF variables written at  2032-07-10 05:00:00 UTC        
+ RAD variables written at  2032-07-10 05:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-10 06:00:00 UTC        
+ SRF variables written at  2032-07-10 06:00:00 UTC        
+ RAD variables written at  2032-07-10 06:00:00 UTC        
+ SEARCH BC data for 2032071012 , step = 12288480
+ READY  BC from     2032071006  to 2032071012 
+ $$$  2032-07-10 06:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.08  486.72
+ CLM History variables written
+ ATM variables written at  2032-07-10 07:00:00 UTC        
+ SRF variables written at  2032-07-10 07:00:00 UTC        
+ RAD variables written at  2032-07-10 07:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-10 08:00:00 UTC        
+ SRF variables written at  2032-07-10 08:00:00 UTC        
+ RAD variables written at  2032-07-10 08:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-10 09:00:00 UTC        
+ SRF variables written at  2032-07-10 09:00:00 UTC        
+ RAD variables written at  2032-07-10 09:00:00 UTC        
+ $$$  2032-07-10 09:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.83  489.19
+ CLM History variables written
+ ATM variables written at  2032-07-10 10:00:00 UTC        
+ SRF variables written at  2032-07-10 10:00:00 UTC        
+ RAD variables written at  2032-07-10 10:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-10 11:00:00 UTC        
+ SRF variables written at  2032-07-10 11:00:00 UTC        
+ RAD variables written at  2032-07-10 11:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-10 12:00:00 UTC        
+ SRF variables written at  2032-07-10 12:00:00 UTC        
+ RAD variables written at  2032-07-10 12:00:00 UTC        
+ SEARCH BC data for 2032071018 , step = 12288960
+ READY  BC from     2032071012  to 2032071018 
+ $$$  2032-07-10 12:00:00 UTC        
+ $$$ max, min of ps (mb) =  1028.67  491.07
+ CLM History variables written
+ ATM variables written at  2032-07-10 13:00:00 UTC        
+ SRF variables written at  2032-07-10 13:00:00 UTC        
+ RAD variables written at  2032-07-10 13:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-10 14:00:00 UTC        
+ SRF variables written at  2032-07-10 14:00:00 UTC        
+ RAD variables written at  2032-07-10 14:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-10 15:00:00 UTC        
+ SRF variables written at  2032-07-10 15:00:00 UTC        
+ RAD variables written at  2032-07-10 15:00:00 UTC        
+ $$$  2032-07-10 15:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.48  491.71
+ CLM History variables written
+ ATM variables written at  2032-07-10 16:00:00 UTC        
+ SRF variables written at  2032-07-10 16:00:00 UTC        
+ RAD variables written at  2032-07-10 16:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-10 17:00:00 UTC        
+ SRF variables written at  2032-07-10 17:00:00 UTC        
+ RAD variables written at  2032-07-10 17:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-10 18:00:00 UTC        
+ SRF variables written at  2032-07-10 18:00:00 UTC        
+ RAD variables written at  2032-07-10 18:00:00 UTC        
+ SEARCH BC data for 2032071100 , step = 12289440
+ READY  BC from     2032071018  to 2032071100 
+ $$$  2032-07-10 18:00:00 UTC        
+ $$$ max, min of ps (mb) =  1026.79  492.46
+ CLM History variables written
+ ATM variables written at  2032-07-10 19:00:00 UTC        
+ SRF variables written at  2032-07-10 19:00:00 UTC        
+ RAD variables written at  2032-07-10 19:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-10 20:00:00 UTC        
+ SRF variables written at  2032-07-10 20:00:00 UTC        
+ RAD variables written at  2032-07-10 20:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-10 21:00:00 UTC        
+ SRF variables written at  2032-07-10 21:00:00 UTC        
+ RAD variables written at  2032-07-10 21:00:00 UTC        
+ $$$  2032-07-10 21:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.22  493.47
+ CLM History variables written
+ ATM variables written at  2032-07-10 22:00:00 UTC        
+ SRF variables written at  2032-07-10 22:00:00 UTC        
+ RAD variables written at  2032-07-10 22:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-10 23:00:00 UTC        
+ SRF variables written at  2032-07-10 23:00:00 UTC        
+ RAD variables written at  2032-07-10 23:00:00 UTC        
+ CLM History variables written
+ At  2032-07-11 00:00:00 UTC        
+ JDay    192.00000 solar declination angle =  22.21770168 degrees
+                   solar TSI irradiance    =    1355.8510 W/m^2
+ ATM variables written at  2032-07-11 00:00:00 UTC        
+ SRF variables written at  2032-07-11 00:00:00 UTC        
+ STS variables written at  2032-07-11 00:00:00 UTC        
+ RAD variables written at  2032-07-11 00:00:00 UTC        
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_ATM.2032071100.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_SRF.2032071100.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_STS.2032071100.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_RAD.2032071100.nc
+ Elapsed seconds of run for this period :    677.2202    
+ SEARCH BC data for 2032071106 , step = 12289920
+ READY  BC from     2032071100  to 2032071106 
+ $$$  2032-07-11 00:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.34  494.05
+ Updating aerosol optical properties...
+  # Updated VIS ext profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.115E-15
+    0.162E-12  0.389E-11  0.279E-10  0.111E-09  0.311E-09  0.690E-09  0.130E-08
+    0.218E-08  0.331E-08  0.467E-08  0.620E-08  0.784E-08  0.951E-08  0.111E-07
+    0.126E-07  0.140E-07  0.151E-07  0.160E-07  0.166E-07  0.170E-07  0.172E-07
+    0.171E-07  0.168E-07  0.164E-07  0.157E-07  0.150E-07  0.141E-07  0.131E-07
+    0.131E-07  0.120E-07  0.109E-07  0.966E-08  0.832E-08  0.678E-08  0.462E-08
+  # Updated VIS ssa profile #
+     1.00       1.00       1.00       1.00       1.00       1.00      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+  # Updated VIS asy profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+ CLM History variables written
+ ATM variables written at  2032-07-11 01:00:00 UTC        
+ SRF variables written at  2032-07-11 01:00:00 UTC        
+ RAD variables written at  2032-07-11 01:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-11 02:00:00 UTC        
+ SRF variables written at  2032-07-11 02:00:00 UTC        
+ RAD variables written at  2032-07-11 02:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-11 03:00:00 UTC        
+ SRF variables written at  2032-07-11 03:00:00 UTC        
+ RAD variables written at  2032-07-11 03:00:00 UTC        
+ $$$  2032-07-11 03:00:00 UTC        
+ $$$ max, min of ps (mb) =  1026.03  493.81
+ CLM History variables written
+ ATM variables written at  2032-07-11 04:00:00 UTC        
+ SRF variables written at  2032-07-11 04:00:00 UTC        
+ RAD variables written at  2032-07-11 04:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-11 05:00:00 UTC        
+ SRF variables written at  2032-07-11 05:00:00 UTC        
+ RAD variables written at  2032-07-11 05:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-11 06:00:00 UTC        
+ SRF variables written at  2032-07-11 06:00:00 UTC        
+ RAD variables written at  2032-07-11 06:00:00 UTC        
+ SEARCH BC data for 2032071112 , step = 12290400
+ READY  BC from     2032071106  to 2032071112 
+ $$$  2032-07-11 06:00:00 UTC        
+ $$$ max, min of ps (mb) =  1024.88  493.53
+ CLM History variables written
+ ATM variables written at  2032-07-11 07:00:00 UTC        
+ SRF variables written at  2032-07-11 07:00:00 UTC        
+ RAD variables written at  2032-07-11 07:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-11 08:00:00 UTC        
+ SRF variables written at  2032-07-11 08:00:00 UTC        
+ RAD variables written at  2032-07-11 08:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-11 09:00:00 UTC        
+ SRF variables written at  2032-07-11 09:00:00 UTC        
+ RAD variables written at  2032-07-11 09:00:00 UTC        
+ $$$  2032-07-11 09:00:00 UTC        
+ $$$ max, min of ps (mb) =  1025.28  493.89
+ CLM History variables written
+ ATM variables written at  2032-07-11 10:00:00 UTC        
+ SRF variables written at  2032-07-11 10:00:00 UTC        
+ RAD variables written at  2032-07-11 10:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-11 11:00:00 UTC        
+ SRF variables written at  2032-07-11 11:00:00 UTC        
+ RAD variables written at  2032-07-11 11:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-11 12:00:00 UTC        
+ SRF variables written at  2032-07-11 12:00:00 UTC        
+ RAD variables written at  2032-07-11 12:00:00 UTC        
+ SEARCH BC data for 2032071118 , step = 12290880
+ READY  BC from     2032071112  to 2032071118 
+ $$$  2032-07-11 12:00:00 UTC        
+ $$$ max, min of ps (mb) =  1025.88  494.44
+ CLM History variables written
+ ATM variables written at  2032-07-11 13:00:00 UTC        
+ SRF variables written at  2032-07-11 13:00:00 UTC        
+ RAD variables written at  2032-07-11 13:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-11 14:00:00 UTC        
+ SRF variables written at  2032-07-11 14:00:00 UTC        
+ RAD variables written at  2032-07-11 14:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-11 15:00:00 UTC        
+ SRF variables written at  2032-07-11 15:00:00 UTC        
+ RAD variables written at  2032-07-11 15:00:00 UTC        
+ $$$  2032-07-11 15:00:00 UTC        
+ $$$ max, min of ps (mb) =  1024.56  494.72
+ CLM History variables written
+ ATM variables written at  2032-07-11 16:00:00 UTC        
+ SRF variables written at  2032-07-11 16:00:00 UTC        
+ RAD variables written at  2032-07-11 16:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-11 17:00:00 UTC        
+ SRF variables written at  2032-07-11 17:00:00 UTC        
+ RAD variables written at  2032-07-11 17:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-11 18:00:00 UTC        
+ SRF variables written at  2032-07-11 18:00:00 UTC        
+ RAD variables written at  2032-07-11 18:00:00 UTC        
+ SEARCH BC data for 2032071200 , step = 12291360
+ READY  BC from     2032071118  to 2032071200 
+ $$$  2032-07-11 18:00:00 UTC        
+ $$$ max, min of ps (mb) =  1023.71  494.86
+ CLM History variables written
+ ATM variables written at  2032-07-11 19:00:00 UTC        
+ SRF variables written at  2032-07-11 19:00:00 UTC        
+ RAD variables written at  2032-07-11 19:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-11 20:00:00 UTC        
+ SRF variables written at  2032-07-11 20:00:00 UTC        
+ RAD variables written at  2032-07-11 20:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-11 21:00:00 UTC        
+ SRF variables written at  2032-07-11 21:00:00 UTC        
+ RAD variables written at  2032-07-11 21:00:00 UTC        
+ $$$  2032-07-11 21:00:00 UTC        
+ $$$ max, min of ps (mb) =  1024.31  495.32
+ CLM History variables written
+ ATM variables written at  2032-07-11 22:00:00 UTC        
+ SRF variables written at  2032-07-11 22:00:00 UTC        
+ RAD variables written at  2032-07-11 22:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-11 23:00:00 UTC        
+ SRF variables written at  2032-07-11 23:00:00 UTC        
+ RAD variables written at  2032-07-11 23:00:00 UTC        
+ CLM History variables written
+ At  2032-07-12 00:00:00 UTC        
+ JDay    193.00000 solar declination angle =  22.08762941 degrees
+                   solar TSI irradiance    =    1355.8510 W/m^2
+ ATM variables written at  2032-07-12 00:00:00 UTC        
+ SRF variables written at  2032-07-12 00:00:00 UTC        
+ STS variables written at  2032-07-12 00:00:00 UTC        
+ RAD variables written at  2032-07-12 00:00:00 UTC        
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_ATM.2032071200.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_SRF.2032071200.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_STS.2032071200.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_RAD.2032071200.nc
+ Elapsed seconds of run for this period :    675.5830    
+ SEARCH BC data for 2032071206 , step = 12291840
+ READY  BC from     2032071200  to 2032071206 
+ $$$  2032-07-12 00:00:00 UTC        
+ $$$ max, min of ps (mb) =  1025.43  495.54
+ Updating aerosol optical properties...
+  # Updated VIS ext profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.115E-15
+    0.162E-12  0.389E-11  0.279E-10  0.111E-09  0.311E-09  0.690E-09  0.130E-08
+    0.218E-08  0.331E-08  0.467E-08  0.620E-08  0.784E-08  0.951E-08  0.111E-07
+    0.126E-07  0.140E-07  0.151E-07  0.160E-07  0.166E-07  0.170E-07  0.172E-07
+    0.171E-07  0.168E-07  0.164E-07  0.157E-07  0.150E-07  0.141E-07  0.131E-07
+    0.131E-07  0.120E-07  0.109E-07  0.966E-08  0.832E-08  0.678E-08  0.462E-08
+  # Updated VIS ssa profile #
+     1.00       1.00       1.00       1.00       1.00       1.00      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+  # Updated VIS asy profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+ CLM History variables written
+ ATM variables written at  2032-07-12 01:00:00 UTC        
+ SRF variables written at  2032-07-12 01:00:00 UTC        
+ RAD variables written at  2032-07-12 01:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-12 02:00:00 UTC        
+ SRF variables written at  2032-07-12 02:00:00 UTC        
+ RAD variables written at  2032-07-12 02:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-12 03:00:00 UTC        
+ SRF variables written at  2032-07-12 03:00:00 UTC        
+ RAD variables written at  2032-07-12 03:00:00 UTC        
+ $$$  2032-07-12 03:00:00 UTC        
+ $$$ max, min of ps (mb) =  1024.49  495.40
+ CLM History variables written
+ ATM variables written at  2032-07-12 04:00:00 UTC        
+ SRF variables written at  2032-07-12 04:00:00 UTC        
+ RAD variables written at  2032-07-12 04:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-12 05:00:00 UTC        
+ SRF variables written at  2032-07-12 05:00:00 UTC        
+ RAD variables written at  2032-07-12 05:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-12 06:00:00 UTC        
+ SRF variables written at  2032-07-12 06:00:00 UTC        
+ RAD variables written at  2032-07-12 06:00:00 UTC        
+ SEARCH BC data for 2032071212 , step = 12292320
+ READY  BC from     2032071206  to 2032071212 
+ $$$  2032-07-12 06:00:00 UTC        
+ $$$ max, min of ps (mb) =  1023.92  495.14
+ CLM History variables written
+ ATM variables written at  2032-07-12 07:00:00 UTC        
+ SRF variables written at  2032-07-12 07:00:00 UTC        
+ RAD variables written at  2032-07-12 07:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-12 08:00:00 UTC        
+ SRF variables written at  2032-07-12 08:00:00 UTC        
+ RAD variables written at  2032-07-12 08:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-12 09:00:00 UTC        
+ SRF variables written at  2032-07-12 09:00:00 UTC        
+ RAD variables written at  2032-07-12 09:00:00 UTC        
+ $$$  2032-07-12 09:00:00 UTC        
+ $$$ max, min of ps (mb) =  1024.99  495.51
+ CLM History variables written
+ ATM variables written at  2032-07-12 10:00:00 UTC        
+ SRF variables written at  2032-07-12 10:00:00 UTC        
+ RAD variables written at  2032-07-12 10:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-12 11:00:00 UTC        
+ SRF variables written at  2032-07-12 11:00:00 UTC        
+ RAD variables written at  2032-07-12 11:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-12 12:00:00 UTC        
+ SRF variables written at  2032-07-12 12:00:00 UTC        
+ RAD variables written at  2032-07-12 12:00:00 UTC        
+ SEARCH BC data for 2032071218 , step = 12292800
+ READY  BC from     2032071212  to 2032071218 
+ $$$  2032-07-12 12:00:00 UTC        
+ $$$ max, min of ps (mb) =  1025.84  495.61
+ CLM History variables written
+ ATM variables written at  2032-07-12 13:00:00 UTC        
+ SRF variables written at  2032-07-12 13:00:00 UTC        
+ RAD variables written at  2032-07-12 13:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-12 14:00:00 UTC        
+ SRF variables written at  2032-07-12 14:00:00 UTC        
+ RAD variables written at  2032-07-12 14:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-12 15:00:00 UTC        
+ SRF variables written at  2032-07-12 15:00:00 UTC        
+ RAD variables written at  2032-07-12 15:00:00 UTC        
+ $$$  2032-07-12 15:00:00 UTC        
+ $$$ max, min of ps (mb) =  1024.61  495.17
+ CLM History variables written
+ ATM variables written at  2032-07-12 16:00:00 UTC        
+ SRF variables written at  2032-07-12 16:00:00 UTC        
+ RAD variables written at  2032-07-12 16:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-12 17:00:00 UTC        
+ SRF variables written at  2032-07-12 17:00:00 UTC        
+ RAD variables written at  2032-07-12 17:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-12 18:00:00 UTC        
+ SRF variables written at  2032-07-12 18:00:00 UTC        
+ RAD variables written at  2032-07-12 18:00:00 UTC        
+ SEARCH BC data for 2032071300 , step = 12293280
+ READY  BC from     2032071218  to 2032071300 
+ $$$  2032-07-12 18:00:00 UTC        
+ $$$ max, min of ps (mb) =  1023.56  495.05
+ CLM History variables written
+ ATM variables written at  2032-07-12 19:00:00 UTC        
+ SRF variables written at  2032-07-12 19:00:00 UTC        
+ RAD variables written at  2032-07-12 19:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-12 20:00:00 UTC        
+ SRF variables written at  2032-07-12 20:00:00 UTC        
+ RAD variables written at  2032-07-12 20:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-12 21:00:00 UTC        
+ SRF variables written at  2032-07-12 21:00:00 UTC        
+ RAD variables written at  2032-07-12 21:00:00 UTC        
+ $$$  2032-07-12 21:00:00 UTC        
+ $$$ max, min of ps (mb) =  1025.12  495.51
+ CLM History variables written
+ ATM variables written at  2032-07-12 22:00:00 UTC        
+ SRF variables written at  2032-07-12 22:00:00 UTC        
+ RAD variables written at  2032-07-12 22:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-12 23:00:00 UTC        
+ SRF variables written at  2032-07-12 23:00:00 UTC        
+ RAD variables written at  2032-07-12 23:00:00 UTC        
+ CLM History variables written
+ At  2032-07-13 00:00:00 UTC        
+ JDay    194.00000 solar declination angle =  21.95124432 degrees
+                   solar TSI irradiance    =    1355.8510 W/m^2
+ ATM variables written at  2032-07-13 00:00:00 UTC        
+ SRF variables written at  2032-07-13 00:00:00 UTC        
+ STS variables written at  2032-07-13 00:00:00 UTC        
+ RAD variables written at  2032-07-13 00:00:00 UTC        
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_ATM.2032071300.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_SRF.2032071300.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_STS.2032071300.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_RAD.2032071300.nc
+ Elapsed seconds of run for this period :    672.0273    
+ SEARCH BC data for 2032071306 , step = 12293760
+ READY  BC from     2032071300  to 2032071306 
+ $$$  2032-07-13 00:00:00 UTC        
+ $$$ max, min of ps (mb) =  1026.68  496.09
+ Updating aerosol optical properties...
+  # Updated VIS ext profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.115E-15
+    0.162E-12  0.389E-11  0.279E-10  0.111E-09  0.311E-09  0.690E-09  0.130E-08
+    0.218E-08  0.331E-08  0.467E-08  0.620E-08  0.784E-08  0.951E-08  0.111E-07
+    0.126E-07  0.140E-07  0.151E-07  0.160E-07  0.166E-07  0.170E-07  0.172E-07
+    0.171E-07  0.168E-07  0.164E-07  0.157E-07  0.150E-07  0.141E-07  0.131E-07
+    0.131E-07  0.120E-07  0.109E-07  0.966E-08  0.832E-08  0.678E-08  0.462E-08
+  # Updated VIS ssa profile #
+     1.00       1.00       1.00       1.00       1.00       1.00      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+  # Updated VIS asy profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+ CLM History variables written
+ ATM variables written at  2032-07-13 01:00:00 UTC        
+ SRF variables written at  2032-07-13 01:00:00 UTC        
+ RAD variables written at  2032-07-13 01:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-13 02:00:00 UTC        
+ SRF variables written at  2032-07-13 02:00:00 UTC        
+ RAD variables written at  2032-07-13 02:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-13 03:00:00 UTC        
+ SRF variables written at  2032-07-13 03:00:00 UTC        
+ RAD variables written at  2032-07-13 03:00:00 UTC        
+ $$$  2032-07-13 03:00:00 UTC        
+ $$$ max, min of ps (mb) =  1026.09  495.89
+ CLM History variables written
+ ATM variables written at  2032-07-13 04:00:00 UTC        
+ SRF variables written at  2032-07-13 04:00:00 UTC        
+ RAD variables written at  2032-07-13 04:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-13 05:00:00 UTC        
+ SRF variables written at  2032-07-13 05:00:00 UTC        
+ RAD variables written at  2032-07-13 05:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-13 06:00:00 UTC        
+ SRF variables written at  2032-07-13 06:00:00 UTC        
+ RAD variables written at  2032-07-13 06:00:00 UTC        
+ SEARCH BC data for 2032071312 , step = 12294240
+ READY  BC from     2032071306  to 2032071312 
+ $$$  2032-07-13 06:00:00 UTC        
+ $$$ max, min of ps (mb) =  1025.50  495.82
+ CLM History variables written
+ ATM variables written at  2032-07-13 07:00:00 UTC        
+ SRF variables written at  2032-07-13 07:00:00 UTC        
+ RAD variables written at  2032-07-13 07:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-13 08:00:00 UTC        
+ SRF variables written at  2032-07-13 08:00:00 UTC        
+ RAD variables written at  2032-07-13 08:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-13 09:00:00 UTC        
+ SRF variables written at  2032-07-13 09:00:00 UTC        
+ RAD variables written at  2032-07-13 09:00:00 UTC        
+ $$$  2032-07-13 09:00:00 UTC        
+ $$$ max, min of ps (mb) =  1026.81  496.17
+ CLM History variables written
+ ATM variables written at  2032-07-13 10:00:00 UTC        
+ SRF variables written at  2032-07-13 10:00:00 UTC        
+ RAD variables written at  2032-07-13 10:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-13 11:00:00 UTC        
+ SRF variables written at  2032-07-13 11:00:00 UTC        
+ RAD variables written at  2032-07-13 11:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-13 12:00:00 UTC        
+ SRF variables written at  2032-07-13 12:00:00 UTC        
+ RAD variables written at  2032-07-13 12:00:00 UTC        
+ SEARCH BC data for 2032071318 , step = 12294720
+ READY  BC from     2032071312  to 2032071318 
+ $$$  2032-07-13 12:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.97  496.53
+ CLM History variables written
+ ATM variables written at  2032-07-13 13:00:00 UTC        
+ SRF variables written at  2032-07-13 13:00:00 UTC        
+ RAD variables written at  2032-07-13 13:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-13 14:00:00 UTC        
+ SRF variables written at  2032-07-13 14:00:00 UTC        
+ RAD variables written at  2032-07-13 14:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-13 15:00:00 UTC        
+ SRF variables written at  2032-07-13 15:00:00 UTC        
+ RAD variables written at  2032-07-13 15:00:00 UTC        
+ $$$  2032-07-13 15:00:00 UTC        
+ $$$ max, min of ps (mb) =  1026.78  496.27
+ CLM History variables written
+ ATM variables written at  2032-07-13 16:00:00 UTC        
+ SRF variables written at  2032-07-13 16:00:00 UTC        
+ RAD variables written at  2032-07-13 16:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-13 17:00:00 UTC        
+ SRF variables written at  2032-07-13 17:00:00 UTC        
+ RAD variables written at  2032-07-13 17:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-13 18:00:00 UTC        
+ SRF variables written at  2032-07-13 18:00:00 UTC        
+ RAD variables written at  2032-07-13 18:00:00 UTC        
+ SEARCH BC data for 2032071400 , step = 12295200
+ READY  BC from     2032071318  to 2032071400 
+ $$$  2032-07-13 18:00:00 UTC        
+ $$$ max, min of ps (mb) =  1025.56  496.13
+ CLM History variables written
+ ATM variables written at  2032-07-13 19:00:00 UTC        
+ SRF variables written at  2032-07-13 19:00:00 UTC        
+ RAD variables written at  2032-07-13 19:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-13 20:00:00 UTC        
+ SRF variables written at  2032-07-13 20:00:00 UTC        
+ RAD variables written at  2032-07-13 20:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-13 21:00:00 UTC        
+ SRF variables written at  2032-07-13 21:00:00 UTC        
+ RAD variables written at  2032-07-13 21:00:00 UTC        
+ $$$  2032-07-13 21:00:00 UTC        
+ $$$ max, min of ps (mb) =  1026.44  496.39
+ CLM History variables written
+ ATM variables written at  2032-07-13 22:00:00 UTC        
+ SRF variables written at  2032-07-13 22:00:00 UTC        
+ RAD variables written at  2032-07-13 22:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-13 23:00:00 UTC        
+ SRF variables written at  2032-07-13 23:00:00 UTC        
+ RAD variables written at  2032-07-13 23:00:00 UTC        
+ CLM History variables written
+ At  2032-07-14 00:00:00 UTC        
+ JDay    195.00000 solar declination angle =  21.80859909 degrees
+                   solar TSI irradiance    =    1355.8510 W/m^2
+ ATM variables written at  2032-07-14 00:00:00 UTC        
+ SRF variables written at  2032-07-14 00:00:00 UTC        
+ STS variables written at  2032-07-14 00:00:00 UTC        
+ RAD variables written at  2032-07-14 00:00:00 UTC        
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_ATM.2032071400.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_SRF.2032071400.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_STS.2032071400.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_RAD.2032071400.nc
+ Elapsed seconds of run for this period :    673.9292    
+ SEARCH BC data for 2032071406 , step = 12295680
+ READY  BC from     2032071400  to 2032071406 
+ $$$  2032-07-14 00:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.54  496.30
+ Updating aerosol optical properties...
+  # Updated VIS ext profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.115E-15
+    0.162E-12  0.389E-11  0.279E-10  0.111E-09  0.311E-09  0.690E-09  0.130E-08
+    0.218E-08  0.331E-08  0.467E-08  0.620E-08  0.784E-08  0.951E-08  0.111E-07
+    0.126E-07  0.140E-07  0.151E-07  0.160E-07  0.166E-07  0.170E-07  0.172E-07
+    0.171E-07  0.168E-07  0.164E-07  0.157E-07  0.150E-07  0.141E-07  0.131E-07
+    0.131E-07  0.120E-07  0.109E-07  0.966E-08  0.832E-08  0.678E-08  0.462E-08
+  # Updated VIS ssa profile #
+     1.00       1.00       1.00       1.00       1.00       1.00      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+  # Updated VIS asy profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+ CLM History variables written
+ ATM variables written at  2032-07-14 01:00:00 UTC        
+ SRF variables written at  2032-07-14 01:00:00 UTC        
+ RAD variables written at  2032-07-14 01:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-14 02:00:00 UTC        
+ SRF variables written at  2032-07-14 02:00:00 UTC        
+ RAD variables written at  2032-07-14 02:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-14 03:00:00 UTC        
+ SRF variables written at  2032-07-14 03:00:00 UTC        
+ RAD variables written at  2032-07-14 03:00:00 UTC        
+ $$$  2032-07-14 03:00:00 UTC        
+ $$$ max, min of ps (mb) =  1025.92  495.88
+ CLM History variables written
+ ATM variables written at  2032-07-14 04:00:00 UTC        
+ SRF variables written at  2032-07-14 04:00:00 UTC        
+ RAD variables written at  2032-07-14 04:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-14 05:00:00 UTC        
+ SRF variables written at  2032-07-14 05:00:00 UTC        
+ RAD variables written at  2032-07-14 05:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-14 06:00:00 UTC        
+ SRF variables written at  2032-07-14 06:00:00 UTC        
+ RAD variables written at  2032-07-14 06:00:00 UTC        
+ SEARCH BC data for 2032071412 , step = 12296160
+ READY  BC from     2032071406  to 2032071412 
+ $$$  2032-07-14 06:00:00 UTC        
+ $$$ max, min of ps (mb) =  1024.74  495.81
+ CLM History variables written
+ ATM variables written at  2032-07-14 07:00:00 UTC        
+ SRF variables written at  2032-07-14 07:00:00 UTC        
+ RAD variables written at  2032-07-14 07:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-14 08:00:00 UTC        
+ SRF variables written at  2032-07-14 08:00:00 UTC        
+ RAD variables written at  2032-07-14 08:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-14 09:00:00 UTC        
+ SRF variables written at  2032-07-14 09:00:00 UTC        
+ RAD variables written at  2032-07-14 09:00:00 UTC        
+ $$$  2032-07-14 09:00:00 UTC        
+ $$$ max, min of ps (mb) =  1025.07  497.08
+ CLM History variables written
+ ATM variables written at  2032-07-14 10:00:00 UTC        
+ SRF variables written at  2032-07-14 10:00:00 UTC        
+ RAD variables written at  2032-07-14 10:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-14 11:00:00 UTC        
+ SRF variables written at  2032-07-14 11:00:00 UTC        
+ RAD variables written at  2032-07-14 11:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-14 12:00:00 UTC        
+ SRF variables written at  2032-07-14 12:00:00 UTC        
+ RAD variables written at  2032-07-14 12:00:00 UTC        
+ SEARCH BC data for 2032071418 , step = 12296640
+ READY  BC from     2032071412  to 2032071418 
+ $$$  2032-07-14 12:00:00 UTC        
+ $$$ max, min of ps (mb) =  1026.48  497.81
+ CLM History variables written
+ ATM variables written at  2032-07-14 13:00:00 UTC        
+ SRF variables written at  2032-07-14 13:00:00 UTC        
+ RAD variables written at  2032-07-14 13:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-14 14:00:00 UTC        
+ SRF variables written at  2032-07-14 14:00:00 UTC        
+ RAD variables written at  2032-07-14 14:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-14 15:00:00 UTC        
+ SRF variables written at  2032-07-14 15:00:00 UTC        
+ RAD variables written at  2032-07-14 15:00:00 UTC        
+ $$$  2032-07-14 15:00:00 UTC        
+ $$$ max, min of ps (mb) =  1025.62  497.66
+ CLM History variables written
+ ATM variables written at  2032-07-14 16:00:00 UTC        
+ SRF variables written at  2032-07-14 16:00:00 UTC        
+ RAD variables written at  2032-07-14 16:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-14 17:00:00 UTC        
+ SRF variables written at  2032-07-14 17:00:00 UTC        
+ RAD variables written at  2032-07-14 17:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-14 18:00:00 UTC        
+ SRF variables written at  2032-07-14 18:00:00 UTC        
+ RAD variables written at  2032-07-14 18:00:00 UTC        
+ SEARCH BC data for 2032071500 , step = 12297120
+ READY  BC from     2032071418  to 2032071500 
+ $$$  2032-07-14 18:00:00 UTC        
+ $$$ max, min of ps (mb) =  1025.07  497.37
+ CLM History variables written
+ ATM variables written at  2032-07-14 19:00:00 UTC        
+ SRF variables written at  2032-07-14 19:00:00 UTC        
+ RAD variables written at  2032-07-14 19:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-14 20:00:00 UTC        
+ SRF variables written at  2032-07-14 20:00:00 UTC        
+ RAD variables written at  2032-07-14 20:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-14 21:00:00 UTC        
+ SRF variables written at  2032-07-14 21:00:00 UTC        
+ RAD variables written at  2032-07-14 21:00:00 UTC        
+ $$$  2032-07-14 21:00:00 UTC        
+ $$$ max, min of ps (mb) =  1026.15  497.55
+ CLM History variables written
+ ATM variables written at  2032-07-14 22:00:00 UTC        
+ SRF variables written at  2032-07-14 22:00:00 UTC        
+ RAD variables written at  2032-07-14 22:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-14 23:00:00 UTC        
+ SRF variables written at  2032-07-14 23:00:00 UTC        
+ RAD variables written at  2032-07-14 23:00:00 UTC        
+ CLM History variables written
+ At  2032-07-15 00:00:00 UTC        
+ JDay    196.00000 solar declination angle =  21.65974835 degrees
+                   solar TSI irradiance    =    1355.8510 W/m^2
+ ATM variables written at  2032-07-15 00:00:00 UTC        
+ SRF variables written at  2032-07-15 00:00:00 UTC        
+ STS variables written at  2032-07-15 00:00:00 UTC        
+ RAD variables written at  2032-07-15 00:00:00 UTC        
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_ATM.2032071500.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_SRF.2032071500.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_STS.2032071500.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_RAD.2032071500.nc
+ Elapsed seconds of run for this period :    673.4629    
+ SEARCH BC data for 2032071506 , step = 12297600
+ READY  BC from     2032071500  to 2032071506 
+ $$$  2032-07-15 00:00:00 UTC        
+ $$$ max, min of ps (mb) =  1028.66  497.67
+ Updating aerosol optical properties...
+  # Updated VIS ext profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.115E-15
+    0.162E-12  0.389E-11  0.279E-10  0.111E-09  0.311E-09  0.690E-09  0.130E-08
+    0.218E-08  0.331E-08  0.467E-08  0.620E-08  0.784E-08  0.951E-08  0.111E-07
+    0.126E-07  0.140E-07  0.151E-07  0.160E-07  0.166E-07  0.170E-07  0.172E-07
+    0.171E-07  0.168E-07  0.164E-07  0.157E-07  0.150E-07  0.141E-07  0.131E-07
+    0.131E-07  0.120E-07  0.109E-07  0.966E-08  0.832E-08  0.678E-08  0.462E-08
+  # Updated VIS ssa profile #
+     1.00       1.00       1.00       1.00       1.00       1.00      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+  # Updated VIS asy profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+ CLM History variables written
+ ATM variables written at  2032-07-15 01:00:00 UTC        
+ SRF variables written at  2032-07-15 01:00:00 UTC        
+ RAD variables written at  2032-07-15 01:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-15 02:00:00 UTC        
+ SRF variables written at  2032-07-15 02:00:00 UTC        
+ RAD variables written at  2032-07-15 02:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-15 03:00:00 UTC        
+ SRF variables written at  2032-07-15 03:00:00 UTC        
+ RAD variables written at  2032-07-15 03:00:00 UTC        
+ $$$  2032-07-15 03:00:00 UTC        
+ $$$ max, min of ps (mb) =  1026.19  496.90
+ CLM History variables written
+ ATM variables written at  2032-07-15 04:00:00 UTC        
+ SRF variables written at  2032-07-15 04:00:00 UTC        
+ RAD variables written at  2032-07-15 04:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-15 05:00:00 UTC        
+ SRF variables written at  2032-07-15 05:00:00 UTC        
+ RAD variables written at  2032-07-15 05:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-15 06:00:00 UTC        
+ SRF variables written at  2032-07-15 06:00:00 UTC        
+ RAD variables written at  2032-07-15 06:00:00 UTC        
+ SEARCH BC data for 2032071512 , step = 12298080
+ READY  BC from     2032071506  to 2032071512 
+ $$$  2032-07-15 06:00:00 UTC        
+ $$$ max, min of ps (mb) =  1024.80  495.89
+ CLM History variables written
+ ATM variables written at  2032-07-15 07:00:00 UTC        
+ SRF variables written at  2032-07-15 07:00:00 UTC        
+ RAD variables written at  2032-07-15 07:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-15 08:00:00 UTC        
+ SRF variables written at  2032-07-15 08:00:00 UTC        
+ RAD variables written at  2032-07-15 08:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-15 09:00:00 UTC        
+ SRF variables written at  2032-07-15 09:00:00 UTC        
+ RAD variables written at  2032-07-15 09:00:00 UTC        
+ $$$  2032-07-15 09:00:00 UTC        
+ $$$ max, min of ps (mb) =  1025.31  495.59
+ CLM History variables written
+ ATM variables written at  2032-07-15 10:00:00 UTC        
+ SRF variables written at  2032-07-15 10:00:00 UTC        
+ RAD variables written at  2032-07-15 10:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-15 11:00:00 UTC        
+ SRF variables written at  2032-07-15 11:00:00 UTC        
+ RAD variables written at  2032-07-15 11:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-15 12:00:00 UTC        
+ SRF variables written at  2032-07-15 12:00:00 UTC        
+ RAD variables written at  2032-07-15 12:00:00 UTC        
+ SEARCH BC data for 2032071518 , step = 12298560
+ READY  BC from     2032071512  to 2032071518 
+ $$$  2032-07-15 12:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.08  495.27
+ CLM History variables written
+ ATM variables written at  2032-07-15 13:00:00 UTC        
+ SRF variables written at  2032-07-15 13:00:00 UTC        
+ RAD variables written at  2032-07-15 13:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-15 14:00:00 UTC        
+ SRF variables written at  2032-07-15 14:00:00 UTC        
+ RAD variables written at  2032-07-15 14:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-15 15:00:00 UTC        
+ SRF variables written at  2032-07-15 15:00:00 UTC        
+ RAD variables written at  2032-07-15 15:00:00 UTC        
+ $$$  2032-07-15 15:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.33  494.39
+ CLM History variables written
+ ATM variables written at  2032-07-15 16:00:00 UTC        
+ SRF variables written at  2032-07-15 16:00:00 UTC        
+ RAD variables written at  2032-07-15 16:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-15 17:00:00 UTC        
+ SRF variables written at  2032-07-15 17:00:00 UTC        
+ RAD variables written at  2032-07-15 17:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-15 18:00:00 UTC        
+ SRF variables written at  2032-07-15 18:00:00 UTC        
+ RAD variables written at  2032-07-15 18:00:00 UTC        
+ SEARCH BC data for 2032071600 , step = 12299040
+ READY  BC from     2032071518  to 2032071600 
+ $$$  2032-07-15 18:00:00 UTC        
+ $$$ max, min of ps (mb) =  1026.12  493.76
+ CLM History variables written
+ ATM variables written at  2032-07-15 19:00:00 UTC        
+ SRF variables written at  2032-07-15 19:00:00 UTC        
+ RAD variables written at  2032-07-15 19:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-15 20:00:00 UTC        
+ SRF variables written at  2032-07-15 20:00:00 UTC        
+ RAD variables written at  2032-07-15 20:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-15 21:00:00 UTC        
+ SRF variables written at  2032-07-15 21:00:00 UTC        
+ RAD variables written at  2032-07-15 21:00:00 UTC        
+ $$$  2032-07-15 21:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.34  493.95
+ CLM History variables written
+ ATM variables written at  2032-07-15 22:00:00 UTC        
+ SRF variables written at  2032-07-15 22:00:00 UTC        
+ RAD variables written at  2032-07-15 22:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-15 23:00:00 UTC        
+ SRF variables written at  2032-07-15 23:00:00 UTC        
+ RAD variables written at  2032-07-15 23:00:00 UTC        
+ CLM History variables written
+ At  2032-07-16 00:00:00 UTC        
+ JDay    197.00000 solar declination angle =  21.50474859 degrees
+                   solar TSI irradiance    =    1355.8510 W/m^2
+ ATM variables written at  2032-07-16 00:00:00 UTC        
+ SRF variables written at  2032-07-16 00:00:00 UTC        
+ STS variables written at  2032-07-16 00:00:00 UTC        
+ RAD variables written at  2032-07-16 00:00:00 UTC        
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_ATM.2032071600.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_SRF.2032071600.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_STS.2032071600.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_RAD.2032071600.nc
+ Elapsed seconds of run for this period :    674.5195    
+ SEARCH BC data for 2032071606 , step = 12299520
+ READY  BC from     2032071600  to 2032071606 
+ $$$  2032-07-16 00:00:00 UTC        
+ $$$ max, min of ps (mb) =  1029.75  494.35
+ Updating aerosol optical properties...
+  # Updated VIS ext profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.115E-15
+    0.162E-12  0.389E-11  0.279E-10  0.111E-09  0.311E-09  0.690E-09  0.130E-08
+    0.218E-08  0.331E-08  0.467E-08  0.620E-08  0.784E-08  0.951E-08  0.111E-07
+    0.126E-07  0.140E-07  0.151E-07  0.160E-07  0.166E-07  0.170E-07  0.172E-07
+    0.171E-07  0.168E-07  0.164E-07  0.157E-07  0.150E-07  0.141E-07  0.131E-07
+    0.131E-07  0.120E-07  0.109E-07  0.966E-08  0.832E-08  0.678E-08  0.462E-08
+  # Updated VIS ssa profile #
+     1.00       1.00       1.00       1.00       1.00       1.00      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+  # Updated VIS asy profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+ CLM History variables written
+ ATM variables written at  2032-07-16 01:00:00 UTC        
+ SRF variables written at  2032-07-16 01:00:00 UTC        
+ RAD variables written at  2032-07-16 01:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-16 02:00:00 UTC        
+ SRF variables written at  2032-07-16 02:00:00 UTC        
+ RAD variables written at  2032-07-16 02:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-16 03:00:00 UTC        
+ SRF variables written at  2032-07-16 03:00:00 UTC        
+ RAD variables written at  2032-07-16 03:00:00 UTC        
+ $$$  2032-07-16 03:00:00 UTC        
+ $$$ max, min of ps (mb) =  1028.91  494.59
+ CLM History variables written
+ ATM variables written at  2032-07-16 04:00:00 UTC        
+ SRF variables written at  2032-07-16 04:00:00 UTC        
+ RAD variables written at  2032-07-16 04:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-16 05:00:00 UTC        
+ SRF variables written at  2032-07-16 05:00:00 UTC        
+ RAD variables written at  2032-07-16 05:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-16 06:00:00 UTC        
+ SRF variables written at  2032-07-16 06:00:00 UTC        
+ RAD variables written at  2032-07-16 06:00:00 UTC        
+ SEARCH BC data for 2032071612 , step = 12300000
+ READY  BC from     2032071606  to 2032071612 
+ $$$  2032-07-16 06:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.12  494.74
+ CLM History variables written
+ ATM variables written at  2032-07-16 07:00:00 UTC        
+ SRF variables written at  2032-07-16 07:00:00 UTC        
+ RAD variables written at  2032-07-16 07:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-16 08:00:00 UTC        
+ SRF variables written at  2032-07-16 08:00:00 UTC        
+ RAD variables written at  2032-07-16 08:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-16 09:00:00 UTC        
+ SRF variables written at  2032-07-16 09:00:00 UTC        
+ RAD variables written at  2032-07-16 09:00:00 UTC        
+ $$$  2032-07-16 09:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.90  495.11
+ CLM History variables written
+ ATM variables written at  2032-07-16 10:00:00 UTC        
+ SRF variables written at  2032-07-16 10:00:00 UTC        
+ RAD variables written at  2032-07-16 10:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-16 11:00:00 UTC        
+ SRF variables written at  2032-07-16 11:00:00 UTC        
+ RAD variables written at  2032-07-16 11:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-16 12:00:00 UTC        
+ SRF variables written at  2032-07-16 12:00:00 UTC        
+ RAD variables written at  2032-07-16 12:00:00 UTC        
+ SEARCH BC data for 2032071618 , step = 12300480
+ READY  BC from     2032071612  to 2032071618 
+ $$$  2032-07-16 12:00:00 UTC        
+ $$$ max, min of ps (mb) =  1028.70  495.43
+ Attempting to read monthly vegetation data .....
+ At  2032-07-16 12:22:30 UTC
+ Month =            7  Day =           16
+ Reading months :            7           8
+ Successfully read monthly vegetation data for
+ month            8
+ CLM History variables written
+ ATM variables written at  2032-07-16 13:00:00 UTC        
+ SRF variables written at  2032-07-16 13:00:00 UTC        
+ RAD variables written at  2032-07-16 13:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-16 14:00:00 UTC        
+ SRF variables written at  2032-07-16 14:00:00 UTC        
+ RAD variables written at  2032-07-16 14:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-16 15:00:00 UTC        
+ SRF variables written at  2032-07-16 15:00:00 UTC        
+ RAD variables written at  2032-07-16 15:00:00 UTC        
+ $$$  2032-07-16 15:00:00 UTC        
+ $$$ max, min of ps (mb) =  1026.98  494.98
+ CLM History variables written
+ ATM variables written at  2032-07-16 16:00:00 UTC        
+ SRF variables written at  2032-07-16 16:00:00 UTC        
+ RAD variables written at  2032-07-16 16:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-16 17:00:00 UTC        
+ SRF variables written at  2032-07-16 17:00:00 UTC        
+ RAD variables written at  2032-07-16 17:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-16 18:00:00 UTC        
+ SRF variables written at  2032-07-16 18:00:00 UTC        
+ RAD variables written at  2032-07-16 18:00:00 UTC        
+ SEARCH BC data for 2032071700 , step = 12300960
+ READY  BC from     2032071618  to 2032071700 
+ $$$  2032-07-16 18:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.01  494.57
+ CLM History variables written
+ ATM variables written at  2032-07-16 19:00:00 UTC        
+ SRF variables written at  2032-07-16 19:00:00 UTC        
+ RAD variables written at  2032-07-16 19:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-16 20:00:00 UTC        
+ SRF variables written at  2032-07-16 20:00:00 UTC        
+ RAD variables written at  2032-07-16 20:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-16 21:00:00 UTC        
+ SRF variables written at  2032-07-16 21:00:00 UTC        
+ RAD variables written at  2032-07-16 21:00:00 UTC        
+ $$$  2032-07-16 21:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.34  494.98
+ CLM History variables written
+ ATM variables written at  2032-07-16 22:00:00 UTC        
+ SRF variables written at  2032-07-16 22:00:00 UTC        
+ RAD variables written at  2032-07-16 22:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-16 23:00:00 UTC        
+ SRF variables written at  2032-07-16 23:00:00 UTC        
+ RAD variables written at  2032-07-16 23:00:00 UTC        
+ CLM History variables written
+ At  2032-07-17 00:00:00 UTC        
+ JDay    198.00000 solar declination angle =  21.34365815 degrees
+                   solar TSI irradiance    =    1355.8510 W/m^2
+ ATM variables written at  2032-07-17 00:00:00 UTC        
+ SRF variables written at  2032-07-17 00:00:00 UTC        
+ STS variables written at  2032-07-17 00:00:00 UTC        
+ RAD variables written at  2032-07-17 00:00:00 UTC        
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_ATM.2032071700.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_SRF.2032071700.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_STS.2032071700.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_RAD.2032071700.nc
+ Elapsed seconds of run for this period :    677.3145    
+ SEARCH BC data for 2032071706 , step = 12301440
+ READY  BC from     2032071700  to 2032071706 
+ $$$  2032-07-17 00:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.74  495.40
+ Updating aerosol optical properties...
+  # Updated VIS ext profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.115E-15
+    0.162E-12  0.390E-11  0.280E-10  0.111E-09  0.311E-09  0.692E-09  0.131E-08
+    0.218E-08  0.332E-08  0.468E-08  0.623E-08  0.787E-08  0.955E-08  0.112E-07
+    0.127E-07  0.140E-07  0.152E-07  0.161E-07  0.167E-07  0.171E-07  0.173E-07
+    0.172E-07  0.169E-07  0.165E-07  0.158E-07  0.151E-07  0.142E-07  0.132E-07
+    0.132E-07  0.121E-07  0.110E-07  0.973E-08  0.838E-08  0.683E-08  0.465E-08
+  # Updated VIS ssa profile #
+     1.00       1.00       1.00       1.00       1.00       1.00      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+  # Updated VIS asy profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+ CLM History variables written
+ ATM variables written at  2032-07-17 01:00:00 UTC        
+ SRF variables written at  2032-07-17 01:00:00 UTC        
+ RAD variables written at  2032-07-17 01:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-17 02:00:00 UTC        
+ SRF variables written at  2032-07-17 02:00:00 UTC        
+ RAD variables written at  2032-07-17 02:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-17 03:00:00 UTC        
+ SRF variables written at  2032-07-17 03:00:00 UTC        
+ RAD variables written at  2032-07-17 03:00:00 UTC        
+ $$$  2032-07-17 03:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.42  495.14
+ CLM History variables written
+ ATM variables written at  2032-07-17 04:00:00 UTC        
+ SRF variables written at  2032-07-17 04:00:00 UTC        
+ RAD variables written at  2032-07-17 04:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-17 05:00:00 UTC        
+ SRF variables written at  2032-07-17 05:00:00 UTC        
+ RAD variables written at  2032-07-17 05:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-17 06:00:00 UTC        
+ SRF variables written at  2032-07-17 06:00:00 UTC        
+ RAD variables written at  2032-07-17 06:00:00 UTC        
+ SEARCH BC data for 2032071712 , step = 12301920
+ READY  BC from     2032071706  to 2032071712 
+ $$$  2032-07-17 06:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.13  494.90
+ CLM History variables written
+ ATM variables written at  2032-07-17 07:00:00 UTC        
+ SRF variables written at  2032-07-17 07:00:00 UTC        
+ RAD variables written at  2032-07-17 07:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-17 08:00:00 UTC        
+ SRF variables written at  2032-07-17 08:00:00 UTC        
+ RAD variables written at  2032-07-17 08:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-17 09:00:00 UTC        
+ SRF variables written at  2032-07-17 09:00:00 UTC        
+ RAD variables written at  2032-07-17 09:00:00 UTC        
+ $$$  2032-07-17 09:00:00 UTC        
+ $$$ max, min of ps (mb) =  1028.62  495.07
+ CLM History variables written
+ ATM variables written at  2032-07-17 10:00:00 UTC        
+ SRF variables written at  2032-07-17 10:00:00 UTC        
+ RAD variables written at  2032-07-17 10:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-17 11:00:00 UTC        
+ SRF variables written at  2032-07-17 11:00:00 UTC        
+ RAD variables written at  2032-07-17 11:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-17 12:00:00 UTC        
+ SRF variables written at  2032-07-17 12:00:00 UTC        
+ RAD variables written at  2032-07-17 12:00:00 UTC        
+ SEARCH BC data for 2032071718 , step = 12302400
+ READY  BC from     2032071712  to 2032071718 
+ $$$  2032-07-17 12:00:00 UTC        
+ $$$ max, min of ps (mb) =  1029.48  495.45
+ CLM History variables written
+ ATM variables written at  2032-07-17 13:00:00 UTC        
+ SRF variables written at  2032-07-17 13:00:00 UTC        
+ RAD variables written at  2032-07-17 13:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-17 14:00:00 UTC        
+ SRF variables written at  2032-07-17 14:00:00 UTC        
+ RAD variables written at  2032-07-17 14:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-17 15:00:00 UTC        
+ SRF variables written at  2032-07-17 15:00:00 UTC        
+ RAD variables written at  2032-07-17 15:00:00 UTC        
+ $$$  2032-07-17 15:00:00 UTC        
+ $$$ max, min of ps (mb) =  1028.71  495.15
+ CLM History variables written
+ ATM variables written at  2032-07-17 16:00:00 UTC        
+ SRF variables written at  2032-07-17 16:00:00 UTC        
+ RAD variables written at  2032-07-17 16:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-17 17:00:00 UTC        
+ SRF variables written at  2032-07-17 17:00:00 UTC        
+ RAD variables written at  2032-07-17 17:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-17 18:00:00 UTC        
+ SRF variables written at  2032-07-17 18:00:00 UTC        
+ RAD variables written at  2032-07-17 18:00:00 UTC        
+ SEARCH BC data for 2032071800 , step = 12302880
+ READY  BC from     2032071718  to 2032071800 
+ $$$  2032-07-17 18:00:00 UTC        
+ $$$ max, min of ps (mb) =  1028.15  495.21
+ CLM History variables written
+ ATM variables written at  2032-07-17 19:00:00 UTC        
+ SRF variables written at  2032-07-17 19:00:00 UTC        
+ RAD variables written at  2032-07-17 19:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-17 20:00:00 UTC        
+ SRF variables written at  2032-07-17 20:00:00 UTC        
+ RAD variables written at  2032-07-17 20:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-17 21:00:00 UTC        
+ SRF variables written at  2032-07-17 21:00:00 UTC        
+ RAD variables written at  2032-07-17 21:00:00 UTC        
+ $$$  2032-07-17 21:00:00 UTC        
+ $$$ max, min of ps (mb) =  1029.01  495.47
+ CLM History variables written
+ ATM variables written at  2032-07-17 22:00:00 UTC        
+ SRF variables written at  2032-07-17 22:00:00 UTC        
+ RAD variables written at  2032-07-17 22:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-17 23:00:00 UTC        
+ SRF variables written at  2032-07-17 23:00:00 UTC        
+ RAD variables written at  2032-07-17 23:00:00 UTC        
+ CLM History variables written
+ At  2032-07-18 00:00:00 UTC        
+ JDay    199.00000 solar declination angle =  21.17653709 degrees
+                   solar TSI irradiance    =    1355.8510 W/m^2
+ ATM variables written at  2032-07-18 00:00:00 UTC        
+ SRF variables written at  2032-07-18 00:00:00 UTC        
+ STS variables written at  2032-07-18 00:00:00 UTC        
+ RAD variables written at  2032-07-18 00:00:00 UTC        
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_ATM.2032071800.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_SRF.2032071800.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_STS.2032071800.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_RAD.2032071800.nc
+ Elapsed seconds of run for this period :    673.6924    
+ SEARCH BC data for 2032071806 , step = 12303360
+ READY  BC from     2032071800  to 2032071806 
+ $$$  2032-07-18 00:00:00 UTC        
+ $$$ max, min of ps (mb) =  1029.80  495.66
+ Updating aerosol optical properties...
+  # Updated VIS ext profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.115E-15
+    0.162E-12  0.390E-11  0.280E-10  0.111E-09  0.311E-09  0.692E-09  0.131E-08
+    0.218E-08  0.332E-08  0.468E-08  0.623E-08  0.787E-08  0.955E-08  0.112E-07
+    0.127E-07  0.140E-07  0.152E-07  0.161E-07  0.167E-07  0.171E-07  0.173E-07
+    0.172E-07  0.169E-07  0.165E-07  0.158E-07  0.151E-07  0.142E-07  0.132E-07
+    0.132E-07  0.121E-07  0.110E-07  0.973E-08  0.838E-08  0.683E-08  0.465E-08
+  # Updated VIS ssa profile #
+     1.00       1.00       1.00       1.00       1.00       1.00      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+  # Updated VIS asy profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+ CLM History variables written
+ ATM variables written at  2032-07-18 01:00:00 UTC        
+ SRF variables written at  2032-07-18 01:00:00 UTC        
+ RAD variables written at  2032-07-18 01:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-18 02:00:00 UTC        
+ SRF variables written at  2032-07-18 02:00:00 UTC        
+ RAD variables written at  2032-07-18 02:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-18 03:00:00 UTC        
+ SRF variables written at  2032-07-18 03:00:00 UTC        
+ RAD variables written at  2032-07-18 03:00:00 UTC        
+ $$$  2032-07-18 03:00:00 UTC        
+ $$$ max, min of ps (mb) =  1029.06  495.28
+ CLM History variables written
+ ATM variables written at  2032-07-18 04:00:00 UTC        
+ SRF variables written at  2032-07-18 04:00:00 UTC        
+ RAD variables written at  2032-07-18 04:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-18 05:00:00 UTC        
+ SRF variables written at  2032-07-18 05:00:00 UTC        
+ RAD variables written at  2032-07-18 05:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-18 06:00:00 UTC        
+ SRF variables written at  2032-07-18 06:00:00 UTC        
+ RAD variables written at  2032-07-18 06:00:00 UTC        
+ SEARCH BC data for 2032071812 , step = 12303840
+ READY  BC from     2032071806  to 2032071812 
+ $$$  2032-07-18 06:00:00 UTC        
+ $$$ max, min of ps (mb) =  1028.41  494.73
+ CLM History variables written
+ ATM variables written at  2032-07-18 07:00:00 UTC        
+ SRF variables written at  2032-07-18 07:00:00 UTC        
+ RAD variables written at  2032-07-18 07:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-18 08:00:00 UTC        
+ SRF variables written at  2032-07-18 08:00:00 UTC        
+ RAD variables written at  2032-07-18 08:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-18 09:00:00 UTC        
+ SRF variables written at  2032-07-18 09:00:00 UTC        
+ RAD variables written at  2032-07-18 09:00:00 UTC        
+ $$$  2032-07-18 09:00:00 UTC        
+ $$$ max, min of ps (mb) =  1029.17  494.52
+ CLM History variables written
+ ATM variables written at  2032-07-18 10:00:00 UTC        
+ SRF variables written at  2032-07-18 10:00:00 UTC        
+ RAD variables written at  2032-07-18 10:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-18 11:00:00 UTC        
+ SRF variables written at  2032-07-18 11:00:00 UTC        
+ RAD variables written at  2032-07-18 11:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-18 12:00:00 UTC        
+ SRF variables written at  2032-07-18 12:00:00 UTC        
+ RAD variables written at  2032-07-18 12:00:00 UTC        
+ SEARCH BC data for 2032071818 , step = 12304320
+ READY  BC from     2032071812  to 2032071818 
+ $$$  2032-07-18 12:00:00 UTC        
+ $$$ max, min of ps (mb) =  1030.13  494.25
+ CLM History variables written
+ ATM variables written at  2032-07-18 13:00:00 UTC        
+ SRF variables written at  2032-07-18 13:00:00 UTC        
+ RAD variables written at  2032-07-18 13:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-18 14:00:00 UTC        
+ SRF variables written at  2032-07-18 14:00:00 UTC        
+ RAD variables written at  2032-07-18 14:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-18 15:00:00 UTC        
+ SRF variables written at  2032-07-18 15:00:00 UTC        
+ RAD variables written at  2032-07-18 15:00:00 UTC        
+ $$$  2032-07-18 15:00:00 UTC        
+ $$$ max, min of ps (mb) =  1029.30  493.29
+ CLM History variables written
+ ATM variables written at  2032-07-18 16:00:00 UTC        
+ SRF variables written at  2032-07-18 16:00:00 UTC        
+ RAD variables written at  2032-07-18 16:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-18 17:00:00 UTC        
+ SRF variables written at  2032-07-18 17:00:00 UTC        
+ RAD variables written at  2032-07-18 17:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-18 18:00:00 UTC        
+ SRF variables written at  2032-07-18 18:00:00 UTC        
+ RAD variables written at  2032-07-18 18:00:00 UTC        
+ SEARCH BC data for 2032071900 , step = 12304800
+ READY  BC from     2032071818  to 2032071900 
+ $$$  2032-07-18 18:00:00 UTC        
+ $$$ max, min of ps (mb) =  1028.31  492.52
+ CLM History variables written
+ ATM variables written at  2032-07-18 19:00:00 UTC        
+ SRF variables written at  2032-07-18 19:00:00 UTC        
+ RAD variables written at  2032-07-18 19:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-18 20:00:00 UTC        
+ SRF variables written at  2032-07-18 20:00:00 UTC        
+ RAD variables written at  2032-07-18 20:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-18 21:00:00 UTC        
+ SRF variables written at  2032-07-18 21:00:00 UTC        
+ RAD variables written at  2032-07-18 21:00:00 UTC        
+ $$$  2032-07-18 21:00:00 UTC        
+ $$$ max, min of ps (mb) =  1029.07  492.03
+ CLM History variables written
+ ATM variables written at  2032-07-18 22:00:00 UTC        
+ SRF variables written at  2032-07-18 22:00:00 UTC        
+ RAD variables written at  2032-07-18 22:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-18 23:00:00 UTC        
+ SRF variables written at  2032-07-18 23:00:00 UTC        
+ RAD variables written at  2032-07-18 23:00:00 UTC        
+ CLM History variables written
+ At  2032-07-19 00:00:00 UTC        
+ JDay    200.00000 solar declination angle =  21.00344717 degrees
+                   solar TSI irradiance    =    1355.8510 W/m^2
+ ATM variables written at  2032-07-19 00:00:00 UTC        
+ SRF variables written at  2032-07-19 00:00:00 UTC        
+ STS variables written at  2032-07-19 00:00:00 UTC        
+ RAD variables written at  2032-07-19 00:00:00 UTC        
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_ATM.2032071900.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_SRF.2032071900.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_STS.2032071900.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_RAD.2032071900.nc
+ Elapsed seconds of run for this period :    675.0557    
+ SEARCH BC data for 2032071906 , step = 12305280
+ READY  BC from     2032071900  to 2032071906 
+ $$$  2032-07-19 00:00:00 UTC        
+ $$$ max, min of ps (mb) =  1029.99  491.51
+ Updating aerosol optical properties...
+  # Updated VIS ext profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.115E-15
+    0.162E-12  0.390E-11  0.280E-10  0.111E-09  0.311E-09  0.692E-09  0.131E-08
+    0.218E-08  0.332E-08  0.468E-08  0.623E-08  0.787E-08  0.955E-08  0.112E-07
+    0.127E-07  0.140E-07  0.152E-07  0.161E-07  0.167E-07  0.171E-07  0.173E-07
+    0.172E-07  0.169E-07  0.165E-07  0.158E-07  0.151E-07  0.142E-07  0.132E-07
+    0.132E-07  0.121E-07  0.110E-07  0.973E-08  0.838E-08  0.683E-08  0.465E-08
+  # Updated VIS ssa profile #
+     1.00       1.00       1.00       1.00       1.00       1.00      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+  # Updated VIS asy profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+ CLM History variables written
+ ATM variables written at  2032-07-19 01:00:00 UTC        
+ SRF variables written at  2032-07-19 01:00:00 UTC        
+ RAD variables written at  2032-07-19 01:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-19 02:00:00 UTC        
+ SRF variables written at  2032-07-19 02:00:00 UTC        
+ RAD variables written at  2032-07-19 02:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-19 03:00:00 UTC        
+ SRF variables written at  2032-07-19 03:00:00 UTC        
+ RAD variables written at  2032-07-19 03:00:00 UTC        
+ $$$  2032-07-19 03:00:00 UTC        
+ $$$ max, min of ps (mb) =  1029.14  490.36
+ CLM History variables written
+ ATM variables written at  2032-07-19 04:00:00 UTC        
+ SRF variables written at  2032-07-19 04:00:00 UTC        
+ RAD variables written at  2032-07-19 04:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-19 05:00:00 UTC        
+ SRF variables written at  2032-07-19 05:00:00 UTC        
+ RAD variables written at  2032-07-19 05:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-19 06:00:00 UTC        
+ SRF variables written at  2032-07-19 06:00:00 UTC        
+ RAD variables written at  2032-07-19 06:00:00 UTC        
+ SEARCH BC data for 2032071912 , step = 12305760
+ READY  BC from     2032071906  to 2032071912 
+ $$$  2032-07-19 06:00:00 UTC        
+ $$$ max, min of ps (mb) =  1028.07  489.07
+ CLM History variables written
+ ATM variables written at  2032-07-19 07:00:00 UTC        
+ SRF variables written at  2032-07-19 07:00:00 UTC        
+ RAD variables written at  2032-07-19 07:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-19 08:00:00 UTC        
+ SRF variables written at  2032-07-19 08:00:00 UTC        
+ RAD variables written at  2032-07-19 08:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-19 09:00:00 UTC        
+ SRF variables written at  2032-07-19 09:00:00 UTC        
+ RAD variables written at  2032-07-19 09:00:00 UTC        
+ $$$  2032-07-19 09:00:00 UTC        
+ $$$ max, min of ps (mb) =  1028.96  488.45
+ CLM History variables written
+ ATM variables written at  2032-07-19 10:00:00 UTC        
+ SRF variables written at  2032-07-19 10:00:00 UTC        
+ RAD variables written at  2032-07-19 10:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-19 11:00:00 UTC        
+ SRF variables written at  2032-07-19 11:00:00 UTC        
+ RAD variables written at  2032-07-19 11:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-19 12:00:00 UTC        
+ SRF variables written at  2032-07-19 12:00:00 UTC        
+ RAD variables written at  2032-07-19 12:00:00 UTC        
+ SEARCH BC data for 2032071918 , step = 12306240
+ READY  BC from     2032071912  to 2032071918 
+ $$$  2032-07-19 12:00:00 UTC        
+ $$$ max, min of ps (mb) =  1029.59  488.00
+ CLM History variables written
+ ATM variables written at  2032-07-19 13:00:00 UTC        
+ SRF variables written at  2032-07-19 13:00:00 UTC        
+ RAD variables written at  2032-07-19 13:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-19 14:00:00 UTC        
+ SRF variables written at  2032-07-19 14:00:00 UTC        
+ RAD variables written at  2032-07-19 14:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-19 15:00:00 UTC        
+ SRF variables written at  2032-07-19 15:00:00 UTC        
+ RAD variables written at  2032-07-19 15:00:00 UTC        
+ $$$  2032-07-19 15:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.73  487.17
+ CLM History variables written
+ ATM variables written at  2032-07-19 16:00:00 UTC        
+ SRF variables written at  2032-07-19 16:00:00 UTC        
+ RAD variables written at  2032-07-19 16:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-19 17:00:00 UTC        
+ SRF variables written at  2032-07-19 17:00:00 UTC        
+ RAD variables written at  2032-07-19 17:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-19 18:00:00 UTC        
+ SRF variables written at  2032-07-19 18:00:00 UTC        
+ RAD variables written at  2032-07-19 18:00:00 UTC        
+ SEARCH BC data for 2032072000 , step = 12306720
+ READY  BC from     2032071918  to 2032072000 
+ $$$  2032-07-19 18:00:00 UTC        
+ $$$ max, min of ps (mb) =  1025.95  486.49
+ CLM History variables written
+ ATM variables written at  2032-07-19 19:00:00 UTC        
+ SRF variables written at  2032-07-19 19:00:00 UTC        
+ RAD variables written at  2032-07-19 19:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-19 20:00:00 UTC        
+ SRF variables written at  2032-07-19 20:00:00 UTC        
+ RAD variables written at  2032-07-19 20:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-19 21:00:00 UTC        
+ SRF variables written at  2032-07-19 21:00:00 UTC        
+ RAD variables written at  2032-07-19 21:00:00 UTC        
+ $$$  2032-07-19 21:00:00 UTC        
+ $$$ max, min of ps (mb) =  1026.16  486.41
+ CLM History variables written
+ ATM variables written at  2032-07-19 22:00:00 UTC        
+ SRF variables written at  2032-07-19 22:00:00 UTC        
+ RAD variables written at  2032-07-19 22:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-19 23:00:00 UTC        
+ SRF variables written at  2032-07-19 23:00:00 UTC        
+ RAD variables written at  2032-07-19 23:00:00 UTC        
+ CLM History variables written
+ At  2032-07-20 00:00:00 UTC        
+ JDay    201.00000 solar declination angle =  20.82445178 degrees
+                   solar TSI irradiance    =    1355.8510 W/m^2
+ ATM variables written at  2032-07-20 00:00:00 UTC        
+ SRF variables written at  2032-07-20 00:00:00 UTC        
+ STS variables written at  2032-07-20 00:00:00 UTC        
+ RAD variables written at  2032-07-20 00:00:00 UTC        
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_ATM.2032072000.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_SRF.2032072000.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_STS.2032072000.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_RAD.2032072000.nc
+ Elapsed seconds of run for this period :    675.2383    
+ SEARCH BC data for 2032072006 , step = 12307200
+ READY  BC from     2032072000  to 2032072006 
+ $$$  2032-07-20 00:00:00 UTC        
+ $$$ max, min of ps (mb) =  1026.38  486.04
+ Updating aerosol optical properties...
+  # Updated VIS ext profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.115E-15
+    0.162E-12  0.390E-11  0.280E-10  0.111E-09  0.311E-09  0.692E-09  0.131E-08
+    0.218E-08  0.332E-08  0.468E-08  0.623E-08  0.787E-08  0.955E-08  0.112E-07
+    0.127E-07  0.140E-07  0.152E-07  0.161E-07  0.167E-07  0.171E-07  0.173E-07
+    0.172E-07  0.169E-07  0.165E-07  0.158E-07  0.151E-07  0.142E-07  0.132E-07
+    0.132E-07  0.121E-07  0.110E-07  0.973E-08  0.838E-08  0.683E-08  0.465E-08
+  # Updated VIS ssa profile #
+     1.00       1.00       1.00       1.00       1.00       1.00      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+  # Updated VIS asy profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+ CLM History variables written
+ ATM variables written at  2032-07-20 01:00:00 UTC        
+ SRF variables written at  2032-07-20 01:00:00 UTC        
+ RAD variables written at  2032-07-20 01:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-20 02:00:00 UTC        
+ SRF variables written at  2032-07-20 02:00:00 UTC        
+ RAD variables written at  2032-07-20 02:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-20 03:00:00 UTC        
+ SRF variables written at  2032-07-20 03:00:00 UTC        
+ RAD variables written at  2032-07-20 03:00:00 UTC        
+ $$$  2032-07-20 03:00:00 UTC        
+ $$$ max, min of ps (mb) =  1024.73  485.24
+ CLM History variables written
+ ATM variables written at  2032-07-20 04:00:00 UTC        
+ SRF variables written at  2032-07-20 04:00:00 UTC        
+ RAD variables written at  2032-07-20 04:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-20 05:00:00 UTC        
+ SRF variables written at  2032-07-20 05:00:00 UTC        
+ RAD variables written at  2032-07-20 05:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-20 06:00:00 UTC        
+ SRF variables written at  2032-07-20 06:00:00 UTC        
+ RAD variables written at  2032-07-20 06:00:00 UTC        
+ SEARCH BC data for 2032072012 , step = 12307680
+ READY  BC from     2032072006  to 2032072012 
+ $$$  2032-07-20 06:00:00 UTC        
+ $$$ max, min of ps (mb) =  1024.60  484.43
+ CLM History variables written
+ ATM variables written at  2032-07-20 07:00:00 UTC        
+ SRF variables written at  2032-07-20 07:00:00 UTC        
+ RAD variables written at  2032-07-20 07:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-20 08:00:00 UTC        
+ SRF variables written at  2032-07-20 08:00:00 UTC        
+ RAD variables written at  2032-07-20 08:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-20 09:00:00 UTC        
+ SRF variables written at  2032-07-20 09:00:00 UTC        
+ RAD variables written at  2032-07-20 09:00:00 UTC        
+ $$$  2032-07-20 09:00:00 UTC        
+ $$$ max, min of ps (mb) =  1024.81  483.88
+ CLM History variables written
+ ATM variables written at  2032-07-20 10:00:00 UTC        
+ SRF variables written at  2032-07-20 10:00:00 UTC        
+ RAD variables written at  2032-07-20 10:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-20 11:00:00 UTC        
+ SRF variables written at  2032-07-20 11:00:00 UTC        
+ RAD variables written at  2032-07-20 11:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-20 12:00:00 UTC        
+ SRF variables written at  2032-07-20 12:00:00 UTC        
+ RAD variables written at  2032-07-20 12:00:00 UTC        
+ SEARCH BC data for 2032072018 , step = 12308160
+ READY  BC from     2032072012  to 2032072018 
+ $$$  2032-07-20 12:00:00 UTC        
+ $$$ max, min of ps (mb) =  1025.04  483.14
+ CLM History variables written
+ ATM variables written at  2032-07-20 13:00:00 UTC        
+ SRF variables written at  2032-07-20 13:00:00 UTC        
+ RAD variables written at  2032-07-20 13:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-20 14:00:00 UTC        
+ SRF variables written at  2032-07-20 14:00:00 UTC        
+ RAD variables written at  2032-07-20 14:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-20 15:00:00 UTC        
+ SRF variables written at  2032-07-20 15:00:00 UTC        
+ RAD variables written at  2032-07-20 15:00:00 UTC        
+ $$$  2032-07-20 15:00:00 UTC        
+ $$$ max, min of ps (mb) =  1025.04  483.52
+ CLM History variables written
+ ATM variables written at  2032-07-20 16:00:00 UTC        
+ SRF variables written at  2032-07-20 16:00:00 UTC        
+ RAD variables written at  2032-07-20 16:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-20 17:00:00 UTC        
+ SRF variables written at  2032-07-20 17:00:00 UTC        
+ RAD variables written at  2032-07-20 17:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-20 18:00:00 UTC        
+ SRF variables written at  2032-07-20 18:00:00 UTC        
+ RAD variables written at  2032-07-20 18:00:00 UTC        
+ SEARCH BC data for 2032072100 , step = 12308640
+ READY  BC from     2032072018  to 2032072100 
+ $$$  2032-07-20 18:00:00 UTC        
+ $$$ max, min of ps (mb) =  1024.97  483.34
+ CLM History variables written
+ ATM variables written at  2032-07-20 19:00:00 UTC        
+ SRF variables written at  2032-07-20 19:00:00 UTC        
+ RAD variables written at  2032-07-20 19:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-20 20:00:00 UTC        
+ SRF variables written at  2032-07-20 20:00:00 UTC        
+ RAD variables written at  2032-07-20 20:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-20 21:00:00 UTC        
+ SRF variables written at  2032-07-20 21:00:00 UTC        
+ RAD variables written at  2032-07-20 21:00:00 UTC        
+ $$$  2032-07-20 21:00:00 UTC        
+ $$$ max, min of ps (mb) =  1024.97  484.23
+ CLM History variables written
+ ATM variables written at  2032-07-20 22:00:00 UTC        
+ SRF variables written at  2032-07-20 22:00:00 UTC        
+ RAD variables written at  2032-07-20 22:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-20 23:00:00 UTC        
+ SRF variables written at  2032-07-20 23:00:00 UTC        
+ RAD variables written at  2032-07-20 23:00:00 UTC        
+ CLM History variables written
+ At  2032-07-21 00:00:00 UTC        
+ JDay    202.00000 solar declination angle =  20.63961587 degrees
+                   solar TSI irradiance    =    1355.8510 W/m^2
+ ATM variables written at  2032-07-21 00:00:00 UTC        
+ SRF variables written at  2032-07-21 00:00:00 UTC        
+ STS variables written at  2032-07-21 00:00:00 UTC        
+ RAD variables written at  2032-07-21 00:00:00 UTC        
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_ATM.2032072100.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_SRF.2032072100.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_STS.2032072100.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_RAD.2032072100.nc
+ Elapsed seconds of run for this period :    674.1416    
+ SEARCH BC data for 2032072106 , step = 12309120
+ READY  BC from     2032072100  to 2032072106 
+ $$$  2032-07-21 00:00:00 UTC        
+ $$$ max, min of ps (mb) =  1025.65  484.93
+ Updating aerosol optical properties...
+  # Updated VIS ext profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.115E-15
+    0.162E-12  0.390E-11  0.280E-10  0.111E-09  0.311E-09  0.692E-09  0.131E-08
+    0.218E-08  0.332E-08  0.468E-08  0.623E-08  0.787E-08  0.955E-08  0.112E-07
+    0.127E-07  0.140E-07  0.152E-07  0.161E-07  0.167E-07  0.171E-07  0.173E-07
+    0.172E-07  0.169E-07  0.165E-07  0.158E-07  0.151E-07  0.142E-07  0.132E-07
+    0.132E-07  0.121E-07  0.110E-07  0.973E-08  0.838E-08  0.683E-08  0.465E-08
+  # Updated VIS ssa profile #
+     1.00       1.00       1.00       1.00       1.00       1.00      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+  # Updated VIS asy profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+ CLM History variables written
+ ATM variables written at  2032-07-21 01:00:00 UTC        
+ SRF variables written at  2032-07-21 01:00:00 UTC        
+ RAD variables written at  2032-07-21 01:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-21 02:00:00 UTC        
+ SRF variables written at  2032-07-21 02:00:00 UTC        
+ RAD variables written at  2032-07-21 02:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-21 03:00:00 UTC        
+ SRF variables written at  2032-07-21 03:00:00 UTC        
+ RAD variables written at  2032-07-21 03:00:00 UTC        
+ $$$  2032-07-21 03:00:00 UTC        
+ $$$ max, min of ps (mb) =  1025.16  484.54
+ CLM History variables written
+ ATM variables written at  2032-07-21 04:00:00 UTC        
+ SRF variables written at  2032-07-21 04:00:00 UTC        
+ RAD variables written at  2032-07-21 04:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-21 05:00:00 UTC        
+ SRF variables written at  2032-07-21 05:00:00 UTC        
+ RAD variables written at  2032-07-21 05:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-21 06:00:00 UTC        
+ SRF variables written at  2032-07-21 06:00:00 UTC        
+ RAD variables written at  2032-07-21 06:00:00 UTC        
+ SEARCH BC data for 2032072112 , step = 12309600
+ READY  BC from     2032072106  to 2032072112 
+ $$$  2032-07-21 06:00:00 UTC        
+ $$$ max, min of ps (mb) =  1025.06  484.93
+ CLM History variables written
+ ATM variables written at  2032-07-21 07:00:00 UTC        
+ SRF variables written at  2032-07-21 07:00:00 UTC        
+ RAD variables written at  2032-07-21 07:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-21 08:00:00 UTC        
+ SRF variables written at  2032-07-21 08:00:00 UTC        
+ RAD variables written at  2032-07-21 08:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-21 09:00:00 UTC        
+ SRF variables written at  2032-07-21 09:00:00 UTC        
+ RAD variables written at  2032-07-21 09:00:00 UTC        
+ $$$  2032-07-21 09:00:00 UTC        
+ $$$ max, min of ps (mb) =  1024.87  485.91
+ CLM History variables written
+ ATM variables written at  2032-07-21 10:00:00 UTC        
+ SRF variables written at  2032-07-21 10:00:00 UTC        
+ RAD variables written at  2032-07-21 10:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-21 11:00:00 UTC        
+ SRF variables written at  2032-07-21 11:00:00 UTC        
+ RAD variables written at  2032-07-21 11:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-21 12:00:00 UTC        
+ SRF variables written at  2032-07-21 12:00:00 UTC        
+ RAD variables written at  2032-07-21 12:00:00 UTC        
+ SEARCH BC data for 2032072118 , step = 12310080
+ READY  BC from     2032072112  to 2032072118 
+ $$$  2032-07-21 12:00:00 UTC        
+ $$$ max, min of ps (mb) =  1024.92  487.75
+ CLM History variables written
+ ATM variables written at  2032-07-21 13:00:00 UTC        
+ SRF variables written at  2032-07-21 13:00:00 UTC        
+ RAD variables written at  2032-07-21 13:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-21 14:00:00 UTC        
+ SRF variables written at  2032-07-21 14:00:00 UTC        
+ RAD variables written at  2032-07-21 14:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-21 15:00:00 UTC        
+ SRF variables written at  2032-07-21 15:00:00 UTC        
+ RAD variables written at  2032-07-21 15:00:00 UTC        
+ $$$  2032-07-21 15:00:00 UTC        
+ $$$ max, min of ps (mb) =  1024.10  488.77
+ CLM History variables written
+ ATM variables written at  2032-07-21 16:00:00 UTC        
+ SRF variables written at  2032-07-21 16:00:00 UTC        
+ RAD variables written at  2032-07-21 16:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-21 17:00:00 UTC        
+ SRF variables written at  2032-07-21 17:00:00 UTC        
+ RAD variables written at  2032-07-21 17:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-21 18:00:00 UTC        
+ SRF variables written at  2032-07-21 18:00:00 UTC        
+ RAD variables written at  2032-07-21 18:00:00 UTC        
+ SEARCH BC data for 2032072200 , step = 12310560
+ READY  BC from     2032072118  to 2032072200 
+ $$$  2032-07-21 18:00:00 UTC        
+ $$$ max, min of ps (mb) =  1023.10  488.74
+ CLM History variables written
+ ATM variables written at  2032-07-21 19:00:00 UTC        
+ SRF variables written at  2032-07-21 19:00:00 UTC        
+ RAD variables written at  2032-07-21 19:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-21 20:00:00 UTC        
+ SRF variables written at  2032-07-21 20:00:00 UTC        
+ RAD variables written at  2032-07-21 20:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-21 21:00:00 UTC        
+ SRF variables written at  2032-07-21 21:00:00 UTC        
+ RAD variables written at  2032-07-21 21:00:00 UTC        
+ $$$  2032-07-21 21:00:00 UTC        
+ $$$ max, min of ps (mb) =  1022.55  488.61
+ CLM History variables written
+ ATM variables written at  2032-07-21 22:00:00 UTC        
+ SRF variables written at  2032-07-21 22:00:00 UTC        
+ RAD variables written at  2032-07-21 22:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-21 23:00:00 UTC        
+ SRF variables written at  2032-07-21 23:00:00 UTC        
+ RAD variables written at  2032-07-21 23:00:00 UTC        
+ CLM History variables written
+ At  2032-07-22 00:00:00 UTC        
+ JDay    203.00000 solar declination angle =  20.44900591 degrees
+                   solar TSI irradiance    =    1355.8510 W/m^2
+ ATM variables written at  2032-07-22 00:00:00 UTC        
+ SRF variables written at  2032-07-22 00:00:00 UTC        
+ STS variables written at  2032-07-22 00:00:00 UTC        
+ RAD variables written at  2032-07-22 00:00:00 UTC        
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_ATM.2032072200.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_SRF.2032072200.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_STS.2032072200.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_RAD.2032072200.nc
+ Elapsed seconds of run for this period :    675.1309    
+ SEARCH BC data for 2032072206 , step = 12311040
+ READY  BC from     2032072200  to 2032072206 
+ $$$  2032-07-22 00:00:00 UTC        
+ $$$ max, min of ps (mb) =  1022.04  488.30
+ Updating aerosol optical properties...
+  # Updated VIS ext profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.115E-15
+    0.162E-12  0.390E-11  0.280E-10  0.111E-09  0.311E-09  0.692E-09  0.131E-08
+    0.218E-08  0.332E-08  0.468E-08  0.623E-08  0.787E-08  0.955E-08  0.112E-07
+    0.127E-07  0.140E-07  0.152E-07  0.161E-07  0.167E-07  0.171E-07  0.173E-07
+    0.172E-07  0.169E-07  0.165E-07  0.158E-07  0.151E-07  0.142E-07  0.132E-07
+    0.132E-07  0.121E-07  0.110E-07  0.973E-08  0.838E-08  0.683E-08  0.465E-08
+  # Updated VIS ssa profile #
+     1.00       1.00       1.00       1.00       1.00       1.00      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+  # Updated VIS asy profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+ CLM History variables written
+ ATM variables written at  2032-07-22 01:00:00 UTC        
+ SRF variables written at  2032-07-22 01:00:00 UTC        
+ RAD variables written at  2032-07-22 01:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-22 02:00:00 UTC        
+ SRF variables written at  2032-07-22 02:00:00 UTC        
+ RAD variables written at  2032-07-22 02:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-22 03:00:00 UTC        
+ SRF variables written at  2032-07-22 03:00:00 UTC        
+ RAD variables written at  2032-07-22 03:00:00 UTC        
+ $$$  2032-07-22 03:00:00 UTC        
+ $$$ max, min of ps (mb) =  1021.40  487.22
+ CLM History variables written
+ ATM variables written at  2032-07-22 04:00:00 UTC        
+ SRF variables written at  2032-07-22 04:00:00 UTC        
+ RAD variables written at  2032-07-22 04:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-22 05:00:00 UTC        
+ SRF variables written at  2032-07-22 05:00:00 UTC        
+ RAD variables written at  2032-07-22 05:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-22 06:00:00 UTC        
+ SRF variables written at  2032-07-22 06:00:00 UTC        
+ RAD variables written at  2032-07-22 06:00:00 UTC        
+ SEARCH BC data for 2032072212 , step = 12311520
+ READY  BC from     2032072206  to 2032072212 
+ $$$  2032-07-22 06:00:00 UTC        
+ $$$ max, min of ps (mb) =  1021.72  485.97
+ CLM History variables written
+ ATM variables written at  2032-07-22 07:00:00 UTC        
+ SRF variables written at  2032-07-22 07:00:00 UTC        
+ RAD variables written at  2032-07-22 07:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-22 08:00:00 UTC        
+ SRF variables written at  2032-07-22 08:00:00 UTC        
+ RAD variables written at  2032-07-22 08:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-22 09:00:00 UTC        
+ SRF variables written at  2032-07-22 09:00:00 UTC        
+ RAD variables written at  2032-07-22 09:00:00 UTC        
+ $$$  2032-07-22 09:00:00 UTC        
+ $$$ max, min of ps (mb) =  1023.44  486.09
+ CLM History variables written
+ ATM variables written at  2032-07-22 10:00:00 UTC        
+ SRF variables written at  2032-07-22 10:00:00 UTC        
+ RAD variables written at  2032-07-22 10:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-22 11:00:00 UTC        
+ SRF variables written at  2032-07-22 11:00:00 UTC        
+ RAD variables written at  2032-07-22 11:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-22 12:00:00 UTC        
+ SRF variables written at  2032-07-22 12:00:00 UTC        
+ RAD variables written at  2032-07-22 12:00:00 UTC        
+ SEARCH BC data for 2032072218 , step = 12312000
+ READY  BC from     2032072212  to 2032072218 
+ $$$  2032-07-22 12:00:00 UTC        
+ $$$ max, min of ps (mb) =  1025.17  486.04
+ CLM History variables written
+ ATM variables written at  2032-07-22 13:00:00 UTC        
+ SRF variables written at  2032-07-22 13:00:00 UTC        
+ RAD variables written at  2032-07-22 13:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-22 14:00:00 UTC        
+ SRF variables written at  2032-07-22 14:00:00 UTC        
+ RAD variables written at  2032-07-22 14:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-22 15:00:00 UTC        
+ SRF variables written at  2032-07-22 15:00:00 UTC        
+ RAD variables written at  2032-07-22 15:00:00 UTC        
+ $$$  2032-07-22 15:00:00 UTC        
+ $$$ max, min of ps (mb) =  1024.83  485.43
+ CLM History variables written
+ ATM variables written at  2032-07-22 16:00:00 UTC        
+ SRF variables written at  2032-07-22 16:00:00 UTC        
+ RAD variables written at  2032-07-22 16:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-22 17:00:00 UTC        
+ SRF variables written at  2032-07-22 17:00:00 UTC        
+ RAD variables written at  2032-07-22 17:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-22 18:00:00 UTC        
+ SRF variables written at  2032-07-22 18:00:00 UTC        
+ RAD variables written at  2032-07-22 18:00:00 UTC        
+ SEARCH BC data for 2032072300 , step = 12312480
+ READY  BC from     2032072218  to 2032072300 
+ $$$  2032-07-22 18:00:00 UTC        
+ $$$ max, min of ps (mb) =  1024.43  485.28
+ CLM History variables written
+ ATM variables written at  2032-07-22 19:00:00 UTC        
+ SRF variables written at  2032-07-22 19:00:00 UTC        
+ RAD variables written at  2032-07-22 19:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-22 20:00:00 UTC        
+ SRF variables written at  2032-07-22 20:00:00 UTC        
+ RAD variables written at  2032-07-22 20:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-22 21:00:00 UTC        
+ SRF variables written at  2032-07-22 21:00:00 UTC        
+ RAD variables written at  2032-07-22 21:00:00 UTC        
+ $$$  2032-07-22 21:00:00 UTC        
+ $$$ max, min of ps (mb) =  1025.00  484.93
+ CLM History variables written
+ ATM variables written at  2032-07-22 22:00:00 UTC        
+ SRF variables written at  2032-07-22 22:00:00 UTC        
+ RAD variables written at  2032-07-22 22:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-22 23:00:00 UTC        
+ SRF variables written at  2032-07-22 23:00:00 UTC        
+ RAD variables written at  2032-07-22 23:00:00 UTC        
+ CLM History variables written
+ At  2032-07-23 00:00:00 UTC        
+ JDay    204.00000 solar declination angle =  20.25268977 degrees
+                   solar TSI irradiance    =    1355.8510 W/m^2
+ ATM variables written at  2032-07-23 00:00:00 UTC        
+ SRF variables written at  2032-07-23 00:00:00 UTC        
+ STS variables written at  2032-07-23 00:00:00 UTC        
+ RAD variables written at  2032-07-23 00:00:00 UTC        
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_ATM.2032072300.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_SRF.2032072300.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_STS.2032072300.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_RAD.2032072300.nc
+ Elapsed seconds of run for this period :    674.7119    
+ SEARCH BC data for 2032072306 , step = 12312960
+ READY  BC from     2032072300  to 2032072306 
+ $$$  2032-07-23 00:00:00 UTC        
+ $$$ max, min of ps (mb) =  1026.03  485.21
+ Updating aerosol optical properties...
+  # Updated VIS ext profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.115E-15
+    0.162E-12  0.390E-11  0.280E-10  0.111E-09  0.311E-09  0.692E-09  0.131E-08
+    0.218E-08  0.332E-08  0.468E-08  0.623E-08  0.787E-08  0.955E-08  0.112E-07
+    0.127E-07  0.140E-07  0.152E-07  0.161E-07  0.167E-07  0.171E-07  0.173E-07
+    0.172E-07  0.169E-07  0.165E-07  0.158E-07  0.151E-07  0.142E-07  0.132E-07
+    0.132E-07  0.121E-07  0.110E-07  0.973E-08  0.838E-08  0.683E-08  0.465E-08
+  # Updated VIS ssa profile #
+     1.00       1.00       1.00       1.00       1.00       1.00      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+  # Updated VIS asy profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+ CLM History variables written
+ ATM variables written at  2032-07-23 01:00:00 UTC        
+ SRF variables written at  2032-07-23 01:00:00 UTC        
+ RAD variables written at  2032-07-23 01:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-23 02:00:00 UTC        
+ SRF variables written at  2032-07-23 02:00:00 UTC        
+ RAD variables written at  2032-07-23 02:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-23 03:00:00 UTC        
+ SRF variables written at  2032-07-23 03:00:00 UTC        
+ RAD variables written at  2032-07-23 03:00:00 UTC        
+ $$$  2032-07-23 03:00:00 UTC        
+ $$$ max, min of ps (mb) =  1026.19  485.09
+ CLM History variables written
+ ATM variables written at  2032-07-23 04:00:00 UTC        
+ SRF variables written at  2032-07-23 04:00:00 UTC        
+ RAD variables written at  2032-07-23 04:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-23 05:00:00 UTC        
+ SRF variables written at  2032-07-23 05:00:00 UTC        
+ RAD variables written at  2032-07-23 05:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-23 06:00:00 UTC        
+ SRF variables written at  2032-07-23 06:00:00 UTC        
+ RAD variables written at  2032-07-23 06:00:00 UTC        
+ SEARCH BC data for 2032072312 , step = 12313440
+ READY  BC from     2032072306  to 2032072312 
+ $$$  2032-07-23 06:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.02  485.06
+ CLM History variables written
+ ATM variables written at  2032-07-23 07:00:00 UTC        
+ SRF variables written at  2032-07-23 07:00:00 UTC        
+ RAD variables written at  2032-07-23 07:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-23 08:00:00 UTC        
+ SRF variables written at  2032-07-23 08:00:00 UTC        
+ RAD variables written at  2032-07-23 08:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-23 09:00:00 UTC        
+ SRF variables written at  2032-07-23 09:00:00 UTC        
+ RAD variables written at  2032-07-23 09:00:00 UTC        
+ $$$  2032-07-23 09:00:00 UTC        
+ $$$ max, min of ps (mb) =  1028.02  485.56
+ CLM History variables written
+ ATM variables written at  2032-07-23 10:00:00 UTC        
+ SRF variables written at  2032-07-23 10:00:00 UTC        
+ RAD variables written at  2032-07-23 10:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-23 11:00:00 UTC        
+ SRF variables written at  2032-07-23 11:00:00 UTC        
+ RAD variables written at  2032-07-23 11:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-23 12:00:00 UTC        
+ SRF variables written at  2032-07-23 12:00:00 UTC        
+ RAD variables written at  2032-07-23 12:00:00 UTC        
+ SEARCH BC data for 2032072318 , step = 12313920
+ READY  BC from     2032072312  to 2032072318 
+ $$$  2032-07-23 12:00:00 UTC        
+ $$$ max, min of ps (mb) =  1028.96  485.90
+ CLM History variables written
+ ATM variables written at  2032-07-23 13:00:00 UTC        
+ SRF variables written at  2032-07-23 13:00:00 UTC        
+ RAD variables written at  2032-07-23 13:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-23 14:00:00 UTC        
+ SRF variables written at  2032-07-23 14:00:00 UTC        
+ RAD variables written at  2032-07-23 14:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-23 15:00:00 UTC        
+ SRF variables written at  2032-07-23 15:00:00 UTC        
+ RAD variables written at  2032-07-23 15:00:00 UTC        
+ $$$  2032-07-23 15:00:00 UTC        
+ $$$ max, min of ps (mb) =  1029.06  485.80
+ CLM History variables written
+ ATM variables written at  2032-07-23 16:00:00 UTC        
+ SRF variables written at  2032-07-23 16:00:00 UTC        
+ RAD variables written at  2032-07-23 16:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-23 17:00:00 UTC        
+ SRF variables written at  2032-07-23 17:00:00 UTC        
+ RAD variables written at  2032-07-23 17:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-23 18:00:00 UTC        
+ SRF variables written at  2032-07-23 18:00:00 UTC        
+ RAD variables written at  2032-07-23 18:00:00 UTC        
+ SEARCH BC data for 2032072400 , step = 12314400
+ READY  BC from     2032072318  to 2032072400 
+ $$$  2032-07-23 18:00:00 UTC        
+ $$$ max, min of ps (mb) =  1029.27  485.63
+ CLM History variables written
+ ATM variables written at  2032-07-23 19:00:00 UTC        
+ SRF variables written at  2032-07-23 19:00:00 UTC        
+ RAD variables written at  2032-07-23 19:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-23 20:00:00 UTC        
+ SRF variables written at  2032-07-23 20:00:00 UTC        
+ RAD variables written at  2032-07-23 20:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-23 21:00:00 UTC        
+ SRF variables written at  2032-07-23 21:00:00 UTC        
+ RAD variables written at  2032-07-23 21:00:00 UTC        
+ $$$  2032-07-23 21:00:00 UTC        
+ $$$ max, min of ps (mb) =  1030.95  485.79
+ CLM History variables written
+ ATM variables written at  2032-07-23 22:00:00 UTC        
+ SRF variables written at  2032-07-23 22:00:00 UTC        
+ RAD variables written at  2032-07-23 22:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-23 23:00:00 UTC        
+ SRF variables written at  2032-07-23 23:00:00 UTC        
+ RAD variables written at  2032-07-23 23:00:00 UTC        
+ CLM History variables written
+ At  2032-07-24 00:00:00 UTC        
+ JDay    205.00000 solar declination angle =  20.05073673 degrees
+                   solar TSI irradiance    =    1355.8510 W/m^2
+ ATM variables written at  2032-07-24 00:00:00 UTC        
+ SRF variables written at  2032-07-24 00:00:00 UTC        
+ STS variables written at  2032-07-24 00:00:00 UTC        
+ RAD variables written at  2032-07-24 00:00:00 UTC        
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_ATM.2032072400.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_SRF.2032072400.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_STS.2032072400.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_RAD.2032072400.nc
+ Elapsed seconds of run for this period :    672.1299    
+ SEARCH BC data for 2032072406 , step = 12314880
+ READY  BC from     2032072400  to 2032072406 
+ $$$  2032-07-24 00:00:00 UTC        
+ $$$ max, min of ps (mb) =  1033.13  486.06
+ Updating aerosol optical properties...
+  # Updated VIS ext profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.115E-15
+    0.162E-12  0.390E-11  0.280E-10  0.111E-09  0.312E-09  0.695E-09  0.131E-08
+    0.219E-08  0.334E-08  0.472E-08  0.627E-08  0.793E-08  0.962E-08  0.113E-07
+    0.128E-07  0.142E-07  0.153E-07  0.162E-07  0.169E-07  0.173E-07  0.175E-07
+    0.174E-07  0.171E-07  0.167E-07  0.160E-07  0.153E-07  0.144E-07  0.134E-07
+    0.134E-07  0.123E-07  0.111E-07  0.988E-08  0.852E-08  0.695E-08  0.475E-08
+  # Updated VIS ssa profile #
+     1.00       1.00       1.00       1.00       1.00       1.00      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.163      0.163      0.163      0.163    
+    0.163      0.163      0.163      0.163      0.163      0.163      0.163    
+    0.163      0.163      0.163      0.163      0.163      0.163      0.163    
+    0.163      0.163      0.163      0.162      0.162      0.162      0.162    
+  # Updated VIS asy profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+ CLM History variables written
+ ATM variables written at  2032-07-24 01:00:00 UTC        
+ SRF variables written at  2032-07-24 01:00:00 UTC        
+ RAD variables written at  2032-07-24 01:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-24 02:00:00 UTC        
+ SRF variables written at  2032-07-24 02:00:00 UTC        
+ RAD variables written at  2032-07-24 02:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-24 03:00:00 UTC        
+ SRF variables written at  2032-07-24 03:00:00 UTC        
+ RAD variables written at  2032-07-24 03:00:00 UTC        
+ $$$  2032-07-24 03:00:00 UTC        
+ $$$ max, min of ps (mb) =  1033.30  485.84
+ CLM History variables written
+ ATM variables written at  2032-07-24 04:00:00 UTC        
+ SRF variables written at  2032-07-24 04:00:00 UTC        
+ RAD variables written at  2032-07-24 04:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-24 05:00:00 UTC        
+ SRF variables written at  2032-07-24 05:00:00 UTC        
+ RAD variables written at  2032-07-24 05:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-24 06:00:00 UTC        
+ SRF variables written at  2032-07-24 06:00:00 UTC        
+ RAD variables written at  2032-07-24 06:00:00 UTC        
+ SEARCH BC data for 2032072412 , step = 12315360
+ READY  BC from     2032072406  to 2032072412 
+ $$$  2032-07-24 06:00:00 UTC        
+ $$$ max, min of ps (mb) =  1033.41  485.90
+ CLM History variables written
+ ATM variables written at  2032-07-24 07:00:00 UTC        
+ SRF variables written at  2032-07-24 07:00:00 UTC        
+ RAD variables written at  2032-07-24 07:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-24 08:00:00 UTC        
+ SRF variables written at  2032-07-24 08:00:00 UTC        
+ RAD variables written at  2032-07-24 08:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-24 09:00:00 UTC        
+ SRF variables written at  2032-07-24 09:00:00 UTC        
+ RAD variables written at  2032-07-24 09:00:00 UTC        
+ $$$  2032-07-24 09:00:00 UTC        
+ $$$ max, min of ps (mb) =  1034.58  486.40
+ CLM History variables written
+ ATM variables written at  2032-07-24 10:00:00 UTC        
+ SRF variables written at  2032-07-24 10:00:00 UTC        
+ RAD variables written at  2032-07-24 10:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-24 11:00:00 UTC        
+ SRF variables written at  2032-07-24 11:00:00 UTC        
+ RAD variables written at  2032-07-24 11:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-24 12:00:00 UTC        
+ SRF variables written at  2032-07-24 12:00:00 UTC        
+ RAD variables written at  2032-07-24 12:00:00 UTC        
+ SEARCH BC data for 2032072418 , step = 12315840
+ READY  BC from     2032072412  to 2032072418 
+ $$$  2032-07-24 12:00:00 UTC        
+ $$$ max, min of ps (mb) =  1035.87  487.11
+ CLM History variables written
+ ATM variables written at  2032-07-24 13:00:00 UTC        
+ SRF variables written at  2032-07-24 13:00:00 UTC        
+ RAD variables written at  2032-07-24 13:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-24 14:00:00 UTC        
+ SRF variables written at  2032-07-24 14:00:00 UTC        
+ RAD variables written at  2032-07-24 14:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-24 15:00:00 UTC        
+ SRF variables written at  2032-07-24 15:00:00 UTC        
+ RAD variables written at  2032-07-24 15:00:00 UTC        
+ $$$  2032-07-24 15:00:00 UTC        
+ $$$ max, min of ps (mb) =  1034.99  487.45
+ CLM History variables written
+ ATM variables written at  2032-07-24 16:00:00 UTC        
+ SRF variables written at  2032-07-24 16:00:00 UTC        
+ RAD variables written at  2032-07-24 16:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-24 17:00:00 UTC        
+ SRF variables written at  2032-07-24 17:00:00 UTC        
+ RAD variables written at  2032-07-24 17:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-24 18:00:00 UTC        
+ SRF variables written at  2032-07-24 18:00:00 UTC        
+ RAD variables written at  2032-07-24 18:00:00 UTC        
+ SEARCH BC data for 2032072500 , step = 12316320
+ READY  BC from     2032072418  to 2032072500 
+ $$$  2032-07-24 18:00:00 UTC        
+ $$$ max, min of ps (mb) =  1034.33  487.64
+ CLM History variables written
+ ATM variables written at  2032-07-24 19:00:00 UTC        
+ SRF variables written at  2032-07-24 19:00:00 UTC        
+ RAD variables written at  2032-07-24 19:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-24 20:00:00 UTC        
+ SRF variables written at  2032-07-24 20:00:00 UTC        
+ RAD variables written at  2032-07-24 20:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-24 21:00:00 UTC        
+ SRF variables written at  2032-07-24 21:00:00 UTC        
+ RAD variables written at  2032-07-24 21:00:00 UTC        
+ $$$  2032-07-24 21:00:00 UTC        
+ $$$ max, min of ps (mb) =  1035.43  487.68
+ CLM History variables written
+ ATM variables written at  2032-07-24 22:00:00 UTC        
+ SRF variables written at  2032-07-24 22:00:00 UTC        
+ RAD variables written at  2032-07-24 22:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-24 23:00:00 UTC        
+ SRF variables written at  2032-07-24 23:00:00 UTC        
+ RAD variables written at  2032-07-24 23:00:00 UTC        
+ CLM History variables written
+ At  2032-07-25 00:00:00 UTC        
+ JDay    206.00000 solar declination angle =  19.84321737 degrees
+                   solar TSI irradiance    =    1355.8510 W/m^2
+ ATM variables written at  2032-07-25 00:00:00 UTC        
+ SRF variables written at  2032-07-25 00:00:00 UTC        
+ STS variables written at  2032-07-25 00:00:00 UTC        
+ RAD variables written at  2032-07-25 00:00:00 UTC        
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_ATM.2032072500.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_SRF.2032072500.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_STS.2032072500.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_RAD.2032072500.nc
+ Elapsed seconds of run for this period :    670.4922    
+ SEARCH BC data for 2032072506 , step = 12316800
+ READY  BC from     2032072500  to 2032072506 
+ $$$  2032-07-25 00:00:00 UTC        
+ $$$ max, min of ps (mb) =  1036.64  487.95
+ Updating aerosol optical properties...
+  # Updated VIS ext profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.115E-15
+    0.162E-12  0.390E-11  0.280E-10  0.111E-09  0.312E-09  0.695E-09  0.131E-08
+    0.219E-08  0.334E-08  0.472E-08  0.627E-08  0.793E-08  0.962E-08  0.113E-07
+    0.128E-07  0.142E-07  0.153E-07  0.162E-07  0.169E-07  0.173E-07  0.175E-07
+    0.174E-07  0.171E-07  0.167E-07  0.160E-07  0.153E-07  0.144E-07  0.134E-07
+    0.134E-07  0.123E-07  0.111E-07  0.988E-08  0.852E-08  0.695E-08  0.475E-08
+  # Updated VIS ssa profile #
+     1.00       1.00       1.00       1.00       1.00       1.00      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.163      0.163      0.163      0.163    
+    0.163      0.163      0.163      0.163      0.163      0.163      0.163    
+    0.163      0.163      0.163      0.163      0.163      0.163      0.163    
+    0.163      0.163      0.163      0.162      0.162      0.162      0.162    
+  # Updated VIS asy profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+ CLM History variables written
+ ATM variables written at  2032-07-25 01:00:00 UTC        
+ SRF variables written at  2032-07-25 01:00:00 UTC        
+ RAD variables written at  2032-07-25 01:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-25 02:00:00 UTC        
+ SRF variables written at  2032-07-25 02:00:00 UTC        
+ RAD variables written at  2032-07-25 02:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-25 03:00:00 UTC        
+ SRF variables written at  2032-07-25 03:00:00 UTC        
+ RAD variables written at  2032-07-25 03:00:00 UTC        
+ $$$  2032-07-25 03:00:00 UTC        
+ $$$ max, min of ps (mb) =  1035.33  487.83
+ CLM History variables written
+ ATM variables written at  2032-07-25 04:00:00 UTC        
+ SRF variables written at  2032-07-25 04:00:00 UTC        
+ RAD variables written at  2032-07-25 04:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-25 05:00:00 UTC        
+ SRF variables written at  2032-07-25 05:00:00 UTC        
+ RAD variables written at  2032-07-25 05:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-25 06:00:00 UTC        
+ SRF variables written at  2032-07-25 06:00:00 UTC        
+ RAD variables written at  2032-07-25 06:00:00 UTC        
+ SEARCH BC data for 2032072512 , step = 12317280
+ READY  BC from     2032072506  to 2032072512 
+ $$$  2032-07-25 06:00:00 UTC        
+ $$$ max, min of ps (mb) =  1034.09  488.13
+ CLM History variables written
+ ATM variables written at  2032-07-25 07:00:00 UTC        
+ SRF variables written at  2032-07-25 07:00:00 UTC        
+ RAD variables written at  2032-07-25 07:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-25 08:00:00 UTC        
+ SRF variables written at  2032-07-25 08:00:00 UTC        
+ RAD variables written at  2032-07-25 08:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-25 09:00:00 UTC        
+ SRF variables written at  2032-07-25 09:00:00 UTC        
+ RAD variables written at  2032-07-25 09:00:00 UTC        
+ $$$  2032-07-25 09:00:00 UTC        
+ $$$ max, min of ps (mb) =  1034.14  489.01
+ CLM History variables written
+ ATM variables written at  2032-07-25 10:00:00 UTC        
+ SRF variables written at  2032-07-25 10:00:00 UTC        
+ RAD variables written at  2032-07-25 10:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-25 11:00:00 UTC        
+ SRF variables written at  2032-07-25 11:00:00 UTC        
+ RAD variables written at  2032-07-25 11:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-25 12:00:00 UTC        
+ SRF variables written at  2032-07-25 12:00:00 UTC        
+ RAD variables written at  2032-07-25 12:00:00 UTC        
+ SEARCH BC data for 2032072518 , step = 12317760
+ READY  BC from     2032072512  to 2032072518 
+ $$$  2032-07-25 12:00:00 UTC        
+ $$$ max, min of ps (mb) =  1034.29  489.65
+ CLM History variables written
+ ATM variables written at  2032-07-25 13:00:00 UTC        
+ SRF variables written at  2032-07-25 13:00:00 UTC        
+ RAD variables written at  2032-07-25 13:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-25 14:00:00 UTC        
+ SRF variables written at  2032-07-25 14:00:00 UTC        
+ RAD variables written at  2032-07-25 14:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-25 15:00:00 UTC        
+ SRF variables written at  2032-07-25 15:00:00 UTC        
+ RAD variables written at  2032-07-25 15:00:00 UTC        
+ $$$  2032-07-25 15:00:00 UTC        
+ $$$ max, min of ps (mb) =  1031.97  489.68
+ CLM History variables written
+ ATM variables written at  2032-07-25 16:00:00 UTC        
+ SRF variables written at  2032-07-25 16:00:00 UTC        
+ RAD variables written at  2032-07-25 16:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-25 17:00:00 UTC        
+ SRF variables written at  2032-07-25 17:00:00 UTC        
+ RAD variables written at  2032-07-25 17:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-25 18:00:00 UTC        
+ SRF variables written at  2032-07-25 18:00:00 UTC        
+ RAD variables written at  2032-07-25 18:00:00 UTC        
+ SEARCH BC data for 2032072600 , step = 12318240
+ READY  BC from     2032072518  to 2032072600 
+ $$$  2032-07-25 18:00:00 UTC        
+ $$$ max, min of ps (mb) =  1029.68  489.82
+ CLM History variables written
+ ATM variables written at  2032-07-25 19:00:00 UTC        
+ SRF variables written at  2032-07-25 19:00:00 UTC        
+ RAD variables written at  2032-07-25 19:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-25 20:00:00 UTC        
+ SRF variables written at  2032-07-25 20:00:00 UTC        
+ RAD variables written at  2032-07-25 20:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-25 21:00:00 UTC        
+ SRF variables written at  2032-07-25 21:00:00 UTC        
+ RAD variables written at  2032-07-25 21:00:00 UTC        
+ $$$  2032-07-25 21:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.87  490.15
+ CLM History variables written
+ ATM variables written at  2032-07-25 22:00:00 UTC        
+ SRF variables written at  2032-07-25 22:00:00 UTC        
+ RAD variables written at  2032-07-25 22:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-25 23:00:00 UTC        
+ SRF variables written at  2032-07-25 23:00:00 UTC        
+ RAD variables written at  2032-07-25 23:00:00 UTC        
+ CLM History variables written
+ At  2032-07-26 00:00:00 UTC        
+ JDay    207.00000 solar declination angle =  19.63020353 degrees
+                   solar TSI irradiance    =    1355.8510 W/m^2
+ ATM variables written at  2032-07-26 00:00:00 UTC        
+ SRF variables written at  2032-07-26 00:00:00 UTC        
+ STS variables written at  2032-07-26 00:00:00 UTC        
+ RAD variables written at  2032-07-26 00:00:00 UTC        
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_ATM.2032072600.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_SRF.2032072600.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_STS.2032072600.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_RAD.2032072600.nc
+ Elapsed seconds of run for this period :    670.5039    
+ SEARCH BC data for 2032072606 , step = 12318720
+ READY  BC from     2032072600  to 2032072606 
+ $$$  2032-07-26 00:00:00 UTC        
+ $$$ max, min of ps (mb) =  1025.93  490.38
+ Updating aerosol optical properties...
+  # Updated VIS ext profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.115E-15
+    0.162E-12  0.390E-11  0.280E-10  0.111E-09  0.312E-09  0.695E-09  0.131E-08
+    0.219E-08  0.334E-08  0.472E-08  0.627E-08  0.793E-08  0.962E-08  0.113E-07
+    0.128E-07  0.142E-07  0.153E-07  0.162E-07  0.169E-07  0.173E-07  0.175E-07
+    0.174E-07  0.171E-07  0.167E-07  0.160E-07  0.153E-07  0.144E-07  0.134E-07
+    0.134E-07  0.123E-07  0.111E-07  0.988E-08  0.852E-08  0.695E-08  0.475E-08
+  # Updated VIS ssa profile #
+     1.00       1.00       1.00       1.00       1.00       1.00      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.163      0.163      0.163      0.163    
+    0.163      0.163      0.163      0.163      0.163      0.163      0.163    
+    0.163      0.163      0.163      0.163      0.163      0.163      0.163    
+    0.163      0.163      0.163      0.162      0.162      0.162      0.162    
+  # Updated VIS asy profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+ CLM History variables written
+ ATM variables written at  2032-07-26 01:00:00 UTC        
+ SRF variables written at  2032-07-26 01:00:00 UTC        
+ RAD variables written at  2032-07-26 01:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-26 02:00:00 UTC        
+ SRF variables written at  2032-07-26 02:00:00 UTC        
+ RAD variables written at  2032-07-26 02:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-26 03:00:00 UTC        
+ SRF variables written at  2032-07-26 03:00:00 UTC        
+ RAD variables written at  2032-07-26 03:00:00 UTC        
+ $$$  2032-07-26 03:00:00 UTC        
+ $$$ max, min of ps (mb) =  1023.23  489.86
+ CLM History variables written
+ ATM variables written at  2032-07-26 04:00:00 UTC        
+ SRF variables written at  2032-07-26 04:00:00 UTC        
+ RAD variables written at  2032-07-26 04:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-26 05:00:00 UTC        
+ SRF variables written at  2032-07-26 05:00:00 UTC        
+ RAD variables written at  2032-07-26 05:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-26 06:00:00 UTC        
+ SRF variables written at  2032-07-26 06:00:00 UTC        
+ RAD variables written at  2032-07-26 06:00:00 UTC        
+ SEARCH BC data for 2032072612 , step = 12319200
+ READY  BC from     2032072606  to 2032072612 
+ $$$  2032-07-26 06:00:00 UTC        
+ $$$ max, min of ps (mb) =  1022.69  489.33
+ CLM History variables written
+ ATM variables written at  2032-07-26 07:00:00 UTC        
+ SRF variables written at  2032-07-26 07:00:00 UTC        
+ RAD variables written at  2032-07-26 07:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-26 08:00:00 UTC        
+ SRF variables written at  2032-07-26 08:00:00 UTC        
+ RAD variables written at  2032-07-26 08:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-26 09:00:00 UTC        
+ SRF variables written at  2032-07-26 09:00:00 UTC        
+ RAD variables written at  2032-07-26 09:00:00 UTC        
+ $$$  2032-07-26 09:00:00 UTC        
+ $$$ max, min of ps (mb) =  1023.96  489.20
+ CLM History variables written
+ ATM variables written at  2032-07-26 10:00:00 UTC        
+ SRF variables written at  2032-07-26 10:00:00 UTC        
+ RAD variables written at  2032-07-26 10:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-26 11:00:00 UTC        
+ SRF variables written at  2032-07-26 11:00:00 UTC        
+ RAD variables written at  2032-07-26 11:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-26 12:00:00 UTC        
+ SRF variables written at  2032-07-26 12:00:00 UTC        
+ RAD variables written at  2032-07-26 12:00:00 UTC        
+ SEARCH BC data for 2032072618 , step = 12319680
+ READY  BC from     2032072612  to 2032072618 
+ $$$  2032-07-26 12:00:00 UTC        
+ $$$ max, min of ps (mb) =  1024.77  488.89
+ CLM History variables written
+ ATM variables written at  2032-07-26 13:00:00 UTC        
+ SRF variables written at  2032-07-26 13:00:00 UTC        
+ RAD variables written at  2032-07-26 13:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-26 14:00:00 UTC        
+ SRF variables written at  2032-07-26 14:00:00 UTC        
+ RAD variables written at  2032-07-26 14:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-26 15:00:00 UTC        
+ SRF variables written at  2032-07-26 15:00:00 UTC        
+ RAD variables written at  2032-07-26 15:00:00 UTC        
+ $$$  2032-07-26 15:00:00 UTC        
+ $$$ max, min of ps (mb) =  1024.25  488.09
+ CLM History variables written
+ ATM variables written at  2032-07-26 16:00:00 UTC        
+ SRF variables written at  2032-07-26 16:00:00 UTC        
+ RAD variables written at  2032-07-26 16:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-26 17:00:00 UTC        
+ SRF variables written at  2032-07-26 17:00:00 UTC        
+ RAD variables written at  2032-07-26 17:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-26 18:00:00 UTC        
+ SRF variables written at  2032-07-26 18:00:00 UTC        
+ RAD variables written at  2032-07-26 18:00:00 UTC        
+ SEARCH BC data for 2032072700 , step = 12320160
+ READY  BC from     2032072618  to 2032072700 
+ $$$  2032-07-26 18:00:00 UTC        
+ $$$ max, min of ps (mb) =  1024.01  487.29
+ CLM History variables written
+ ATM variables written at  2032-07-26 19:00:00 UTC        
+ SRF variables written at  2032-07-26 19:00:00 UTC        
+ RAD variables written at  2032-07-26 19:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-26 20:00:00 UTC        
+ SRF variables written at  2032-07-26 20:00:00 UTC        
+ RAD variables written at  2032-07-26 20:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-26 21:00:00 UTC        
+ SRF variables written at  2032-07-26 21:00:00 UTC        
+ RAD variables written at  2032-07-26 21:00:00 UTC        
+ $$$  2032-07-26 21:00:00 UTC        
+ $$$ max, min of ps (mb) =  1024.75  486.80
+ CLM History variables written
+ ATM variables written at  2032-07-26 22:00:00 UTC        
+ SRF variables written at  2032-07-26 22:00:00 UTC        
+ RAD variables written at  2032-07-26 22:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-26 23:00:00 UTC        
+ SRF variables written at  2032-07-26 23:00:00 UTC        
+ RAD variables written at  2032-07-26 23:00:00 UTC        
+ CLM History variables written
+ At  2032-07-27 00:00:00 UTC        
+ JDay    208.00000 solar declination angle =  19.41176824 degrees
+                   solar TSI irradiance    =    1355.8510 W/m^2
+ ATM variables written at  2032-07-27 00:00:00 UTC        
+ SRF variables written at  2032-07-27 00:00:00 UTC        
+ STS variables written at  2032-07-27 00:00:00 UTC        
+ RAD variables written at  2032-07-27 00:00:00 UTC        
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_ATM.2032072700.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_SRF.2032072700.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_STS.2032072700.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_RAD.2032072700.nc
+ Elapsed seconds of run for this period :    670.9062    
+ SEARCH BC data for 2032072706 , step = 12320640
+ READY  BC from     2032072700  to 2032072706 
+ $$$  2032-07-27 00:00:00 UTC        
+ $$$ max, min of ps (mb) =  1025.96  486.47
+ Updating aerosol optical properties...
+  # Updated VIS ext profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.115E-15
+    0.162E-12  0.390E-11  0.280E-10  0.111E-09  0.312E-09  0.695E-09  0.131E-08
+    0.219E-08  0.334E-08  0.472E-08  0.627E-08  0.793E-08  0.962E-08  0.113E-07
+    0.128E-07  0.142E-07  0.153E-07  0.162E-07  0.169E-07  0.173E-07  0.175E-07
+    0.174E-07  0.171E-07  0.167E-07  0.160E-07  0.153E-07  0.144E-07  0.134E-07
+    0.134E-07  0.123E-07  0.111E-07  0.988E-08  0.852E-08  0.695E-08  0.475E-08
+  # Updated VIS ssa profile #
+     1.00       1.00       1.00       1.00       1.00       1.00      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.163      0.163      0.163      0.163    
+    0.163      0.163      0.163      0.163      0.163      0.163      0.163    
+    0.163      0.163      0.163      0.163      0.163      0.163      0.163    
+    0.163      0.163      0.163      0.162      0.162      0.162      0.162    
+  # Updated VIS asy profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+ CLM History variables written
+ ATM variables written at  2032-07-27 01:00:00 UTC        
+ SRF variables written at  2032-07-27 01:00:00 UTC        
+ RAD variables written at  2032-07-27 01:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-27 02:00:00 UTC        
+ SRF variables written at  2032-07-27 02:00:00 UTC        
+ RAD variables written at  2032-07-27 02:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-27 03:00:00 UTC        
+ SRF variables written at  2032-07-27 03:00:00 UTC        
+ RAD variables written at  2032-07-27 03:00:00 UTC        
+ $$$  2032-07-27 03:00:00 UTC        
+ $$$ max, min of ps (mb) =  1026.20  485.70
+ CLM History variables written
+ ATM variables written at  2032-07-27 04:00:00 UTC        
+ SRF variables written at  2032-07-27 04:00:00 UTC        
+ RAD variables written at  2032-07-27 04:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-27 05:00:00 UTC        
+ SRF variables written at  2032-07-27 05:00:00 UTC        
+ RAD variables written at  2032-07-27 05:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-27 06:00:00 UTC        
+ SRF variables written at  2032-07-27 06:00:00 UTC        
+ RAD variables written at  2032-07-27 06:00:00 UTC        
+ SEARCH BC data for 2032072712 , step = 12321120
+ READY  BC from     2032072706  to 2032072712 
+ $$$  2032-07-27 06:00:00 UTC        
+ $$$ max, min of ps (mb) =  1026.41  485.11
+ CLM History variables written
+ ATM variables written at  2032-07-27 07:00:00 UTC        
+ SRF variables written at  2032-07-27 07:00:00 UTC        
+ RAD variables written at  2032-07-27 07:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-27 08:00:00 UTC        
+ SRF variables written at  2032-07-27 08:00:00 UTC        
+ RAD variables written at  2032-07-27 08:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-27 09:00:00 UTC        
+ SRF variables written at  2032-07-27 09:00:00 UTC        
+ RAD variables written at  2032-07-27 09:00:00 UTC        
+ $$$  2032-07-27 09:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.53  484.95
+ CLM History variables written
+ ATM variables written at  2032-07-27 10:00:00 UTC        
+ SRF variables written at  2032-07-27 10:00:00 UTC        
+ RAD variables written at  2032-07-27 10:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-27 11:00:00 UTC        
+ SRF variables written at  2032-07-27 11:00:00 UTC        
+ RAD variables written at  2032-07-27 11:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-27 12:00:00 UTC        
+ SRF variables written at  2032-07-27 12:00:00 UTC        
+ RAD variables written at  2032-07-27 12:00:00 UTC        
+ SEARCH BC data for 2032072718 , step = 12321600
+ READY  BC from     2032072712  to 2032072718 
+ $$$  2032-07-27 12:00:00 UTC        
+ $$$ max, min of ps (mb) =  1029.04  484.44
+ CLM History variables written
+ ATM variables written at  2032-07-27 13:00:00 UTC        
+ SRF variables written at  2032-07-27 13:00:00 UTC        
+ RAD variables written at  2032-07-27 13:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-27 14:00:00 UTC        
+ SRF variables written at  2032-07-27 14:00:00 UTC        
+ RAD variables written at  2032-07-27 14:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-27 15:00:00 UTC        
+ SRF variables written at  2032-07-27 15:00:00 UTC        
+ RAD variables written at  2032-07-27 15:00:00 UTC        
+ $$$  2032-07-27 15:00:00 UTC        
+ $$$ max, min of ps (mb) =  1028.25  483.17
+ CLM History variables written
+ ATM variables written at  2032-07-27 16:00:00 UTC        
+ SRF variables written at  2032-07-27 16:00:00 UTC        
+ RAD variables written at  2032-07-27 16:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-27 17:00:00 UTC        
+ SRF variables written at  2032-07-27 17:00:00 UTC        
+ RAD variables written at  2032-07-27 17:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-27 18:00:00 UTC        
+ SRF variables written at  2032-07-27 18:00:00 UTC        
+ RAD variables written at  2032-07-27 18:00:00 UTC        
+ SEARCH BC data for 2032072800 , step = 12322080
+ READY  BC from     2032072718  to 2032072800 
+ $$$  2032-07-27 18:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.42  482.26
+ CLM History variables written
+ ATM variables written at  2032-07-27 19:00:00 UTC        
+ SRF variables written at  2032-07-27 19:00:00 UTC        
+ RAD variables written at  2032-07-27 19:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-27 20:00:00 UTC        
+ SRF variables written at  2032-07-27 20:00:00 UTC        
+ RAD variables written at  2032-07-27 20:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-27 21:00:00 UTC        
+ SRF variables written at  2032-07-27 21:00:00 UTC        
+ RAD variables written at  2032-07-27 21:00:00 UTC        
+ $$$  2032-07-27 21:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.60  481.63
+ CLM History variables written
+ ATM variables written at  2032-07-27 22:00:00 UTC        
+ SRF variables written at  2032-07-27 22:00:00 UTC        
+ RAD variables written at  2032-07-27 22:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-27 23:00:00 UTC        
+ SRF variables written at  2032-07-27 23:00:00 UTC        
+ RAD variables written at  2032-07-27 23:00:00 UTC        
+ CLM History variables written
+ At  2032-07-28 00:00:00 UTC        
+ JDay    209.00000 solar declination angle =  19.18798565 degrees
+                   solar TSI irradiance    =    1355.8510 W/m^2
+ ATM variables written at  2032-07-28 00:00:00 UTC        
+ SRF variables written at  2032-07-28 00:00:00 UTC        
+ STS variables written at  2032-07-28 00:00:00 UTC        
+ RAD variables written at  2032-07-28 00:00:00 UTC        
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_ATM.2032072800.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_SRF.2032072800.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_STS.2032072800.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_RAD.2032072800.nc
+ Elapsed seconds of run for this period :    675.6484    
+ SEARCH BC data for 2032072806 , step = 12322560
+ READY  BC from     2032072800  to 2032072806 
+ $$$  2032-07-28 00:00:00 UTC        
+ $$$ max, min of ps (mb) =  1028.29  481.58
+ Updating aerosol optical properties...
+  # Updated VIS ext profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.115E-15
+    0.162E-12  0.390E-11  0.280E-10  0.111E-09  0.312E-09  0.695E-09  0.131E-08
+    0.219E-08  0.334E-08  0.472E-08  0.627E-08  0.793E-08  0.962E-08  0.113E-07
+    0.128E-07  0.142E-07  0.153E-07  0.162E-07  0.169E-07  0.173E-07  0.175E-07
+    0.174E-07  0.171E-07  0.167E-07  0.160E-07  0.153E-07  0.144E-07  0.134E-07
+    0.134E-07  0.123E-07  0.111E-07  0.988E-08  0.852E-08  0.695E-08  0.475E-08
+  # Updated VIS ssa profile #
+     1.00       1.00       1.00       1.00       1.00       1.00      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.163      0.163      0.163      0.163    
+    0.163      0.163      0.163      0.163      0.163      0.163      0.163    
+    0.163      0.163      0.163      0.163      0.163      0.163      0.163    
+    0.163      0.163      0.163      0.162      0.162      0.162      0.162    
+  # Updated VIS asy profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+ CLM History variables written
+ ATM variables written at  2032-07-28 01:00:00 UTC        
+ SRF variables written at  2032-07-28 01:00:00 UTC        
+ RAD variables written at  2032-07-28 01:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-28 02:00:00 UTC        
+ SRF variables written at  2032-07-28 02:00:00 UTC        
+ RAD variables written at  2032-07-28 02:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-28 03:00:00 UTC        
+ SRF variables written at  2032-07-28 03:00:00 UTC        
+ RAD variables written at  2032-07-28 03:00:00 UTC        
+ $$$  2032-07-28 03:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.88  481.27
+ CLM History variables written
+ ATM variables written at  2032-07-28 04:00:00 UTC        
+ SRF variables written at  2032-07-28 04:00:00 UTC        
+ RAD variables written at  2032-07-28 04:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-28 05:00:00 UTC        
+ SRF variables written at  2032-07-28 05:00:00 UTC        
+ RAD variables written at  2032-07-28 05:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-28 06:00:00 UTC        
+ SRF variables written at  2032-07-28 06:00:00 UTC        
+ RAD variables written at  2032-07-28 06:00:00 UTC        
+ SEARCH BC data for 2032072812 , step = 12323040
+ READY  BC from     2032072806  to 2032072812 
+ $$$  2032-07-28 06:00:00 UTC        
+ $$$ max, min of ps (mb) =  1026.68  480.93
+ CLM History variables written
+ ATM variables written at  2032-07-28 07:00:00 UTC        
+ SRF variables written at  2032-07-28 07:00:00 UTC        
+ RAD variables written at  2032-07-28 07:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-28 08:00:00 UTC        
+ SRF variables written at  2032-07-28 08:00:00 UTC        
+ RAD variables written at  2032-07-28 08:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-28 09:00:00 UTC        
+ SRF variables written at  2032-07-28 09:00:00 UTC        
+ RAD variables written at  2032-07-28 09:00:00 UTC        
+ $$$  2032-07-28 09:00:00 UTC        
+ $$$ max, min of ps (mb) =  1025.73  481.48
+ CLM History variables written
+ ATM variables written at  2032-07-28 10:00:00 UTC        
+ SRF variables written at  2032-07-28 10:00:00 UTC        
+ RAD variables written at  2032-07-28 10:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-28 11:00:00 UTC        
+ SRF variables written at  2032-07-28 11:00:00 UTC        
+ RAD variables written at  2032-07-28 11:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-28 12:00:00 UTC        
+ SRF variables written at  2032-07-28 12:00:00 UTC        
+ RAD variables written at  2032-07-28 12:00:00 UTC        
+ SEARCH BC data for 2032072818 , step = 12323520
+ READY  BC from     2032072812  to 2032072818 
+ $$$  2032-07-28 12:00:00 UTC        
+ $$$ max, min of ps (mb) =  1025.33  482.20
+ CLM History variables written
+ ATM variables written at  2032-07-28 13:00:00 UTC        
+ SRF variables written at  2032-07-28 13:00:00 UTC        
+ RAD variables written at  2032-07-28 13:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-28 14:00:00 UTC        
+ SRF variables written at  2032-07-28 14:00:00 UTC        
+ RAD variables written at  2032-07-28 14:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-28 15:00:00 UTC        
+ SRF variables written at  2032-07-28 15:00:00 UTC        
+ RAD variables written at  2032-07-28 15:00:00 UTC        
+ $$$  2032-07-28 15:00:00 UTC        
+ $$$ max, min of ps (mb) =  1022.40  482.35
+ CLM History variables written
+ ATM variables written at  2032-07-28 16:00:00 UTC        
+ SRF variables written at  2032-07-28 16:00:00 UTC        
+ RAD variables written at  2032-07-28 16:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-28 17:00:00 UTC        
+ SRF variables written at  2032-07-28 17:00:00 UTC        
+ RAD variables written at  2032-07-28 17:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-28 18:00:00 UTC        
+ SRF variables written at  2032-07-28 18:00:00 UTC        
+ RAD variables written at  2032-07-28 18:00:00 UTC        
+ SEARCH BC data for 2032072900 , step = 12324000
+ READY  BC from     2032072818  to 2032072900 
+ $$$  2032-07-28 18:00:00 UTC        
+ $$$ max, min of ps (mb) =  1020.83  482.26
+ CLM History variables written
+ ATM variables written at  2032-07-28 19:00:00 UTC        
+ SRF variables written at  2032-07-28 19:00:00 UTC        
+ RAD variables written at  2032-07-28 19:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-28 20:00:00 UTC        
+ SRF variables written at  2032-07-28 20:00:00 UTC        
+ RAD variables written at  2032-07-28 20:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-28 21:00:00 UTC        
+ SRF variables written at  2032-07-28 21:00:00 UTC        
+ RAD variables written at  2032-07-28 21:00:00 UTC        
+ $$$  2032-07-28 21:00:00 UTC        
+ $$$ max, min of ps (mb) =  1021.14  483.00
+ CLM History variables written
+ ATM variables written at  2032-07-28 22:00:00 UTC        
+ SRF variables written at  2032-07-28 22:00:00 UTC        
+ RAD variables written at  2032-07-28 22:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-28 23:00:00 UTC        
+ SRF variables written at  2032-07-28 23:00:00 UTC        
+ RAD variables written at  2032-07-28 23:00:00 UTC        
+ CLM History variables written
+ At  2032-07-29 00:00:00 UTC        
+ JDay    210.00000 solar declination angle =  18.95893101 degrees
+                   solar TSI irradiance    =    1355.8510 W/m^2
+ ATM variables written at  2032-07-29 00:00:00 UTC        
+ SRF variables written at  2032-07-29 00:00:00 UTC        
+ STS variables written at  2032-07-29 00:00:00 UTC        
+ RAD variables written at  2032-07-29 00:00:00 UTC        
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_ATM.2032072900.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_SRF.2032072900.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_STS.2032072900.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_RAD.2032072900.nc
+ Elapsed seconds of run for this period :    679.6914    
+ SEARCH BC data for 2032072906 , step = 12324480
+ READY  BC from     2032072900  to 2032072906 
+ $$$  2032-07-29 00:00:00 UTC        
+ $$$ max, min of ps (mb) =  1022.48  484.05
+ Updating aerosol optical properties...
+  # Updated VIS ext profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.115E-15
+    0.162E-12  0.390E-11  0.280E-10  0.111E-09  0.312E-09  0.695E-09  0.131E-08
+    0.219E-08  0.334E-08  0.472E-08  0.627E-08  0.793E-08  0.962E-08  0.113E-07
+    0.128E-07  0.142E-07  0.153E-07  0.162E-07  0.169E-07  0.173E-07  0.175E-07
+    0.174E-07  0.171E-07  0.167E-07  0.160E-07  0.153E-07  0.144E-07  0.134E-07
+    0.134E-07  0.123E-07  0.111E-07  0.988E-08  0.852E-08  0.695E-08  0.475E-08
+  # Updated VIS ssa profile #
+     1.00       1.00       1.00       1.00       1.00       1.00      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.163      0.163      0.163      0.163    
+    0.163      0.163      0.163      0.163      0.163      0.163      0.163    
+    0.163      0.163      0.163      0.163      0.163      0.163      0.163    
+    0.163      0.163      0.163      0.162      0.162      0.162      0.162    
+  # Updated VIS asy profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+ CLM History variables written
+ ATM variables written at  2032-07-29 01:00:00 UTC        
+ SRF variables written at  2032-07-29 01:00:00 UTC        
+ RAD variables written at  2032-07-29 01:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-29 02:00:00 UTC        
+ SRF variables written at  2032-07-29 02:00:00 UTC        
+ RAD variables written at  2032-07-29 02:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-29 03:00:00 UTC        
+ SRF variables written at  2032-07-29 03:00:00 UTC        
+ RAD variables written at  2032-07-29 03:00:00 UTC        
+ $$$  2032-07-29 03:00:00 UTC        
+ $$$ max, min of ps (mb) =  1022.27  484.98
+ CLM History variables written
+ ATM variables written at  2032-07-29 04:00:00 UTC        
+ SRF variables written at  2032-07-29 04:00:00 UTC        
+ RAD variables written at  2032-07-29 04:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-29 05:00:00 UTC        
+ SRF variables written at  2032-07-29 05:00:00 UTC        
+ RAD variables written at  2032-07-29 05:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-29 06:00:00 UTC        
+ SRF variables written at  2032-07-29 06:00:00 UTC        
+ RAD variables written at  2032-07-29 06:00:00 UTC        
+ SEARCH BC data for 2032072912 , step = 12324960
+ READY  BC from     2032072906  to 2032072912 
+ $$$  2032-07-29 06:00:00 UTC        
+ $$$ max, min of ps (mb) =  1022.54  486.12
+ CLM History variables written
+ ATM variables written at  2032-07-29 07:00:00 UTC        
+ SRF variables written at  2032-07-29 07:00:00 UTC        
+ RAD variables written at  2032-07-29 07:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-29 08:00:00 UTC        
+ SRF variables written at  2032-07-29 08:00:00 UTC        
+ RAD variables written at  2032-07-29 08:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-29 09:00:00 UTC        
+ SRF variables written at  2032-07-29 09:00:00 UTC        
+ RAD variables written at  2032-07-29 09:00:00 UTC        
+ $$$  2032-07-29 09:00:00 UTC        
+ $$$ max, min of ps (mb) =  1022.92  487.47
+ CLM History variables written
+ ATM variables written at  2032-07-29 10:00:00 UTC        
+ SRF variables written at  2032-07-29 10:00:00 UTC        
+ RAD variables written at  2032-07-29 10:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-29 11:00:00 UTC        
+ SRF variables written at  2032-07-29 11:00:00 UTC        
+ RAD variables written at  2032-07-29 11:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-29 12:00:00 UTC        
+ SRF variables written at  2032-07-29 12:00:00 UTC        
+ RAD variables written at  2032-07-29 12:00:00 UTC        
+ SEARCH BC data for 2032072918 , step = 12325440
+ READY  BC from     2032072912  to 2032072918 
+ $$$  2032-07-29 12:00:00 UTC        
+ $$$ max, min of ps (mb) =  1023.64  488.46
+ CLM History variables written
+ ATM variables written at  2032-07-29 13:00:00 UTC        
+ SRF variables written at  2032-07-29 13:00:00 UTC        
+ RAD variables written at  2032-07-29 13:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-29 14:00:00 UTC        
+ SRF variables written at  2032-07-29 14:00:00 UTC        
+ RAD variables written at  2032-07-29 14:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-29 15:00:00 UTC        
+ SRF variables written at  2032-07-29 15:00:00 UTC        
+ RAD variables written at  2032-07-29 15:00:00 UTC        
+ $$$  2032-07-29 15:00:00 UTC        
+ $$$ max, min of ps (mb) =  1023.29  488.97
+ CLM History variables written
+ ATM variables written at  2032-07-29 16:00:00 UTC        
+ SRF variables written at  2032-07-29 16:00:00 UTC        
+ RAD variables written at  2032-07-29 16:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-29 17:00:00 UTC        
+ SRF variables written at  2032-07-29 17:00:00 UTC        
+ RAD variables written at  2032-07-29 17:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-29 18:00:00 UTC        
+ SRF variables written at  2032-07-29 18:00:00 UTC        
+ RAD variables written at  2032-07-29 18:00:00 UTC        
+ SEARCH BC data for 2032073000 , step = 12325920
+ READY  BC from     2032072918  to 2032073000 
+ $$$  2032-07-29 18:00:00 UTC        
+ $$$ max, min of ps (mb) =  1022.66  489.42
+ CLM History variables written
+ ATM variables written at  2032-07-29 19:00:00 UTC        
+ SRF variables written at  2032-07-29 19:00:00 UTC        
+ RAD variables written at  2032-07-29 19:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-29 20:00:00 UTC        
+ SRF variables written at  2032-07-29 20:00:00 UTC        
+ RAD variables written at  2032-07-29 20:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-29 21:00:00 UTC        
+ SRF variables written at  2032-07-29 21:00:00 UTC        
+ RAD variables written at  2032-07-29 21:00:00 UTC        
+ $$$  2032-07-29 21:00:00 UTC        
+ $$$ max, min of ps (mb) =  1021.90  490.15
+ CLM History variables written
+ ATM variables written at  2032-07-29 22:00:00 UTC        
+ SRF variables written at  2032-07-29 22:00:00 UTC        
+ RAD variables written at  2032-07-29 22:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-29 23:00:00 UTC        
+ SRF variables written at  2032-07-29 23:00:00 UTC        
+ RAD variables written at  2032-07-29 23:00:00 UTC        
+ CLM History variables written
+ At  2032-07-30 00:00:00 UTC        
+ JDay    211.00000 solar declination angle =  18.72468057 degrees
+                   solar TSI irradiance    =    1355.8510 W/m^2
+ ATM variables written at  2032-07-30 00:00:00 UTC        
+ SRF variables written at  2032-07-30 00:00:00 UTC        
+ STS variables written at  2032-07-30 00:00:00 UTC        
+ RAD variables written at  2032-07-30 00:00:00 UTC        
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_ATM.2032073000.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_SRF.2032073000.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_STS.2032073000.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_RAD.2032073000.nc
+ Elapsed seconds of run for this period :    677.6699    
+ SEARCH BC data for 2032073006 , step = 12326400
+ READY  BC from     2032073000  to 2032073006 
+ $$$  2032-07-30 00:00:00 UTC        
+ $$$ max, min of ps (mb) =  1021.92  490.45
+ Updating aerosol optical properties...
+  # Updated VIS ext profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.115E-15
+    0.162E-12  0.390E-11  0.280E-10  0.111E-09  0.312E-09  0.695E-09  0.131E-08
+    0.219E-08  0.334E-08  0.472E-08  0.627E-08  0.793E-08  0.962E-08  0.113E-07
+    0.128E-07  0.142E-07  0.153E-07  0.162E-07  0.169E-07  0.173E-07  0.175E-07
+    0.174E-07  0.171E-07  0.167E-07  0.160E-07  0.153E-07  0.144E-07  0.134E-07
+    0.134E-07  0.123E-07  0.111E-07  0.988E-08  0.852E-08  0.695E-08  0.475E-08
+  # Updated VIS ssa profile #
+     1.00       1.00       1.00       1.00       1.00       1.00      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.164      0.164    
+    0.164      0.164      0.164      0.163      0.163      0.163      0.163    
+    0.163      0.163      0.163      0.163      0.163      0.163      0.163    
+    0.163      0.163      0.163      0.163      0.163      0.163      0.163    
+    0.163      0.163      0.163      0.162      0.162      0.162      0.162    
+  # Updated VIS asy profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+ CLM History variables written
+ ATM variables written at  2032-07-30 01:00:00 UTC        
+ SRF variables written at  2032-07-30 01:00:00 UTC        
+ RAD variables written at  2032-07-30 01:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-30 02:00:00 UTC        
+ SRF variables written at  2032-07-30 02:00:00 UTC        
+ RAD variables written at  2032-07-30 02:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-30 03:00:00 UTC        
+ SRF variables written at  2032-07-30 03:00:00 UTC        
+ RAD variables written at  2032-07-30 03:00:00 UTC        
+ $$$  2032-07-30 03:00:00 UTC        
+ $$$ max, min of ps (mb) =  1019.91  489.53
+ CLM History variables written
+ ATM variables written at  2032-07-30 04:00:00 UTC        
+ SRF variables written at  2032-07-30 04:00:00 UTC        
+ RAD variables written at  2032-07-30 04:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-30 05:00:00 UTC        
+ SRF variables written at  2032-07-30 05:00:00 UTC        
+ RAD variables written at  2032-07-30 05:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-30 06:00:00 UTC        
+ SRF variables written at  2032-07-30 06:00:00 UTC        
+ RAD variables written at  2032-07-30 06:00:00 UTC        
+ SEARCH BC data for 2032073012 , step = 12326880
+ READY  BC from     2032073006  to 2032073012 
+ $$$  2032-07-30 06:00:00 UTC        
+ $$$ max, min of ps (mb) =  1018.82  488.40
+ CLM History variables written
+ ATM variables written at  2032-07-30 07:00:00 UTC        
+ SRF variables written at  2032-07-30 07:00:00 UTC        
+ RAD variables written at  2032-07-30 07:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-30 08:00:00 UTC        
+ SRF variables written at  2032-07-30 08:00:00 UTC        
+ RAD variables written at  2032-07-30 08:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-30 09:00:00 UTC        
+ SRF variables written at  2032-07-30 09:00:00 UTC        
+ RAD variables written at  2032-07-30 09:00:00 UTC        
+ $$$  2032-07-30 09:00:00 UTC        
+ $$$ max, min of ps (mb) =  1019.74  487.71
+ CLM History variables written
+ ATM variables written at  2032-07-30 10:00:00 UTC        
+ SRF variables written at  2032-07-30 10:00:00 UTC        
+ RAD variables written at  2032-07-30 10:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-30 11:00:00 UTC        
+ SRF variables written at  2032-07-30 11:00:00 UTC        
+ RAD variables written at  2032-07-30 11:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-30 12:00:00 UTC        
+ SRF variables written at  2032-07-30 12:00:00 UTC        
+ RAD variables written at  2032-07-30 12:00:00 UTC        
+ SEARCH BC data for 2032073018 , step = 12327360
+ READY  BC from     2032073012  to 2032073018 
+ $$$  2032-07-30 12:00:00 UTC        
+ $$$ max, min of ps (mb) =  1021.19  486.92
+ CLM History variables written
+ ATM variables written at  2032-07-30 13:00:00 UTC        
+ SRF variables written at  2032-07-30 13:00:00 UTC        
+ RAD variables written at  2032-07-30 13:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-30 14:00:00 UTC        
+ SRF variables written at  2032-07-30 14:00:00 UTC        
+ RAD variables written at  2032-07-30 14:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-30 15:00:00 UTC        
+ SRF variables written at  2032-07-30 15:00:00 UTC        
+ RAD variables written at  2032-07-30 15:00:00 UTC        
+ $$$  2032-07-30 15:00:00 UTC        
+ $$$ max, min of ps (mb) =  1020.98  485.90
+ CLM History variables written
+ ATM variables written at  2032-07-30 16:00:00 UTC        
+ SRF variables written at  2032-07-30 16:00:00 UTC        
+ RAD variables written at  2032-07-30 16:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-30 17:00:00 UTC        
+ SRF variables written at  2032-07-30 17:00:00 UTC        
+ RAD variables written at  2032-07-30 17:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-30 18:00:00 UTC        
+ SRF variables written at  2032-07-30 18:00:00 UTC        
+ RAD variables written at  2032-07-30 18:00:00 UTC        
+ SEARCH BC data for 2032073100 , step = 12327840
+ READY  BC from     2032073018  to 2032073100 
+ $$$  2032-07-30 18:00:00 UTC        
+ $$$ max, min of ps (mb) =  1021.02  484.91
+ CLM History variables written
+ ATM variables written at  2032-07-30 19:00:00 UTC        
+ SRF variables written at  2032-07-30 19:00:00 UTC        
+ RAD variables written at  2032-07-30 19:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-30 20:00:00 UTC        
+ SRF variables written at  2032-07-30 20:00:00 UTC        
+ RAD variables written at  2032-07-30 20:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-30 21:00:00 UTC        
+ SRF variables written at  2032-07-30 21:00:00 UTC        
+ RAD variables written at  2032-07-30 21:00:00 UTC        
+ $$$  2032-07-30 21:00:00 UTC        
+ $$$ max, min of ps (mb) =  1021.83  484.70
+ CLM History variables written
+ ATM variables written at  2032-07-30 22:00:00 UTC        
+ SRF variables written at  2032-07-30 22:00:00 UTC        
+ RAD variables written at  2032-07-30 22:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-30 23:00:00 UTC        
+ SRF variables written at  2032-07-30 23:00:00 UTC        
+ RAD variables written at  2032-07-30 23:00:00 UTC        
+ CLM History variables written
+ At  2032-07-31 00:00:00 UTC        
+ JDay    212.00000 solar declination angle =  18.48531155 degrees
+                   solar TSI irradiance    =    1355.8510 W/m^2
+ ATM variables written at  2032-07-31 00:00:00 UTC        
+ SRF variables written at  2032-07-31 00:00:00 UTC        
+ STS variables written at  2032-07-31 00:00:00 UTC        
+ RAD variables written at  2032-07-31 00:00:00 UTC        
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_ATM.2032073100.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_SRF.2032073100.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_STS.2032073100.nc
+ Opening new output file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3_RAD.2032073100.nc
+ Elapsed seconds of run for this period :    673.9551    
+ SEARCH BC data for 2032073106 , step = 12328320
+ READY  BC from     2032073100  to 2032073106 
+ $$$  2032-07-31 00:00:00 UTC        
+ $$$ max, min of ps (mb) =  1023.04  484.31
+ Updating aerosol optical properties...
+  # Updated VIS ext profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.115E-15
+    0.162E-12  0.390E-11  0.280E-10  0.112E-09  0.313E-09  0.697E-09  0.132E-08
+    0.220E-08  0.335E-08  0.474E-08  0.631E-08  0.798E-08  0.969E-08  0.114E-07
+    0.129E-07  0.143E-07  0.155E-07  0.164E-07  0.171E-07  0.175E-07  0.177E-07
+    0.176E-07  0.173E-07  0.169E-07  0.162E-07  0.154E-07  0.145E-07  0.135E-07
+    0.135E-07  0.125E-07  0.113E-07  0.100E-07  0.865E-08  0.706E-08  0.484E-08
+  # Updated VIS ssa profile #
+     1.00       1.00       1.00       1.00       1.00       1.00      0.164    
+    0.164      0.164      0.164      0.164      0.164      0.163      0.163    
+    0.163      0.163      0.163      0.163      0.163      0.163      0.163    
+    0.162      0.162      0.162      0.162      0.162      0.162      0.162    
+    0.162      0.162      0.162      0.162      0.162      0.162      0.162    
+    0.162      0.161      0.161      0.161      0.161      0.161      0.160    
+  # Updated VIS asy profile #
+     0.00       0.00       0.00       0.00       0.00       0.00      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+    0.312      0.312      0.312      0.312      0.312      0.312      0.312    
+ CLM History variables written
+ ATM variables written at  2032-07-31 01:00:00 UTC        
+ SRF variables written at  2032-07-31 01:00:00 UTC        
+ RAD variables written at  2032-07-31 01:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-31 02:00:00 UTC        
+ SRF variables written at  2032-07-31 02:00:00 UTC        
+ RAD variables written at  2032-07-31 02:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-31 03:00:00 UTC        
+ SRF variables written at  2032-07-31 03:00:00 UTC        
+ RAD variables written at  2032-07-31 03:00:00 UTC        
+ $$$  2032-07-31 03:00:00 UTC        
+ $$$ max, min of ps (mb) =  1023.87  483.50
+ CLM History variables written
+ ATM variables written at  2032-07-31 04:00:00 UTC        
+ SRF variables written at  2032-07-31 04:00:00 UTC        
+ RAD variables written at  2032-07-31 04:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-31 05:00:00 UTC        
+ SRF variables written at  2032-07-31 05:00:00 UTC        
+ RAD variables written at  2032-07-31 05:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-31 06:00:00 UTC        
+ SRF variables written at  2032-07-31 06:00:00 UTC        
+ RAD variables written at  2032-07-31 06:00:00 UTC        
+ SEARCH BC data for 2032073112 , step = 12328800
+ READY  BC from     2032073106  to 2032073112 
+ $$$  2032-07-31 06:00:00 UTC        
+ $$$ max, min of ps (mb) =  1024.25  482.37
+ CLM History variables written
+ ATM variables written at  2032-07-31 07:00:00 UTC        
+ SRF variables written at  2032-07-31 07:00:00 UTC        
+ RAD variables written at  2032-07-31 07:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-31 08:00:00 UTC        
+ SRF variables written at  2032-07-31 08:00:00 UTC        
+ RAD variables written at  2032-07-31 08:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-31 09:00:00 UTC        
+ SRF variables written at  2032-07-31 09:00:00 UTC        
+ RAD variables written at  2032-07-31 09:00:00 UTC        
+ $$$  2032-07-31 09:00:00 UTC        
+ $$$ max, min of ps (mb) =  1025.42  481.53
+ CLM History variables written
+ ATM variables written at  2032-07-31 10:00:00 UTC        
+ SRF variables written at  2032-07-31 10:00:00 UTC        
+ RAD variables written at  2032-07-31 10:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-31 11:00:00 UTC        
+ SRF variables written at  2032-07-31 11:00:00 UTC        
+ RAD variables written at  2032-07-31 11:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-31 12:00:00 UTC        
+ SRF variables written at  2032-07-31 12:00:00 UTC        
+ RAD variables written at  2032-07-31 12:00:00 UTC        
+ SEARCH BC data for 2032073118 , step = 12329280
+ READY  BC from     2032073112  to 2032073118 
+ $$$  2032-07-31 12:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.06  481.12
+ CLM History variables written
+ ATM variables written at  2032-07-31 13:00:00 UTC        
+ SRF variables written at  2032-07-31 13:00:00 UTC        
+ RAD variables written at  2032-07-31 13:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-31 14:00:00 UTC        
+ SRF variables written at  2032-07-31 14:00:00 UTC        
+ RAD variables written at  2032-07-31 14:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-31 15:00:00 UTC        
+ SRF variables written at  2032-07-31 15:00:00 UTC        
+ RAD variables written at  2032-07-31 15:00:00 UTC        
+ $$$  2032-07-31 15:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.19  481.08
+ CLM History variables written
+ ATM variables written at  2032-07-31 16:00:00 UTC        
+ SRF variables written at  2032-07-31 16:00:00 UTC        
+ RAD variables written at  2032-07-31 16:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-31 17:00:00 UTC        
+ SRF variables written at  2032-07-31 17:00:00 UTC        
+ RAD variables written at  2032-07-31 17:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-31 18:00:00 UTC        
+ SRF variables written at  2032-07-31 18:00:00 UTC        
+ RAD variables written at  2032-07-31 18:00:00 UTC        
+ SEARCH BC data for 2032080100 , step = 12329760
+ READY  BC from     2032073118  to 2032080100 
+ $$$  2032-07-31 18:00:00 UTC        
+ $$$ max, min of ps (mb) =  1026.88  482.17
+ CLM History variables written
+ ATM variables written at  2032-07-31 19:00:00 UTC        
+ SRF variables written at  2032-07-31 19:00:00 UTC        
+ RAD variables written at  2032-07-31 19:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-31 20:00:00 UTC        
+ SRF variables written at  2032-07-31 20:00:00 UTC        
+ RAD variables written at  2032-07-31 20:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-31 21:00:00 UTC        
+ SRF variables written at  2032-07-31 21:00:00 UTC        
+ RAD variables written at  2032-07-31 21:00:00 UTC        
+ $$$  2032-07-31 21:00:00 UTC        
+ $$$ max, min of ps (mb) =  1027.88  483.53
+ CLM History variables written
+ ATM variables written at  2032-07-31 22:00:00 UTC        
+ SRF variables written at  2032-07-31 22:00:00 UTC        
+ RAD variables written at  2032-07-31 22:00:00 UTC        
+ CLM History variables written
+ ATM variables written at  2032-07-31 23:00:00 UTC        
+ SRF variables written at  2032-07-31 23:00:00 UTC        
+ RAD variables written at  2032-07-31 23:00:00 UTC        
+ Write restart file for CLM at  2032-08-01 00:00:00 UTC        
+ Creating history file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3.clm.regcm.h0.203208.nc
+ CLM History variables written
+ CLM History variables written
+ Closing local history file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3.clm.regcm.h0.203208.nc
+ Closing local history file 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3.clm.regcm.h1.20320701_03600.nc
+ Writing restart dataset on 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3/CSAM-3.clm.regcm.r.2032080100.nc
+ Writing restart dataset on 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3.clm.regcm.rh0.2032080100.nc
+ Writing restart dataset on 
+ /leonardo/home/userexternal/mdasilva/leonardo_scratch/CORDEX5/ECEarth/ssp370/CS
+ AM-3//CSAM-3.clm.regcm.rh1.2032080100.nc
+ Successfully wrote out restart data for CLM 4.5
+ At  2032-08-01 00:00:00 UTC        
+ JDay    213.00000 solar declination angle =  18.24090208 degrees
+                   solar TSI irradiance    =    1355.8477 W/m^2
+ ATM variables written at  2032-08-01 00:00:00 UTC        
+ SRF variables written at  2032-08-01 00:00:00 UTC        
+ STS variables written at  2032-08-01 00:00:00 UTC        
+ RAD variables written at  2032-08-01 00:00:00 UTC        
+ SAV variables written at  2032-08-01 00:00:00 UTC        
+ Final time  2032-08-01 00:00:00 UTC reached.
+ Elapsed seconds of run for this final timeslice :    729.1641    
+ : this run stops at  : 2026-12-15 02:14:44+0100
+ : Run has been completed using         1792  processors.
+ : Total elapsed seconds of run :    20983.8329170032     
+ RegCM V5 simulation successfully reached end

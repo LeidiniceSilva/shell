@@ -21,13 +21,12 @@ set Stitch = ${dir}output/Stitch_1-5Jan2020.dat
 --closedcontourcmd "msl,200.0,5.5,0;_DIFF(z300,z500),-58.8,6.5,1.0" \
 --latname "latitude" --lonname "longitude" \
 --mergedist 6.0 \
---regional \
 --outputcmd "msl,min,0;_VECMAG(u10,v10),max,2;orog,min,0"
 
 /leonardo/home/userexternal/mdasilva/tempestextremes/bin/StitchNodes \
 --in "$Detect" --out "$Stitch" \
 --in_fmt "lon,lat,slp,wind,z" \
---mintime "54h" --maxgap "24h" --range 6.0 \
+--mintime "54h" --maxgap "24h" --range 8.0 \
 --threshold "wind,>=,10.0,10;lon,<=,180.0,10;lon,>=,100.0,10;lat,<=,50.0,10;lat,>=,0.0,10;z,<=,150.0,10"
 
 exit

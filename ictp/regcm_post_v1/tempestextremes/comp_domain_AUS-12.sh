@@ -23,18 +23,20 @@ CDO(){
   cdo -O -L -f nc4 -z zip $@
 }
 
-domain="EUR-12"
+domain="AUS-12"
+dataset="ERA5"
+type="evaluation"
 var_list="psl uas vas zg300 zg500"
-path_out="/leonardo/home/userexternal/mdasilva/leonardo_work/TempestExtremes/ECyclone/${domain}/input"
+path_out="/leonardo/home/userexternal/mdasilva/leonardo_work/TempestExtremes/ECyclone/${domain}/${dataset}/input"
 
 for var in ${var_list}; do
 
-    exp="${domain}_ERA5_evaluation_r1i1p1f1_ICTP_RegCM5-0_v1-r1"
+    exp="${domain}_${dataset}_${type}_r1i1p1f1_ICTP_RegCM5-0_v1-r1"
 
     if [ ${var} == "psl" ] || [ ${var} == "uas" ] || [ ${var} == "vas" ]; then
-        path="/leonardo_work/ICT26_ESP/CORDEX-CMIP6/DD/${domain}/ICTP/ERA5/evaluation/r1i1p1f1/RegCM5-0/v1-r1/1hr/${var}/v*"
+        path="/leonardo_work/ICT26_ESP/fraffael/CORDEX/pycordexed_aer2/CORDEX-CMIP6/DD/${domain}/ICTP/${dataset}/${type}/r1i1p1f1/RegCM5-0/v1-r1/1hr/${var}"
     else
-        path="/leonardo_work/ICT26_ESP/CORDEX-CMIP6/DD/${domain}/ICTP/ERA5/evaluation/r1i1p1f1/RegCM5-0/v1-r1/6hr/${var}/v*"
+        path="/leonardo_work/ICT26_ESP/fraffael/CORDEX/pycordexed_aer2/CORDEX-CMIP6/DD/${domain}/ICTP/${dataset}/${type}/r1i1p1f1/RegCM5-0/v1-r1/6hr/${var}"
     fi
 
     for year in $(seq -w 1981 1981); do
