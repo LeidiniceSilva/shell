@@ -23,7 +23,7 @@ CDO(){
   cdo -O -L -f nc4 -z zip $@
 }
 
-domain="AUS-12"
+domain="AFR-12"
 dataset="ERA5"
 type="evaluation"
 var_list="psl uas vas zg300 zg500"
