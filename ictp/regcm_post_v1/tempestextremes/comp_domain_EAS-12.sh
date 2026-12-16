@@ -26,7 +26,7 @@ CDO(){
 domain="EAS-12"
 dataset="ERA5"
 type="evaluation"
-var_list="psl uas vas zg300 zg500"
+var_list="zg300 zg500"
 path_out="/leonardo/home/userexternal/mdasilva/leonardo_work/TempestExtremes/ECyclone/${domain}/${dataset}/input"
 
 for var in ${var_list}; do
@@ -45,8 +45,8 @@ for var in ${var_list}; do
             if [ ${var} == "psl" ] || [ ${var} == "uas" ] || [ ${var} == "vas" ]; then
                 CDO selhour,00,06,12,18 ${path}/${var}_${exp}_1hr_${year}${month}*.nc ${path_out}/${var}_${exp}_6hr_${year}${month}.nc
             else
-                cp ${path}/${var}_${exp}_1hr_${year}${month}*.nc ${path_out}/${var}_${exp}_1hr_${year}${month}.nc
-            fi
+                CDO selhour,00,06,12,18 ${path}/${var}_${exp}_1hr_${year}${month}*.nc ${path_out}/${var}_${exp}_6hr_${year}${month}.nc
+	    fi
 
         done
     done

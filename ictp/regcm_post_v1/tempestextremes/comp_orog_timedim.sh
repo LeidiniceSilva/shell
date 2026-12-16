@@ -1,6 +1,6 @@
 #!/bin/bash
 
-domain=AUS-12
+domain=EUR-12
 dataset=ERA5
 
 base=/leonardo/home/userexternal/mdasilva/leonardo_work/TempestExtremes/ECyclone

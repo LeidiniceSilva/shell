@@ -1,6 +1,6 @@
 #!/bin/bash
 
-domain=SAM-12
+domain=EUR-12
 dataset=ERA5
 exp=evaluation
 
